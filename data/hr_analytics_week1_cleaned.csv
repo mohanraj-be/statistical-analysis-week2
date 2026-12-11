@@ -1,0 +1,1471 @@
+EmployeeID,Age,Gender,Department,JobRole,JobLevel,EducationLevel,TotalWorkingYears,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,MonthlyIncome,PercentSalaryHike,PerformanceScore,PerformanceRating,EngagementScore,JobSatisfaction,WorkLifeBalance,TrainingHoursLastYear,OverTime,AvgMonthlyOvertimeHours,AbsenteeismDays,DistanceFromHomeKm,Attrition
+EMP0001,37,Male,Operations,Supply Chain Lead,3,3,11,8,5,4,7296,15.0,3.45,3,5.12,2,3,57,No,0.0,1,16,No
+EMP0002,47,Male,Sales,Sales Director,5,2,22,17,7,7,16845,16.1,3.97,3,4.85,2,2,52,Yes,31.6,2,1,Yes
+EMP0003,53,Female,Operations,Operations Manager,4,4,16,8,7,4,13958,16.8,4.08,4,7.45,4,2,35,Yes,26.1,30,10,Yes
+EMP0004,57,Male,Operations,Operations Manager,5,4,18,4,2,1,23622,13.1,3.48,3,6.18,2,3,36,No,0.0,1,10,No
+EMP0005,52,Male,Research & Development,Research Director,5,4,20,11,7,1,25730,17.0,4.83,4,8.42,3,3,106,No,0.0,2,7,No
+EMP0006,44,Female,Human Resources,HR Manager,4,1,16,5,2,2,11211,14.3,3.93,3,6.84,3,3,55,No,0.0,2,2,No
+EMP0007,42,Male,Operations,Operations Analyst,3,2,9,6,4,1,6357,15.8,4.24,4,8.63,4,3,38,Yes,9.3,1,5,Yes
+EMP0008,34,Male,Operations,Operations Analyst,2,2,6,1,1,0,3792,16.0,4.2,4,7.04,4,3,67,No,0.0,1,2,No
+EMP0009,27,Male,Research & Development,Laboratory Technician,1,5,7,3,2,1,2659,14.4,3.74,3,7.71,2,3,43,No,0.0,1,33,No
+EMP0010,36,Male,Sales,Sales Executive,2,1,7,3,2,1,6336,16.4,3.5,3,7.82,3,3,33,Yes,27.7,2,9,No
+EMP0011,26,Male,Research & Development,Laboratory Technician,1,5,5,4,2,1,2988,18.5,3.78,3,6.92,3,4,38,No,0.0,1,13,No
+EMP0012,40,Male,Human Resources,HR Specialist,3,3,15,12,4,1,8509,17.0,3.74,3,7.68,3,3,47,No,0.0,1,4,No
+EMP0013,40,Female,Sales,Account Manager,3,3,12,4,2,1,7953,14.5,3.49,3,7.07,3,2,32,Yes,5.8,3,2,No
+EMP0014,47,Male,Operations,Supply Chain Lead,4,4,18,16,13,3,13238,17.8,4.43,4,7.33,2,4,50,No,0.0,1,7,No
+EMP0015,35,Female,Sales,Account Manager,3,1,12,3,3,0,6325,16.8,4.17,4,8.43,3,3,37,No,0.0,0,6,No
+EMP0016,38,Male,Research & Development,Research Scientist,2,4,9,7,4,0,5338,14.5,3.53,3,8.13,3,3,42,No,0.0,2,11,Yes
+EMP0017,29,Male,Sales,Sales Executive,2,2,10,3,2,2,4156,17.1,3.46,3,6.66,2,2,42,Yes,6.6,2,7,Yes
+EMP0018,31,Male,Research & Development,Research Scientist,2,5,8,2,1,1,5304,18.0,3.46,3,8.09,3,4,57,No,0.0,5,38,No
+EMP0019,36,Male,Operations,Supply Chain Lead,3,3,15,7,6,1,11426,13.9,3.78,3,4.51,1,2,42,No,0.0,0,19,No
+EMP0020,43,Male,Sales,Sales Director,5,1,17,5,5,0,19611,19.5,4.43,4,6.51,3,3,81,Yes,26.5,4,24,Yes
+EMP0021,39,Male,Operations,Operations Analyst,2,4,9,7,6,2,4262,14.4,3.49,3,6.68,4,3,48,Yes,4.0,1,9,Yes
+EMP0022,34,Female,Research & Development,Research Scientist,3,2,15,7,3,1,10251,14.5,3.31,3,5.05,2,1,47,Yes,41.0,6,11,Yes
+EMP0023,35,Female,Human Resources,HR Specialist,3,2,16,10,6,8,5603,19.0,4.86,4,7.9,2,4,54,No,0.0,0,23,No
+EMP0024,46,Male,Operations,Supply Chain Lead,3,4,9,4,4,2,9803,17.9,3.67,3,6.58,2,3,91,No,0.0,1,7,No
+EMP0025,36,Female,Operations,Supply Chain Lead,3,3,11,7,3,1,6419,14.8,3.13,2,4.58,3,2,32,No,0.0,3,12,No
+EMP0026,33,Female,Research & Development,Research Scientist,2,5,6,3,2,2,4608,15.2,3.23,3,6.84,4,3,41,No,0.0,2,7,No
+EMP0027,28,Female,Sales,Sales Executive,2,3,8,3,3,0,5075,18.2,4.21,4,7.76,3,3,40,No,0.0,2,13,No
+EMP0028,54,Male,Research & Development,Research Director,5,4,23,7,6,2,24609,17.7,3.9,3,6.95,3,4,37,No,0.0,3,3,No
+EMP0029,38,Male,Research & Development,Research Scientist,2,3,14,4,3,1,6080,16.5,3.69,3,6.71,1,3,47,No,0.0,1,6,No
+EMP0030,38,Male,Operations,Operations Analyst,2,2,14,3,2,2,5403,17.5,3.84,3,5.56,3,1,56,No,0.0,29,11,Yes
+EMP0031,42,Male,Operations,Supply Chain Lead,3,5,9,8,7,4,9444,15.2,3.8,3,6.47,2,3,46,Yes,19.2,3,12,No
+EMP0032,39,Male,Human Resources,Talent Partner,3,2,12,4,2,3,7961,13.9,3.93,3,6.56,2,3,51,Yes,17.8,1,15,Yes
+EMP0033,31,Female,Research & Development,Research Scientist,2,4,7,1,1,1,4808,19.2,4.08,4,8.33,4,2,40,No,0.0,1,4,No
+EMP0034,34,Female,Research & Development,Research Scientist,3,3,12,2,1,1,7495,14.0,3.58,3,5.35,1,3,55,No,0.0,1,11,Yes
+EMP0035,41,Male,Sales,Sales Executive,2,2,7,4,3,1,4281,15.0,3.7,3,6.38,1,3,46,Yes,13.1,3,3,Yes
+EMP0036,33,Male,Research & Development,Laboratory Technician,1,4,1,0,0,0,3406,15.7,3.87,3,8.64,3,3,37,No,0.0,1,7,No
+EMP0037,30,Male,Research & Development,Research Scientist,2,4,11,8,5,6,6564,14.8,3.59,3,5.05,3,3,47,No,0.0,2,9,No
+EMP0038,34,Male,Sales,Sales Representative,2,4,6,2,1,1,5288,15.2,3.89,3,6.64,2,3,38,No,0.0,2,8,No
+EMP0039,32,Female,Research & Development,Laboratory Technician,2,5,7,3,1,1,3145,17.5,4.15,4,5.49,3,3,110,No,0.0,1,26,No
+EMP0040,27,Male,Sales,Sales Representative,2,2,8,4,3,2,3413,15.7,3.4,3,6.39,3,3,57,No,0.0,0,9,Yes
+EMP0041,45,Female,Sales,Account Manager,4,3,13,4,3,2,12535,18.1,4.31,4,6.1,2,4,45,No,0.0,2,14,Yes
+EMP0042,26,Female,Operations,Operations Coordinator,1,1,6,4,2,1,2754,17.1,3.94,3,6.28,2,2,64,No,0.0,0,11,No
+EMP0043,28,Female,Operations,Operations Analyst,2,4,9,6,5,3,4603,15.7,3.92,3,7.57,3,3,52,No,0.0,2,9,No
+EMP0044,26,Female,Research & Development,Research Scientist,2,3,7,5,5,1,5714,14.6,3.45,3,7.47,3,3,38,Yes,24.1,4,13,No
+EMP0045,30,Male,Operations,Operations Analyst,3,3,11,6,5,4,8994,20.5,5.0,4,7.46,3,3,71,No,0.0,1,10,No
+EMP0046,26,Male,Operations,Operations Coordinator,1,2,7,4,3,0,2980,16.8,4.44,4,7.23,2,3,33,No,0.0,0,10,No
+EMP0047,28,Male,Research & Development,Laboratory Technician,1,4,9,6,6,1,2672,17.3,4.66,4,6.44,3,4,71,No,0.0,0,8,No
+EMP0048,44,Female,Research & Development,Research Director,5,4,19,5,4,1,18894,19.0,4.49,4,9.08,4,4,50,No,0.0,2,7,No
+EMP0049,48,Male,Operations,Supply Chain Lead,4,4,14,12,5,7,12003,15.6,3.65,3,3.28,3,2,43,Yes,21.9,2,6,No
+EMP0050,33,Female,Research & Development,Research Scientist,2,2,14,6,6,2,5876,17.1,4.54,4,8.66,3,3,40,No,0.0,3,10,No
+EMP0051,42,Male,Research & Development,Senior Researcher,3,5,14,11,7,2,7182,16.3,4.19,4,8.74,3,4,51,No,0.0,1,9,No
+EMP0052,33,Male,Research & Development,Research Scientist,2,3,8,1,1,0,5482,18.8,4.29,4,6.81,2,3,55,Yes,19.8,2,22,Yes
+EMP0053,35,Male,Operations,Operations Analyst,3,3,9,5,4,3,5645,18.1,4.33,4,8.71,2,3,50,No,0.0,1,3,No
+EMP0054,40,Female,Sales,Sales Executive,3,2,8,6,4,3,4675,17.6,4.3,4,5.25,3,2,46,No,0.0,3,28,Yes
+EMP0055,22,Male,Operations,Operations Coordinator,1,2,3,1,1,0,2408,15.8,4.37,4,7.95,3,3,42,No,0.0,1,4,No
+EMP0056,42,Male,Operations,Supply Chain Lead,3,3,8,1,0,1,8492,16.6,3.89,3,6.47,2,2,53,No,0.0,1,9,No
+EMP0057,34,Male,Sales,Sales Executive,3,2,12,1,1,0,9866,17.1,4.39,4,7.19,3,2,40,No,0.0,0,12,No
+EMP0058,34,Female,Sales,Sales Representative,1,3,3,1,1,0,2237,14.3,3.6,3,6.1,3,3,43,No,0.0,1,4,No
+EMP0059,27,Female,Research & Development,Laboratory Technician,1,4,3,2,2,1,2373,15.4,3.88,3,8.21,4,3,52,No,0.0,2,4,No
+EMP0060,45,Male,Research & Development,Senior Researcher,3,4,18,15,5,7,10063,17.6,4.07,4,8.41,4,4,47,No,0.0,1,8,No
+EMP0061,28,Female,Sales,Sales Executive,2,3,6,1,0,1,4289,17.4,3.65,3,6.55,3,3,33,No,0.0,1,14,No
+EMP0062,35,Male,Sales,Account Manager,3,3,12,1,1,1,9478,14.5,3.78,3,7.76,4,3,46,No,0.0,3,16,No
+EMP0063,41,Female,Sales,Account Manager,3,2,10,4,2,1,7527,13.3,3.21,3,4.43,2,2,46,Yes,26.5,4,3,Yes
+EMP0064,45,Male,Operations,Supply Chain Lead,3,4,13,4,2,0,8527,16.2,3.49,3,7.45,4,3,45,No,0.0,2,8,No
+EMP0065,38,Male,Sales,Sales Representative,1,1,5,1,0,0,2576,15.0,3.63,3,8.12,3,3,42,No,0.0,3,2,No
+EMP0066,34,Female,Sales,Sales Executive,2,2,8,2,1,0,5070,17.3,4.03,4,8.14,3,3,40,No,0.0,0,4,No
+EMP0067,49,Male,Sales,Sales Executive,3,1,16,13,9,7,11227,16.5,4.26,4,7.07,2,2,44,No,0.0,2,20,No
+EMP0068,37,Male,Research & Development,Research Scientist,3,4,9,2,2,0,7986,17.4,4.05,4,6.66,2,2,40,Yes,23.5,4,11,Yes
+EMP0069,45,Female,Research & Development,Senior Researcher,3,3,9,7,4,4,7854,15.5,4.37,4,6.89,1,3,69,No,0.0,0,5,Yes
+EMP0070,34,Female,Sales,Sales Executive,3,3,9,3,1,2,6311,15.8,3.38,3,6.6,3,3,49,No,0.0,3,18,No
+EMP0071,41,Male,Research & Development,Research Scientist,3,3,13,8,7,2,6589,12.7,3.65,3,6.66,2,2,51,No,0.0,4,5,No
+EMP0072,26,Female,Sales,Sales Executive,3,3,7,2,2,1,5647,17.4,3.83,3,8.24,3,3,30,No,0.0,0,9,No
+EMP0073,33,Female,Operations,Supply Chain Lead,3,3,8,5,3,0,6229,16.8,4.13,4,5.03,2,2,60,No,0.0,1,2,No
+EMP0074,36,Male,Research & Development,Research Scientist,2,2,10,3,3,2,3990,15.7,3.39,3,5.89,3,3,39,No,0.0,2,5,No
+EMP0075,32,Female,Research & Development,Senior Researcher,3,3,11,5,4,2,6369,15.2,3.31,3,6.09,3,4,42,No,0.0,2,11,No
+EMP0076,36,Male,Research & Development,Research Scientist,2,4,16,4,4,2,4015,14.5,4.15,4,6.13,4,3,42,No,0.0,0,10,No
+EMP0077,33,Female,Research & Development,Laboratory Technician,1,4,6,2,1,1,2739,17.5,3.63,3,7.08,4,4,52,No,0.0,0,7,No
+EMP0078,31,Male,Sales,Sales Executive,2,1,12,6,2,3,5459,15.2,3.28,3,6.71,3,3,36,No,0.0,0,8,No
+EMP0079,28,Male,Sales,Sales Executive,2,3,9,7,3,3,4690,18.6,4.45,4,9.52,4,4,54,No,0.0,0,15,No
+EMP0080,31,Male,Operations,Operations Analyst,2,3,7,3,2,1,4249,15.1,3.87,3,7.04,3,4,48,No,0.0,1,8,No
+EMP0081,28,Male,Sales,Sales Executive,2,1,9,5,4,4,5278,15.2,3.33,3,4.82,2,3,38,Yes,13.3,1,12,No
+EMP0082,33,Female,Sales,Sales Executive,2,2,7,4,2,1,5879,13.9,3.69,3,7.12,3,2,33,No,0.0,0,6,No
+EMP0083,39,Female,Operations,Supply Chain Lead,3,3,20,6,2,1,11582,15.8,3.63,3,7.03,3,3,47,No,0.0,1,9,No
+EMP0084,32,Male,Research & Development,Research Scientist,2,3,8,4,2,3,4989,14.1,3.56,3,6.44,4,2,35,Yes,15.8,4,2,No
+EMP0085,43,Male,Research & Development,Research Scientist,2,4,10,5,4,2,4890,23.1,3.81,3,7.27,4,3,41,No,0.0,3,6,No
+EMP0086,45,Male,Research & Development,Research Director,5,3,26,17,15,8,23046,16.3,3.57,3,8.22,3,3,46,No,0.0,2,9,No
+EMP0087,41,Male,Operations,Operations Analyst,2,4,11,4,2,0,5145,18.1,3.9,3,5.62,3,2,42,No,0.0,2,8,No
+EMP0088,33,Male,Sales,Sales Executive,3,2,11,4,3,1,7391,14.1,3.13,2,5.63,3,3,38,No,0.0,0,6,Yes
+EMP0089,34,Female,Research & Development,Research Scientist,2,4,5,4,3,2,4588,16.5,3.75,3,7.4,3,2,57,No,0.0,1,4,No
+EMP0090,51,Female,Sales,Account Manager,4,4,13,10,9,1,12367,18.3,4.23,4,7.25,4,3,36,No,0.0,2,10,No
+EMP0091,40,Male,Research & Development,Research Scientist,2,3,10,2,2,2,4464,14.7,3.86,3,7.14,2,2,41,Yes,27.0,2,8,No
+EMP0092,31,Male,Operations,Operations Analyst,2,1,8,4,2,1,3245,15.0,3.78,3,6.44,2,3,45,No,0.0,2,11,No
+EMP0093,47,Female,Sales,Account Manager,4,3,13,11,8,3,11125,16.5,3.42,3,7.11,3,3,45,No,0.0,2,5,No
+EMP0094,46,Male,Research & Development,Senior Researcher,4,5,19,15,13,0,17378,15.8,3.83,3,7.96,3,3,38,No,0.0,1,13,No
+EMP0095,31,Male,Research & Development,Research Scientist,2,5,11,6,5,1,6255,14.5,3.59,3,5.62,3,3,48,No,0.0,2,4,No
+EMP0096,42,Male,Sales,Sales Executive,3,2,12,5,4,1,8939,15.2,3.82,3,7.28,3,2,39,No,0.0,2,3,No
+EMP0097,49,Male,Research & Development,Senior Researcher,3,4,19,9,4,1,8583,15.0,4.09,4,6.05,3,2,42,Yes,22.6,1,20,No
+EMP0098,36,Male,Research & Development,Research Scientist,2,3,5,0,0,0,4333,15.7,4.82,4,7.27,2,4,51,Yes,22.0,2,4,No
+EMP0099,32,Female,Research & Development,Laboratory Technician,1,3,3,1,1,0,3668,13.5,3.73,3,5.98,2,3,39,No,0.0,1,10,No
+EMP0100,48,Male,Human Resources,Talent Partner,4,3,18,13,7,4,10472,15.8,3.67,3,5.97,2,1,41,Yes,11.6,6,7,No
+EMP0101,31,Female,Human Resources,HR Specialist,3,3,10,3,3,2,7070,18.1,4.27,4,6.87,3,3,43,No,0.0,1,20,No
+EMP0102,31,Male,Operations,Operations Coordinator,1,3,8,3,1,2,3588,17.7,3.03,2,6.17,3,1,47,Yes,37.4,10,13,No
+EMP0103,33,Female,Research & Development,Senior Researcher,3,4,14,4,4,2,8351,13.9,2.96,2,6.97,3,3,41,No,0.0,2,3,No
+EMP0104,36,Male,Human Resources,Talent Partner,3,3,8,1,1,0,6417,13.9,3.66,3,7.27,3,3,50,Yes,7.5,3,24,No
+EMP0105,51,Male,Operations,Operations Analyst,3,3,19,5,2,3,9735,15.4,3.57,3,9.13,3,4,54,No,0.0,1,17,No
+EMP0106,43,Male,Operations,Supply Chain Lead,4,3,18,9,6,1,12832,16.8,3.72,3,5.51,2,2,54,Yes,22.5,3,6,No
+EMP0107,40,Male,Sales,Account Manager,4,1,14,7,5,5,12891,17.4,3.76,3,6.97,2,3,34,No,0.0,0,4,No
+EMP0108,35,Male,Research & Development,Laboratory Technician,1,3,1,0,0,0,3508,17.4,3.82,3,9.63,3,4,57,No,0.0,1,10,No
+EMP0109,23,Female,Research & Development,Laboratory Technician,1,5,4,1,1,1,2071,16.3,3.6,3,6.71,2,2,57,No,0.0,3,11,No
+EMP0110,26,Male,Human Resources,HR Coordinator,1,3,2,0,0,0,2626,15.1,3.36,3,5.27,4,2,71,No,0.0,3,2,No
+EMP0111,46,Male,Sales,Account Manager,3,2,14,3,3,2,7229,16.7,3.64,3,6.17,3,2,35,Yes,6.1,1,10,Yes
+EMP0112,39,Male,Research & Development,Research Scientist,3,4,9,3,2,1,7534,14.2,3.74,3,5.82,3,2,67,No,0.0,1,16,No
+EMP0113,36,Female,Research & Development,Senior Researcher,4,5,16,10,5,5,13941,14.6,4.36,4,8.09,3,3,35,No,0.0,0,9,No
+EMP0114,31,Female,Sales,Sales Representative,1,4,8,4,4,1,2786,19.4,3.97,3,7.12,3,3,54,No,0.0,3,8,No
+EMP0115,37,Female,Research & Development,Senior Researcher,3,4,11,4,2,1,8587,18.8,5.0,4,9.09,4,4,61,No,0.0,0,8,No
+EMP0116,42,Female,Operations,Operations Analyst,2,3,15,7,3,3,5320,16.9,3.84,3,7.17,2,3,54,No,0.0,3,5,No
+EMP0117,30,Female,Operations,Operations Analyst,2,3,11,7,5,1,4966,13.8,4.53,4,7.79,3,3,33,No,0.0,3,18,No
+EMP0118,45,Female,Operations,Supply Chain Lead,3,4,10,5,4,1,7338,18.3,3.84,3,4.05,1,2,62,Yes,20.2,2,7,No
+EMP0119,43,Male,Sales,Sales Executive,2,4,5,3,2,1,4443,17.8,3.85,3,6.78,3,2,88,Yes,26.4,2,10,No
+EMP0120,29,Female,Sales,Sales Executive,2,4,6,2,2,1,4605,15.3,4.42,4,7.22,2,3,35,Yes,26.8,2,3,No
+EMP0121,38,Female,Sales,Account Manager,3,3,12,2,1,0,7034,13.6,2.99,2,5.47,2,4,41,No,0.0,2,8,Yes
+EMP0122,31,Male,Sales,Sales Representative,1,2,12,1,1,1,2803,15.1,3.28,3,5.05,1,2,37,Yes,14.8,4,12,Yes
+EMP0123,24,Female,Research & Development,Laboratory Technician,1,4,5,1,0,1,3586,13.7,3.57,3,8.42,4,4,55,No,0.0,1,7,No
+EMP0124,40,Male,Sales,Sales Executive,3,2,11,6,3,4,7441,14.9,3.05,2,6.06,1,3,39,No,0.0,2,7,No
+EMP0125,27,Male,Research & Development,Laboratory Technician,1,2,3,1,0,1,2697,15.4,2.94,2,6.93,2,2,55,Yes,31.1,6,9,No
+EMP0126,27,Male,Sales,Sales Representative,1,3,8,1,0,0,3245,17.1,4.05,4,6.88,2,3,42,Yes,16.1,2,12,No
+EMP0127,50,Female,Research & Development,Research Director,5,4,23,4,2,1,23055,13.8,3.79,3,7.85,3,4,49,No,0.0,1,10,No
+EMP0128,29,Female,Research & Development,Laboratory Technician,1,5,10,6,5,2,3894,14.5,3.77,3,7.37,2,3,47,No,0.0,2,30,No
+EMP0129,29,Male,Research & Development,Laboratory Technician,1,4,10,4,3,1,3732,16.3,3.98,3,7.32,2,3,35,No,0.0,2,20,No
+EMP0130,36,Male,Sales,Sales Executive,3,4,10,5,4,2,7750,16.3,4.08,4,6.7,2,4,45,Yes,7.2,1,6,No
+EMP0131,25,Male,Research & Development,Laboratory Technician,1,4,1,1,0,1,3230,15.6,3.76,3,6.87,3,3,36,No,0.0,2,17,Yes
+EMP0132,38,Male,Human Resources,HR Specialist,3,3,14,7,6,3,7765,17.0,4.35,4,8.15,3,3,34,No,0.0,1,2,Yes
+EMP0133,49,Female,Sales,Sales Director,5,1,21,7,4,4,19136,16.0,4.83,4,6.53,3,4,62,Yes,9.0,3,7,No
+EMP0134,31,Male,Research & Development,Research Scientist,2,4,4,2,2,1,5187,16.5,3.51,3,5.76,2,2,54,Yes,20.4,1,3,No
+EMP0135,35,Male,Sales,Sales Executive,2,2,5,2,2,1,3470,17.2,3.93,3,6.11,3,3,50,No,0.0,2,13,No
+EMP0136,29,Male,Research & Development,Senior Researcher,3,2,10,5,2,2,4817,16.6,3.74,3,7.22,3,3,48,Yes,27.4,2,7,No
+EMP0137,40,Female,Human Resources,Talent Partner,4,2,16,8,5,1,13303,18.1,4.4,4,7.76,2,3,81,No,0.0,1,3,No
+EMP0138,37,Male,Sales,Account Manager,3,4,14,12,11,3,8459,14.3,3.23,3,5.95,2,4,45,No,0.0,0,15,No
+EMP0139,39,Female,Operations,Supply Chain Lead,4,4,13,5,3,2,12406,15.3,3.84,3,7.43,4,2,43,No,0.0,0,4,No
+EMP0140,48,Male,Research & Development,Senior Researcher,3,5,15,14,11,1,10340,14.2,3.64,3,6.13,2,3,46,No,0.0,1,14,No
+EMP0141,44,Male,Sales,Sales Director,4,5,17,9,8,3,13553,20.7,4.86,4,8.23,3,3,59,No,0.0,3,10,No
+EMP0142,40,Female,Sales,Account Manager,3,4,15,3,2,1,7090,16.0,3.79,3,8.81,3,4,44,No,0.0,0,7,No
+EMP0143,36,Male,Human Resources,HR Specialist,3,2,11,2,1,0,7696,11.8,3.03,2,6.38,2,4,47,No,0.0,1,16,No
+EMP0144,28,Female,Sales,Sales Representative,1,4,3,2,1,1,2532,15.5,3.62,3,3.8,3,3,60,Yes,18.9,1,4,No
+EMP0145,37,Male,Sales,Account Manager,4,4,13,4,3,0,11999,13.4,3.93,3,8.93,4,3,50,No,0.0,2,2,No
+EMP0146,33,Female,Research & Development,Research Scientist,2,5,7,5,3,3,5056,16.9,4.03,4,7.25,3,3,59,No,0.0,1,4,No
+EMP0147,29,Female,Research & Development,Laboratory Technician,2,3,10,2,1,1,5374,16.9,4.09,4,7.51,3,4,41,No,0.0,0,30,No
+EMP0148,27,Female,Sales,Sales Representative,1,2,8,1,0,0,2915,15.5,3.88,3,8.75,4,3,35,No,0.0,2,5,No
+EMP0149,20,Male,Sales,Sales Executive,2,4,1,0,0,0,3923,14.2,3.58,3,5.0,1,3,66,Yes,25.1,2,6,No
+EMP0150,27,Female,Research & Development,Research Scientist,2,3,8,6,5,3,4206,16.7,3.77,3,5.74,2,2,58,No,0.0,1,23,No
+EMP0151,37,Female,Operations,Operations Coordinator,1,3,12,2,1,0,2763,15.8,3.74,3,5.33,2,2,51,Yes,26.7,1,6,No
+EMP0152,49,Male,Operations,Operations Manager,4,3,25,16,15,5,18396,13.4,3.84,3,8.29,4,3,48,No,0.0,1,13,Yes
+EMP0153,41,Male,Research & Development,Research Scientist,2,3,7,5,4,0,4752,19.1,4.38,4,8.67,4,3,47,No,0.0,0,25,No
+EMP0154,52,Female,Sales,Account Manager,4,1,21,17,16,1,14361,14.4,3.66,3,7.77,1,4,38,No,0.0,1,12,No
+EMP0155,32,Male,Research & Development,Laboratory Technician,1,5,9,6,3,2,2621,14.3,3.87,3,6.72,2,2,41,No,0.0,3,8,No
+EMP0156,36,Female,Sales,Sales Executive,3,4,16,6,3,4,10672,16.4,3.16,2,6.45,2,3,35,No,0.0,3,15,No
+EMP0157,23,Female,Research & Development,Laboratory Technician,1,5,1,1,1,0,2526,17.9,3.96,3,7.8,3,2,36,No,0.0,2,2,No
+EMP0158,40,Male,Sales,Sales Executive,2,2,7,5,3,1,3925,14.9,3.59,3,5.66,3,2,36,Yes,15.1,5,6,Yes
+EMP0159,39,Female,Operations,Supply Chain Lead,3,2,12,9,5,1,7471,15.2,4.18,4,8.93,4,2,40,No,0.0,1,20,No
+EMP0160,62,Female,Operations,Operations Manager,5,3,19,2,2,1,18254,17.1,4.77,4,7.18,3,3,66,Yes,9.1,2,5,No
+EMP0161,26,Male,Research & Development,Laboratory Technician,1,3,4,1,1,0,3081,14.1,3.26,3,6.37,2,3,36,No,0.0,1,10,No
+EMP0162,50,Female,Human Resources,HR Specialist,3,1,22,7,4,5,6804,17.8,3.83,3,6.54,3,4,45,No,0.0,0,13,No
+EMP0163,28,Male,Research & Development,Laboratory Technician,1,4,4,2,1,0,3556,19.4,4.44,4,7.27,3,3,72,Yes,21.3,4,7,No
+EMP0164,41,Male,Research & Development,Research Scientist,2,5,10,8,5,3,5858,17.0,4.13,4,7.18,4,3,62,Yes,15.4,4,13,No
+EMP0165,43,Female,Sales,Sales Executive,2,3,10,5,2,1,4838,17.5,4.03,4,6.75,2,4,44,No,0.0,3,10,No
+EMP0166,28,Male,Research & Development,Research Scientist,2,3,8,4,2,2,3913,15.9,3.86,3,5.74,4,3,41,Yes,20.1,4,15,No
+EMP0167,47,Female,Operations,Operations Manager,5,3,17,9,6,4,17273,14.4,3.62,3,6.8,3,3,31,No,0.0,2,10,No
+EMP0168,38,Male,Operations,Operations Manager,4,1,16,9,7,3,12709,15.6,4.51,4,7.54,4,4,46,No,0.0,2,2,No
+EMP0169,22,Male,Research & Development,Laboratory Technician,1,3,1,0,0,0,2356,15.2,3.28,3,5.64,2,2,56,Yes,44.0,5,5,No
+EMP0170,48,Male,Human Resources,HR Manager,4,3,18,12,7,1,10530,17.0,3.69,3,7.58,4,3,38,No,0.0,1,4,No
+EMP0171,33,Female,Research & Development,Research Scientist,2,3,4,1,1,1,5291,14.4,3.43,3,4.69,3,3,63,No,0.0,1,22,No
+EMP0172,39,Female,Sales,Account Manager,3,3,14,9,4,3,7500,17.5,3.71,3,6.0,2,3,43,Yes,7.9,1,3,No
+EMP0173,42,Female,Research & Development,Senior Researcher,3,5,10,1,1,1,7980,15.0,3.58,3,4.61,3,1,51,Yes,28.6,2,7,Yes
+EMP0174,34,Female,Human Resources,Talent Partner,4,2,13,4,2,0,11939,14.7,3.19,2,6.34,4,2,44,Yes,9.8,2,11,Yes
+EMP0175,46,Female,Research & Development,Senior Researcher,3,2,15,14,10,1,8439,16.5,4.12,4,8.41,3,4,63,No,0.0,1,6,No
+EMP0176,37,Female,Research & Development,Senior Researcher,3,2,11,7,3,0,7899,17.2,3.56,3,4.37,1,3,64,No,0.0,2,7,Yes
+EMP0177,42,Male,Sales,Sales Executive,3,2,12,9,6,4,8301,16.3,3.61,3,7.74,3,4,50,No,0.0,2,10,No
+EMP0178,53,Female,Human Resources,HR Manager,5,3,16,9,6,7,20481,15.5,3.6,3,6.73,3,3,41,No,0.0,0,5,No
+EMP0179,46,Female,Operations,Supply Chain Lead,3,4,19,10,9,5,8940,16.2,3.82,3,5.13,2,2,44,Yes,21.8,3,10,No
+EMP0180,33,Female,Operations,Operations Analyst,2,4,9,6,5,3,5616,14.4,3.83,3,5.06,2,2,83,Yes,14.1,0,15,No
+EMP0181,20,Male,Operations,Operations Coordinator,1,3,1,0,0,0,2633,13.9,4.22,4,7.79,4,3,70,Yes,13.6,3,5,No
+EMP0182,34,Male,Operations,Operations Analyst,2,3,10,3,2,1,3788,14.0,3.27,3,6.38,1,3,45,No,0.0,4,4,No
+EMP0183,35,Female,Sales,Sales Executive,2,2,4,1,1,0,5107,14.8,3.4,3,5.57,3,3,35,No,0.0,2,26,No
+EMP0184,28,Male,Research & Development,Research Scientist,2,3,9,5,2,2,4828,16.6,3.75,3,8.3,3,3,60,No,0.0,0,26,No
+EMP0185,40,Male,Operations,Supply Chain Lead,3,3,11,1,0,0,6691,17.1,4.34,4,6.81,4,4,39,Yes,5.6,0,8,No
+EMP0186,37,Female,Sales,Account Manager,3,4,18,10,5,1,8953,18.0,4.88,4,7.58,3,3,65,No,0.0,1,9,No
+EMP0187,32,Male,Research & Development,Senior Researcher,3,4,11,9,4,2,8387,11.3,3.55,3,6.09,3,3,41,No,0.0,3,9,No
+EMP0188,32,Male,Research & Development,Laboratory Technician,1,3,3,1,1,0,2413,15.6,3.32,3,6.77,3,3,43,No,0.0,1,6,No
+EMP0189,36,Male,Operations,Operations Analyst,3,2,14,6,5,5,8480,16.6,3.92,3,5.76,3,3,34,Yes,9.4,3,8,No
+EMP0190,37,Male,Research & Development,Research Scientist,3,3,18,9,7,0,11931,19.0,4.55,4,7.58,4,4,78,No,0.0,1,2,No
+EMP0191,31,Female,Human Resources,HR Specialist,2,4,12,2,1,0,4885,17.1,4.22,4,6.15,2,2,36,No,0.0,0,3,No
+EMP0192,40,Female,Research & Development,Laboratory Technician,2,2,11,5,3,3,5021,18.2,4.04,4,4.42,2,2,59,Yes,33.2,3,7,No
+EMP0193,33,Female,Research & Development,Research Scientist,2,2,10,6,3,1,3964,14.0,3.29,3,7.76,3,4,46,No,0.0,1,5,No
+EMP0194,39,Female,Operations,Supply Chain Lead,3,2,12,5,3,3,10088,17.2,4.33,4,7.63,3,3,40,No,0.0,1,3,No
+EMP0195,31,Female,Research & Development,Research Scientist,2,4,12,7,5,5,4942,17.3,4.2,4,9.9,3,4,43,No,0.0,1,8,No
+EMP0196,31,Male,Research & Development,Laboratory Technician,1,4,8,6,3,1,2659,18.6,4.49,4,8.34,3,4,68,No,0.0,1,14,No
+EMP0197,36,Female,Sales,Sales Representative,1,3,1,0,0,0,2839,18.7,4.66,4,7.96,3,3,102,Yes,14.9,1,5,No
+EMP0198,37,Male,Operations,Operations Coordinator,2,3,6,4,4,1,5064,17.4,4.09,4,5.53,3,3,62,No,0.0,0,10,No
+EMP0199,48,Male,Research & Development,Senior Researcher,4,2,18,7,5,2,16575,16.4,3.82,3,4.73,2,3,35,No,0.0,1,7,No
+EMP0200,32,Female,Research & Development,Laboratory Technician,1,5,2,1,1,0,2619,15.7,3.76,3,6.93,3,3,59,No,0.0,1,15,No
+EMP0201,26,Female,Operations,Operations Analyst,2,2,7,2,1,1,4366,17.2,3.78,3,8.91,3,3,42,No,0.0,1,3,No
+EMP0202,39,Male,Human Resources,HR Manager,4,1,20,11,5,5,13022,16.1,4.81,4,8.76,3,2,43,Yes,21.9,3,4,Yes
+EMP0203,27,Female,Sales,Sales Representative,1,3,6,2,1,1,3345,14.2,3.42,3,6.56,3,3,46,No,0.0,3,6,Yes
+EMP0204,30,Male,Research & Development,Laboratory Technician,2,2,5,2,2,1,5193,19.7,4.4,4,6.28,2,4,48,No,0.0,1,4,No
+EMP0205,28,Male,Research & Development,Laboratory Technician,2,2,6,2,1,1,4906,14.3,3.48,3,6.76,3,2,54,Yes,28.7,3,19,Yes
+EMP0206,23,Male,Research & Development,Research Scientist,2,4,4,2,1,1,9007,15.8,3.75,3,7.27,3,4,45,No,0.0,0,3,No
+EMP0207,21,Male,Research & Development,Laboratory Technician,1,4,2,2,2,0,2400,18.6,4.07,4,6.87,4,2,60,Yes,21.7,4,6,Yes
+EMP0208,32,Female,Sales,Sales Executive,2,2,8,5,3,1,4962,14.9,3.42,3,7.24,2,4,45,Yes,8.1,2,30,No
+EMP0209,39,Male,Research & Development,Research Scientist,3,3,16,10,5,1,8989,15.1,3.89,3,9.79,3,3,49,No,0.0,3,3,No
+EMP0210,40,Male,Sales,Sales Director,4,3,18,8,6,3,13579,19.4,4.51,4,8.45,3,3,44,No,0.0,3,9,No
+EMP0211,39,Male,Operations,Operations Analyst,3,1,10,4,3,1,6939,15.3,3.66,3,8.01,2,2,55,Yes,4.2,1,7,No
+EMP0212,26,Female,Sales,Sales Representative,1,2,7,1,1,0,3097,16.8,4.25,4,5.09,2,4,40,No,0.0,1,12,No
+EMP0213,34,Female,Research & Development,Laboratory Technician,1,4,1,0,0,0,2638,13.8,4.05,4,7.56,2,4,54,Yes,12.1,1,11,Yes
+EMP0214,33,Female,Operations,Operations Analyst,2,3,12,7,6,4,6935,14.8,3.35,3,6.06,3,2,46,No,0.0,3,10,No
+EMP0215,32,Male,Operations,Operations Coordinator,1,5,7,6,3,2,3515,18.5,4.42,4,8.43,2,4,65,No,0.0,3,16,No
+EMP0216,30,Female,Operations,Operations Coordinator,1,3,3,2,2,1,3028,13.1,2.82,2,7.03,2,2,41,Yes,24.1,6,16,Yes
+EMP0217,36,Female,Research & Development,Senior Researcher,4,2,13,1,1,0,12141,15.5,4.35,4,8.65,4,4,61,No,0.0,0,5,No
+EMP0218,44,Male,Research & Development,Research Director,4,4,15,3,3,0,11688,15.9,4.01,4,7.12,4,3,51,No,0.0,2,5,Yes
+EMP0219,22,Male,Human Resources,HR Coordinator,1,3,3,1,1,0,2480,14.7,3.59,3,7.0,3,4,63,No,0.0,2,13,No
+EMP0220,38,Male,Research & Development,Research Scientist,3,3,11,9,7,5,8103,15.2,3.6,3,5.11,1,3,49,Yes,18.9,3,10,No
+EMP0221,35,Male,Research & Development,Research Scientist,3,4,11,1,0,0,6707,17.2,4.59,4,8.18,3,4,43,No,0.0,2,11,Yes
+EMP0222,31,Male,Sales,Sales Representative,1,2,3,2,1,0,3004,18.2,3.75,3,6.29,1,4,40,Yes,12.7,0,9,Yes
+EMP0223,21,Male,Sales,Sales Representative,1,4,1,0,0,0,3190,16.9,4.01,4,6.66,1,2,47,Yes,16.2,0,6,Yes
+EMP0224,39,Male,Human Resources,HR Specialist,3,4,9,5,3,2,4912,12.3,3.28,3,7.55,3,2,44,Yes,37.7,7,13,Yes
+EMP0225,42,Female,Research & Development,Senior Researcher,3,3,17,9,5,5,7648,14.7,3.21,3,5.54,2,2,44,No,0.0,0,5,No
+EMP0226,39,Male,Human Resources,HR Specialist,2,5,7,1,1,0,5071,16.2,3.91,3,7.56,3,3,47,Yes,4.0,2,30,Yes
+EMP0227,45,Male,Research & Development,Research Director,5,5,19,5,4,3,22676,16.0,3.09,2,7.28,2,4,33,No,0.0,1,28,No
+EMP0228,39,Female,Sales,Account Manager,3,2,11,6,6,1,6166,15.2,3.55,3,7.37,3,4,42,No,0.0,1,35,No
+EMP0229,30,Male,Sales,Sales Representative,1,3,11,5,3,3,3520,15.2,3.58,3,8.47,4,2,45,No,0.0,2,10,Yes
+EMP0230,42,Male,Research & Development,Research Scientist,2,4,6,4,3,1,4298,16.9,3.1,2,7.13,2,4,36,Yes,7.0,2,7,No
+EMP0231,36,Male,Research & Development,Senior Researcher,4,2,14,6,5,4,12743,15.1,4.06,4,6.66,3,3,39,No,0.0,1,22,No
+EMP0232,34,Male,Sales,Sales Executive,3,3,14,12,11,1,6872,16.9,3.69,3,6.7,2,4,36,No,0.0,1,9,No
+EMP0233,60,Male,Human Resources,Talent Partner,4,2,17,8,7,3,12011,15.7,3.64,3,6.26,2,3,44,No,0.0,1,15,No
+EMP0234,43,Male,Sales,Sales Director,4,4,18,13,7,7,15526,15.8,3.99,3,5.9,2,3,42,No,0.0,2,15,No
+EMP0235,34,Male,Human Resources,HR Manager,4,3,15,4,1,1,10796,14.3,3.46,3,7.5,4,2,42,No,0.0,1,5,No
+EMP0236,41,Female,Operations,Supply Chain Lead,4,4,20,6,6,4,14105,16.3,3.13,2,5.61,2,4,33,No,0.0,0,13,No
+EMP0237,20,Female,Sales,Sales Representative,2,3,1,1,1,0,4287,18.3,4.48,4,7.41,3,2,59,No,0.0,2,15,Yes
+EMP0238,35,Male,Operations,Operations Analyst,2,2,10,4,3,1,5603,19.7,5.0,4,8.57,3,4,64,Yes,9.0,1,8,No
+EMP0239,49,Male,Research & Development,Senior Researcher,4,5,14,7,6,2,12411,18.3,4.24,4,7.88,4,3,37,No,0.0,2,3,No
+EMP0240,34,Male,Research & Development,Senior Researcher,3,2,8,5,4,1,9647,17.7,4.29,4,8.36,3,4,45,No,0.0,1,22,No
+EMP0241,26,Female,Operations,Operations Coordinator,1,1,6,2,2,0,3069,14.0,3.59,3,7.36,3,3,42,No,0.0,7,30,No
+EMP0242,34,Female,Operations,Operations Coordinator,1,3,6,1,1,0,2875,13.0,3.46,3,5.87,2,4,49,No,0.0,0,9,No
+EMP0243,29,Male,Research & Development,Research Scientist,3,4,10,6,5,2,14916,19.6,4.4,4,9.74,4,3,43,No,0.0,4,7,No
+EMP0244,26,Male,Sales,Sales Executive,2,3,7,1,1,0,4394,16.9,4.04,4,4.29,2,3,57,No,0.0,0,3,No
+EMP0245,32,Male,Sales,Sales Executive,2,1,6,3,1,2,4262,16.3,3.85,3,6.18,2,3,35,Yes,16.7,2,10,Yes
+EMP0246,30,Female,Operations,Operations Analyst,2,3,11,6,2,4,4884,18.3,3.7,3,5.61,3,3,53,Yes,34.7,27,6,Yes
+EMP0247,42,Female,Sales,Account Manager,4,2,15,11,7,3,10863,15.1,4.03,4,8.53,3,3,49,Yes,7.5,2,3,Yes
+EMP0248,32,Male,Sales,Sales Executive,3,1,12,7,6,0,7150,11.9,3.57,3,6.14,3,1,34,Yes,31.1,1,16,No
+EMP0249,30,Female,Research & Development,Laboratory Technician,1,4,1,0,0,0,2498,13.8,3.95,3,9.64,3,3,44,No,0.0,2,13,No
+EMP0250,38,Male,Sales,Sales Executive,3,2,16,6,4,4,9073,15.5,3.9,3,7.49,3,4,35,No,0.0,2,6,No
+EMP0251,32,Female,Sales,Sales Representative,1,2,6,3,2,0,3211,16.4,3.87,3,4.62,1,3,77,Yes,24.9,1,26,Yes
+EMP0252,30,Female,Operations,Operations Coordinator,1,3,7,5,3,1,3360,16.9,3.34,3,5.59,3,3,43,No,0.0,0,8,No
+EMP0253,45,Male,Sales,Account Manager,4,3,14,10,8,5,11985,17.2,3.81,3,8.51,3,4,40,No,0.0,1,9,No
+EMP0254,21,Male,Research & Development,Laboratory Technician,1,3,2,2,1,1,2555,11.9,3.56,3,5.8,2,3,35,No,0.0,0,8,Yes
+EMP0255,36,Female,Research & Development,Research Scientist,2,3,8,4,2,1,4003,19.8,3.75,3,6.19,2,3,51,No,0.0,3,18,No
+EMP0256,37,Male,Operations,Supply Chain Lead,3,2,14,2,1,1,8072,16.3,4.14,4,7.75,3,2,41,Yes,14.9,2,13,No
+EMP0257,38,Female,Operations,Supply Chain Lead,3,4,13,4,3,2,9367,19.1,4.38,4,7.84,2,4,53,No,0.0,1,2,No
+EMP0258,39,Male,Research & Development,Research Scientist,2,3,17,10,7,3,5762,18.7,4.58,4,6.63,3,3,71,No,0.0,0,9,No
+EMP0259,30,Female,Research & Development,Research Scientist,2,3,11,6,5,4,5206,16.3,3.93,3,5.32,2,2,58,Yes,23.7,2,15,Yes
+EMP0260,46,Male,Sales,Account Manager,3,3,11,1,1,0,7685,15.5,3.73,3,5.54,3,3,36,No,0.0,3,3,No
+EMP0261,42,Male,Research & Development,Research Scientist,2,3,10,8,3,3,5206,13.5,3.4,3,5.51,3,4,43,No,0.0,1,15,No
+EMP0262,33,Male,Operations,Operations Coordinator,1,2,4,2,1,1,3119,14.0,3.72,3,7.52,3,3,34,Yes,16.8,1,13,No
+EMP0263,28,Male,Research & Development,Research Scientist,2,2,9,4,2,2,6588,16.3,4.01,4,7.42,2,3,41,No,0.0,0,4,No
+EMP0264,27,Male,Research & Development,Senior Researcher,3,4,8,5,3,3,8300,15.1,4.21,4,8.17,4,3,62,No,0.0,1,7,No
+EMP0265,45,Female,Human Resources,Talent Partner,3,3,11,5,3,2,7686,19.0,4.07,4,7.64,3,4,38,No,0.0,1,3,No
+EMP0266,34,Male,Research & Development,Laboratory Technician,2,4,9,4,1,3,4836,16.1,3.78,3,6.94,4,3,56,Yes,8.9,2,6,No
+EMP0267,24,Male,Research & Development,Laboratory Technician,1,4,5,1,0,1,3052,20.9,4.62,4,7.58,2,3,43,Yes,16.1,0,7,No
+EMP0268,51,Male,Research & Development,Senior Researcher,4,3,20,12,10,10,14199,15.7,3.93,3,5.15,2,4,58,No,0.0,1,14,No
+EMP0269,34,Male,Research & Development,Senior Researcher,3,5,11,4,2,2,7633,15.3,3.85,3,6.88,4,1,39,No,0.0,1,16,No
+EMP0270,42,Female,Research & Development,Research Director,4,4,23,11,9,1,15393,17.0,3.86,3,6.84,3,3,38,Yes,20.9,2,10,No
+EMP0271,42,Female,Research & Development,Senior Researcher,3,4,10,4,2,2,8933,18.5,5.0,4,7.83,4,3,80,No,0.0,3,7,No
+EMP0272,33,Male,Research & Development,Senior Researcher,3,4,10,2,1,0,7882,16.5,3.45,3,7.21,3,3,40,No,0.0,2,15,Yes
+EMP0273,28,Female,Research & Development,Laboratory Technician,1,3,8,3,1,1,3055,18.2,3.86,3,7.59,4,4,62,No,0.0,0,9,No
+EMP0274,34,Female,Sales,Sales Representative,1,2,1,1,0,1,2814,18.7,4.29,4,7.97,3,4,50,No,0.0,2,11,No
+EMP0275,35,Female,Operations,Operations Analyst,2,3,9,5,3,2,3993,17.8,3.76,3,6.68,4,3,37,No,0.0,0,16,No
+EMP0276,41,Male,Research & Development,Research Scientist,2,2,8,4,3,1,5465,16.5,3.52,3,6.35,2,3,41,Yes,4.0,3,14,No
+EMP0277,35,Male,Research & Development,Laboratory Technician,1,3,13,8,7,0,3235,15.1,3.72,3,7.87,3,4,45,No,0.0,0,11,No
+EMP0278,34,Male,Sales,Sales Executive,2,1,6,2,1,1,3894,17.5,3.76,3,6.29,3,3,59,Yes,24.3,28,13,Yes
+EMP0279,20,Female,Operations,Operations Coordinator,1,1,1,1,0,1,2774,17.3,3.91,3,8.08,4,4,40,No,0.0,2,6,No
+EMP0280,22,Female,Operations,Operations Coordinator,1,4,3,2,1,0,2934,16.8,4.48,4,7.41,3,3,53,No,0.0,2,5,No
+EMP0281,38,Male,Research & Development,Research Scientist,2,4,8,1,1,0,4354,15.1,3.71,3,4.3,1,3,52,No,0.0,2,29,No
+EMP0282,41,Male,Research & Development,Research Director,5,4,22,20,9,5,25555,17.1,4.31,4,4.92,3,2,52,Yes,18.1,2,5,No
+EMP0283,27,Female,Research & Development,Laboratory Technician,1,3,3,1,0,0,3217,18.0,3.98,3,6.37,2,3,81,Yes,14.0,1,16,No
+EMP0284,41,Female,Research & Development,Research Scientist,3,4,10,2,2,1,10526,17.1,4.17,4,6.63,3,3,55,No,0.0,1,7,No
+EMP0285,52,Male,Sales,Account Manager,4,4,21,1,1,0,13452,15.2,3.46,3,6.18,3,2,49,Yes,10.4,6,14,Yes
+EMP0286,25,Female,Sales,Sales Representative,1,3,6,1,1,0,2935,16.0,3.87,3,8.37,4,3,32,No,0.0,1,2,No
+EMP0287,25,Male,Research & Development,Laboratory Technician,1,4,6,3,1,1,2839,16.0,4.01,4,5.81,3,2,68,Yes,8.4,1,3,No
+EMP0288,33,Male,Research & Development,Laboratory Technician,2,3,7,2,1,1,5258,15.4,4.21,4,4.3,2,3,58,No,0.0,4,17,No
+EMP0289,41,Male,Sales,Sales Executive,3,3,12,11,5,5,8027,19.1,4.64,4,7.11,1,3,48,Yes,17.3,1,2,Yes
+EMP0290,33,Female,Research & Development,Laboratory Technician,2,4,6,4,3,2,5522,15.2,4.07,4,8.98,4,3,45,No,0.0,2,6,No
+EMP0291,50,Female,Operations,Supply Chain Lead,4,5,14,7,6,1,11206,15.9,3.7,3,7.35,2,3,32,Yes,14.9,4,22,Yes
+EMP0292,29,Male,Research & Development,Laboratory Technician,2,3,6,2,1,0,5066,15.0,3.61,3,5.96,3,3,55,Yes,7.5,3,16,Yes
+EMP0293,34,Male,Human Resources,HR Specialist,2,3,7,1,1,0,4134,17.4,3.94,3,7.67,4,4,44,Yes,13.5,1,7,Yes
+EMP0294,52,Male,Research & Development,Research Director,5,3,20,11,7,5,17683,17.5,4.61,4,5.22,2,3,79,Yes,6.8,1,5,Yes
+EMP0295,31,Male,Operations,Operations Analyst,2,3,8,4,3,2,4962,15.4,4.12,4,7.15,3,3,53,No,0.0,1,25,No
+EMP0296,38,Male,Human Resources,HR Specialist,2,5,11,5,2,0,3574,17.9,4.01,4,6.88,3,3,46,No,0.0,1,5,Yes
+EMP0297,40,Male,Human Resources,HR Specialist,3,3,13,9,5,2,7223,16.1,4.31,4,5.57,2,3,84,No,0.0,3,11,No
+EMP0298,48,Male,Operations,Supply Chain Lead,4,3,18,4,1,1,12368,15.5,3.5,3,6.2,1,2,44,No,0.0,6,21,No
+EMP0299,30,Male,Operations,Operations Coordinator,1,3,8,2,2,0,2889,17.6,3.73,3,6.09,2,2,73,No,0.0,1,12,No
+EMP0300,36,Male,Sales,Sales Executive,2,3,7,0,0,0,4718,15.5,4.02,4,8.23,2,3,31,No,0.0,2,21,No
+EMP0301,30,Female,Operations,Operations Analyst,2,1,8,4,2,1,4542,16.2,3.93,3,7.04,3,2,91,No,0.0,2,6,No
+EMP0302,30,Male,Research & Development,Research Scientist,2,4,11,5,4,3,5325,13.8,3.11,2,4.17,2,3,62,No,0.0,1,4,No
+EMP0303,46,Female,Sales,Sales Executive,3,4,11,8,6,3,6783,14.7,3.19,2,5.49,3,3,37,No,0.0,1,14,No
+EMP0304,42,Female,Sales,Sales Executive,3,3,15,12,9,4,11103,18.3,4.77,4,7.96,1,3,80,No,0.0,1,19,No
+EMP0305,28,Female,Operations,Operations Analyst,2,2,5,2,2,0,4055,16.6,3.52,3,7.12,3,4,30,No,0.0,2,13,No
+EMP0306,40,Male,Sales,Sales Executive,3,3,16,10,7,4,7053,15.3,3.88,3,7.19,3,2,35,No,0.0,2,4,No
+EMP0307,26,Male,Research & Development,Senior Researcher,3,4,7,2,1,1,6170,17.7,3.76,3,7.47,3,4,54,No,0.0,0,38,Yes
+EMP0308,25,Female,Sales,Sales Representative,1,2,5,3,2,0,3244,19.7,4.41,4,8.56,3,3,64,No,0.0,2,3,No
+EMP0309,39,Male,Research & Development,Research Scientist,2,4,5,0,0,0,3721,15.6,3.49,3,4.78,2,3,52,No,0.0,1,10,No
+EMP0310,33,Male,Research & Development,Laboratory Technician,2,4,8,7,4,4,4191,15.6,4.07,4,7.41,2,3,36,Yes,17.9,2,21,Yes
+EMP0311,34,Male,Sales,Sales Executive,2,4,8,7,3,1,3925,16.2,3.89,3,9.03,4,3,37,No,0.0,2,9,No
+EMP0312,20,Female,Sales,Sales Executive,2,2,1,0,0,0,4518,16.0,3.86,3,6.6,2,3,39,No,0.0,1,14,Yes
+EMP0313,26,Male,Research & Development,Laboratory Technician,1,3,6,3,2,2,3705,18.6,3.84,3,6.84,3,2,53,Yes,20.5,4,2,No
+EMP0314,41,Female,Research & Development,Senior Researcher,3,4,17,3,1,1,7780,16.3,3.98,3,7.01,4,2,47,Yes,8.8,1,14,Yes
+EMP0315,36,Male,Research & Development,Laboratory Technician,2,2,6,4,3,3,5033,17.5,3.62,3,4.37,1,3,66,No,0.0,1,4,No
+EMP0316,44,Male,Research & Development,Senior Researcher,3,3,12,7,5,1,5640,16.2,3.83,3,7.26,3,1,36,No,0.0,2,10,No
+EMP0317,27,Female,Research & Development,Laboratory Technician,1,4,1,0,0,0,2573,16.6,4.03,4,7.07,2,4,56,No,0.0,4,3,No
+EMP0318,38,Male,Operations,Operations Analyst,3,2,8,5,5,0,7549,14.9,3.56,3,5.67,1,3,35,Yes,22.0,4,15,Yes
+EMP0319,32,Female,Research & Development,Research Scientist,3,3,13,10,5,3,7962,16.0,3.94,3,6.88,3,3,72,Yes,31.4,4,13,No
+EMP0320,33,Male,Human Resources,HR Specialist,2,5,6,3,2,0,4842,17.7,4.0,4,6.89,3,4,53,No,0.0,0,10,No
+EMP0321,27,Male,Human Resources,HR Coordinator,2,3,8,3,1,2,3210,16.2,4.29,4,8.88,3,4,43,No,0.0,2,17,Yes
+EMP0322,24,Female,Sales,Sales Executive,2,3,5,4,3,1,4055,17.1,3.69,3,6.6,2,3,41,No,0.0,3,13,Yes
+EMP0323,33,Male,Research & Development,Senior Researcher,3,4,9,1,0,0,8306,18.3,3.91,3,7.73,3,4,53,Yes,9.7,1,3,No
+EMP0324,37,Male,Sales,Sales Representative,1,2,6,3,3,1,3116,14.6,3.56,3,4.8,1,2,62,Yes,26.6,4,17,Yes
+EMP0325,43,Female,Operations,Operations Manager,4,2,21,14,7,1,14650,19.3,4.46,4,7.2,3,1,49,Yes,20.5,4,14,No
+EMP0326,40,Female,Sales,Account Manager,3,3,15,10,6,3,7611,16.6,3.42,3,6.94,2,4,43,No,0.0,1,5,No
+EMP0327,31,Female,Operations,Operations Coordinator,2,3,6,3,2,0,3672,16.3,3.42,3,8.0,4,4,36,No,0.0,1,9,No
+EMP0328,20,Male,Sales,Sales Representative,1,2,1,1,1,1,2435,14.9,3.69,3,8.11,3,2,43,No,0.0,1,6,Yes
+EMP0329,44,Male,Sales,Account Manager,3,1,12,3,2,1,10836,15.9,3.81,3,5.32,3,2,62,No,0.0,0,32,No
+EMP0330,20,Female,Research & Development,Laboratory Technician,1,5,1,1,1,0,2338,14.5,3.25,3,7.19,3,4,59,No,0.0,2,4,No
+EMP0331,36,Male,Operations,Supply Chain Lead,3,1,9,4,3,3,5828,19.0,3.82,3,4.99,2,2,65,Yes,30.7,2,7,No
+EMP0332,33,Male,Research & Development,Laboratory Technician,2,4,6,3,2,1,5244,16.0,3.79,3,7.57,3,3,39,No,0.0,1,9,No
+EMP0333,40,Female,Operations,Supply Chain Lead,3,3,11,4,3,1,6188,14.1,3.09,2,7.49,3,4,32,Yes,10.9,1,10,No
+EMP0334,30,Male,Operations,Operations Analyst,2,3,9,5,3,2,5835,13.8,3.56,3,6.83,2,4,54,No,0.0,1,7,No
+EMP0335,34,Male,Research & Development,Research Director,4,3,14,12,9,2,19102,14.4,3.69,3,6.53,3,3,37,No,0.0,2,10,No
+EMP0336,29,Male,Sales,Sales Executive,2,2,5,4,2,2,4331,14.5,3.58,3,6.96,3,3,65,Yes,9.2,3,13,No
+EMP0337,24,Male,Research & Development,Laboratory Technician,1,4,3,3,2,1,3114,18.0,4.41,4,7.77,3,4,58,No,0.0,3,5,No
+EMP0338,29,Female,Operations,Operations Analyst,2,3,10,4,2,2,3616,14.4,3.95,3,7.04,3,3,48,No,0.0,0,7,No
+EMP0339,39,Female,Research & Development,Research Scientist,2,3,10,5,4,2,5933,15.9,4.13,4,8.01,3,2,38,No,0.0,4,27,No
+EMP0340,27,Male,Human Resources,HR Specialist,2,3,8,1,0,0,3134,12.7,3.52,3,7.29,3,1,44,No,0.0,4,17,No
+EMP0341,41,Male,Research & Development,Research Scientist,3,3,10,2,2,1,6604,18.7,4.1,4,7.23,3,3,46,No,0.0,1,17,No
+EMP0342,45,Male,Human Resources,Talent Partner,4,2,15,7,3,2,11725,15.3,3.43,3,4.61,2,4,49,No,0.0,4,3,No
+EMP0343,39,Male,Operations,Operations Analyst,2,3,4,3,2,1,4616,17.5,4.22,4,7.62,4,3,72,No,0.0,0,30,No
+EMP0344,43,Male,Sales,Account Manager,4,2,14,4,2,0,10337,15.6,4.24,4,8.68,4,4,36,No,0.0,1,8,No
+EMP0345,33,Female,Operations,Operations Coordinator,1,3,6,2,1,1,2588,17.2,3.62,3,6.57,2,4,41,No,0.0,0,18,No
+EMP0346,38,Female,Operations,Supply Chain Lead,3,2,13,7,4,2,6104,19.5,4.38,4,8.37,4,4,43,No,0.0,0,10,No
+EMP0347,41,Male,Human Resources,Talent Partner,3,3,10,4,3,1,12872,17.4,4.35,4,7.62,4,3,66,No,0.0,2,2,No
+EMP0348,20,Female,Research & Development,Laboratory Technician,1,3,1,0,0,0,2523,15.0,3.64,3,6.81,2,3,49,No,0.0,2,7,No
+EMP0349,20,Male,Sales,Sales Representative,1,3,1,1,1,0,2470,16.1,3.5,3,6.04,1,2,53,Yes,40.3,4,17,Yes
+EMP0350,46,Female,Research & Development,Senior Researcher,4,3,14,6,2,3,14841,19.9,5.0,4,8.21,4,3,72,Yes,14.7,2,18,No
+EMP0351,36,Male,Sales,Sales Representative,2,4,10,5,3,0,5068,17.0,3.71,3,5.73,3,2,48,No,0.0,2,11,No
+EMP0352,47,Male,Research & Development,Senior Researcher,4,4,17,11,10,3,14993,17.8,4.16,4,5.26,2,4,45,No,0.0,0,4,No
+EMP0353,36,Female,Sales,Sales Executive,3,4,11,3,2,1,6968,18.3,4.18,4,7.63,3,3,63,No,0.0,1,19,Yes
+EMP0354,37,Male,Sales,Sales Representative,1,2,2,1,1,1,3097,16.0,4.19,4,7.7,2,3,71,No,0.0,1,5,No
+EMP0355,26,Male,Sales,Sales Representative,1,3,3,1,1,0,2770,16.5,3.45,3,5.31,4,2,52,Yes,27.5,29,10,Yes
+EMP0356,41,Male,Sales,Account Manager,3,1,11,8,5,3,7159,15.0,3.63,3,6.14,2,2,38,No,0.0,4,13,No
+EMP0357,37,Female,Operations,Operations Analyst,2,3,7,1,1,0,4835,13.1,4.06,4,9.46,3,3,40,No,0.0,0,14,No
+EMP0358,54,Female,Operations,Operations Manager,4,3,12,7,3,3,11027,16.3,4.18,4,7.57,4,3,71,No,0.0,5,13,No
+EMP0359,42,Male,Sales,Account Manager,4,4,22,7,6,4,13805,16.3,4.23,4,9.9,4,3,54,No,0.0,4,5,No
+EMP0360,25,Female,Sales,Sales Representative,1,3,6,5,3,3,3428,16.4,3.81,3,7.3,4,4,42,No,0.0,2,6,No
+EMP0361,31,Female,Human Resources,Talent Partner,3,3,12,3,2,2,8271,17.8,4.07,4,6.6,3,3,32,No,0.0,1,4,No
+EMP0362,42,Male,Research & Development,Research Scientist,2,3,9,5,4,2,4857,17.2,4.19,4,6.29,3,2,58,No,0.0,1,15,No
+EMP0363,41,Male,Research & Development,Senior Researcher,3,2,14,2,1,1,9528,19.0,3.86,3,5.0,1,4,55,No,0.0,0,14,No
+EMP0364,31,Male,Research & Development,Laboratory Technician,1,4,4,3,3,1,2514,16.1,4.15,4,5.6,3,3,58,No,0.0,2,5,No
+EMP0365,56,Male,Sales,Account Manager,3,2,13,2,2,1,7588,12.7,3.57,3,5.79,2,3,37,Yes,23.6,0,17,No
+EMP0366,41,Male,Sales,Account Manager,3,1,14,11,6,5,7259,16.2,3.71,3,8.22,4,4,41,No,0.0,0,17,No
+EMP0367,32,Male,Operations,Operations Analyst,3,4,13,4,2,3,7621,15.8,4.03,4,7.15,4,3,60,No,0.0,2,20,No
+EMP0368,38,Male,Sales,Account Manager,3,5,15,8,7,5,9075,14.2,3.68,3,5.99,3,2,30,Yes,20.6,1,13,No
+EMP0369,23,Male,Research & Development,Laboratory Technician,1,4,3,1,0,0,3183,16.1,3.99,3,9.45,4,4,45,No,0.0,3,14,No
+EMP0370,32,Female,Operations,Operations Analyst,2,3,8,1,1,1,4816,15.6,4.1,4,8.38,3,4,33,No,0.0,0,7,No
+EMP0371,37,Male,Operations,Supply Chain Lead,3,4,18,5,2,1,8459,16.0,4.19,4,7.58,4,3,36,No,0.0,1,8,No
+EMP0372,30,Female,Research & Development,Research Scientist,2,3,11,5,2,3,5018,17.6,3.57,3,7.62,3,3,61,No,0.0,1,19,No
+EMP0373,36,Female,Research & Development,Research Director,4,3,17,2,1,1,16097,15.6,3.54,3,5.03,3,3,46,Yes,25.1,7,6,No
+EMP0374,37,Female,Research & Development,Laboratory Technician,1,3,2,1,1,1,2252,13.2,2.8,2,6.83,3,2,39,Yes,15.5,0,5,No
+EMP0375,35,Female,Research & Development,Laboratory Technician,2,5,8,6,5,2,4507,18.6,3.96,3,7.15,3,3,54,No,0.0,1,14,No
+EMP0376,32,Female,Research & Development,Research Scientist,2,5,12,9,6,2,5535,15.2,3.64,3,6.23,2,3,42,No,0.0,1,2,No
+EMP0377,38,Male,Human Resources,HR Specialist,2,3,11,1,1,1,5747,16.1,4.55,4,7.86,4,3,43,No,0.0,1,6,No
+EMP0378,41,Female,Sales,Sales Executive,3,2,8,3,2,0,6410,14.7,4.01,4,6.04,3,2,47,Yes,31.8,6,21,Yes
+EMP0379,46,Male,Research & Development,Senior Researcher,4,4,12,5,2,1,12481,17.7,4.55,4,6.58,4,3,68,No,0.0,2,24,No
+EMP0380,43,Female,Operations,Operations Analyst,3,2,9,5,3,3,5946,14.0,3.9,3,8.81,3,3,47,No,0.0,1,18,No
+EMP0381,40,Male,Sales,Sales Executive,3,4,14,7,4,2,7476,14.2,3.71,3,8.36,3,4,40,No,0.0,2,10,No
+EMP0382,37,Male,Human Resources,HR Specialist,2,2,5,1,1,0,4525,15.0,3.61,3,7.46,4,3,50,No,0.0,2,5,No
+EMP0383,48,Male,Operations,Operations Manager,4,1,13,5,2,4,14925,19.0,4.39,4,5.79,3,4,51,No,0.0,1,3,No
+EMP0384,40,Female,Sales,Sales Executive,3,3,12,3,1,1,6717,16.4,3.19,2,4.88,3,3,40,No,0.0,1,7,No
+EMP0385,27,Male,Research & Development,Laboratory Technician,1,3,8,4,3,2,2844,17.2,3.89,3,8.49,2,3,46,No,0.0,2,3,No
+EMP0386,37,Male,Human Resources,HR Coordinator,1,4,6,1,0,0,2699,15.3,3.5,3,7.3,3,4,44,No,0.0,1,30,Yes
+EMP0387,26,Male,Operations,Operations Coordinator,1,1,4,2,2,0,2168,15.2,3.78,3,8.05,3,4,61,Yes,5.4,1,7,No
+EMP0388,41,Male,Human Resources,HR Specialist,3,4,15,2,1,1,8864,16.0,3.56,3,5.44,2,2,30,No,0.0,1,8,Yes
+EMP0389,41,Female,Research & Development,Research Scientist,3,2,22,3,1,1,8113,19.1,4.05,4,6.92,3,3,52,No,0.0,3,16,No
+EMP0390,46,Female,Operations,Operations Manager,5,1,20,15,13,10,21039,15.1,3.34,3,5.88,2,2,56,Yes,8.5,3,3,No
+EMP0391,34,Male,Sales,Sales Executive,3,3,9,3,2,1,7759,15.1,3.69,3,6.55,2,3,60,Yes,10.9,4,8,No
+EMP0392,37,Male,Research & Development,Senior Researcher,3,3,10,5,4,2,8556,15.2,3.55,3,6.53,3,3,36,Yes,30.8,5,9,No
+EMP0393,36,Male,Sales,Account Manager,3,3,10,4,2,0,7805,15.1,3.56,3,5.59,3,1,32,Yes,9.9,2,3,No
+EMP0394,36,Male,Operations,Supply Chain Lead,4,1,14,8,5,4,11827,16.0,3.46,3,4.44,1,2,38,Yes,15.8,2,5,Yes
+EMP0395,30,Female,Research & Development,Research Scientist,2,2,7,3,2,0,5224,16.2,4.3,4,6.72,3,3,57,Yes,16.4,1,6,Yes
+EMP0396,30,Female,Sales,Sales Representative,1,3,5,2,1,0,3203,15.1,3.17,2,4.65,2,3,58,Yes,11.0,6,18,Yes
+EMP0397,51,Male,Operations,Supply Chain Lead,4,2,13,10,7,8,14833,15.3,3.17,2,5.15,2,3,32,Yes,26.5,5,23,Yes
+EMP0398,37,Female,Research & Development,Laboratory Technician,2,4,5,4,2,1,4047,17.0,4.0,4,6.44,2,3,50,No,0.0,1,13,Yes
+EMP0399,25,Male,Sales,Sales Executive,3,4,6,3,2,2,5525,14.9,3.95,3,7.59,3,3,57,No,0.0,3,9,Yes
+EMP0400,32,Female,Sales,Sales Representative,1,1,3,1,0,0,2274,16.1,3.93,3,7.77,2,2,40,No,0.0,1,21,No
+EMP0401,31,Male,Research & Development,Laboratory Technician,2,4,6,3,2,1,3678,14.8,3.6,3,6.86,4,2,51,Yes,10.6,5,17,No
+EMP0402,36,Female,Human Resources,HR Specialist,2,2,8,2,1,0,3596,14.6,3.25,3,6.0,1,3,34,No,0.0,0,36,No
+EMP0403,34,Male,Operations,Operations Analyst,2,3,14,9,8,1,4015,13.1,2.98,2,4.82,2,3,52,No,0.0,1,2,No
+EMP0404,33,Female,Research & Development,Research Scientist,2,2,11,9,5,3,4781,16.2,3.16,2,6.77,2,3,46,Yes,5.7,1,9,No
+EMP0405,28,Male,Human Resources,HR Coordinator,1,4,7,3,2,2,3057,15.4,3.45,3,6.35,3,3,41,No,0.0,2,6,No
+EMP0406,44,Male,Operations,Supply Chain Lead,4,3,24,21,11,9,15509,14.8,4.25,4,7.54,4,3,47,No,0.0,2,3,No
+EMP0407,41,Male,Research & Development,Research Scientist,2,4,9,4,3,2,4577,14.0,3.73,3,7.41,3,2,35,No,0.0,1,10,No
+EMP0408,28,Male,Operations,Operations Coordinator,1,5,9,5,4,1,2756,18.4,4.09,4,7.08,2,3,39,No,0.0,2,33,No
+EMP0409,45,Female,Research & Development,Senior Researcher,3,3,22,7,4,1,12680,15.8,3.81,3,5.83,3,3,61,No,0.0,0,4,No
+EMP0410,34,Female,Human Resources,HR Coordinator,1,4,1,1,1,0,2639,13.5,2.96,2,6.65,2,2,32,Yes,18.1,1,44,Yes
+EMP0411,48,Female,Sales,Sales Director,4,3,12,2,2,1,12522,18.0,3.97,3,7.02,3,3,32,Yes,6.3,4,17,Yes
+EMP0412,24,Male,Sales,Sales Executive,2,4,5,3,1,2,4556,15.3,3.57,3,8.04,2,4,40,No,0.0,0,22,No
+EMP0413,40,Female,Research & Development,Research Scientist,2,5,14,4,3,1,5242,14.9,4.03,4,7.73,2,2,47,No,0.0,4,21,No
+EMP0414,42,Female,Operations,Supply Chain Lead,4,5,15,8,6,1,15946,13.8,3.55,3,8.99,3,4,47,No,0.0,3,13,No
+EMP0415,38,Male,Research & Development,Research Scientist,2,3,7,2,1,1,4755,17.5,4.05,4,6.73,4,4,78,No,0.0,0,7,No
+EMP0416,44,Male,Research & Development,Research Director,5,4,23,7,5,4,24416,20.5,4.47,4,7.59,3,3,51,No,0.0,1,3,No
+EMP0417,27,Male,Research & Development,Research Scientist,2,4,7,2,2,1,3874,17.7,4.03,4,5.57,3,4,52,Yes,15.7,2,4,Yes
+EMP0418,45,Male,Operations,Operations Coordinator,2,3,9,3,1,2,4223,16.2,4.11,4,7.83,2,3,61,No,0.0,1,14,No
+EMP0419,34,Female,Research & Development,Research Scientist,3,3,14,4,2,1,7816,15.9,3.9,3,7.18,1,3,40,Yes,6.5,2,7,No
+EMP0420,45,Female,Human Resources,Talent Partner,3,5,10,7,4,1,7417,16.0,3.78,3,6.9,1,3,49,No,0.0,0,4,No
+EMP0421,40,Female,Sales,Sales Executive,3,2,9,4,3,2,6111,13.4,3.89,3,6.81,3,3,53,No,0.0,2,11,No
+EMP0422,42,Male,Research & Development,Research Director,4,4,16,8,6,4,13836,17.5,4.41,4,6.68,2,3,54,Yes,17.2,1,12,No
+EMP0423,28,Female,Research & Development,Laboratory Technician,1,4,5,4,2,0,2760,16.4,3.6,3,6.3,3,3,50,Yes,15.3,2,16,No
+EMP0424,32,Female,Research & Development,Research Scientist,3,3,13,9,5,6,7096,18.5,3.78,3,7.22,3,3,49,No,0.0,2,5,No
+EMP0425,39,Male,Sales,Account Manager,3,3,10,2,1,1,6379,16.5,3.35,3,7.74,4,3,35,No,0.0,3,9,No
+EMP0426,28,Female,Operations,Operations Coordinator,2,1,6,2,1,1,4251,18.6,3.77,3,4.61,3,2,41,Yes,18.1,3,5,No
+EMP0427,37,Male,Research & Development,Senior Researcher,3,4,18,2,1,0,9153,18.8,3.98,3,5.23,2,2,72,Yes,13.7,2,3,Yes
+EMP0428,39,Male,Operations,Operations Analyst,2,4,12,10,4,7,4641,17.5,3.59,3,8.75,2,3,38,No,0.0,2,19,No
+EMP0429,30,Male,Research & Development,Laboratory Technician,1,3,4,1,0,1,2660,16.4,3.95,3,6.14,1,4,48,No,0.0,3,18,Yes
+EMP0430,26,Male,Operations,Operations Analyst,2,3,7,6,4,2,4364,16.9,3.95,3,7.98,4,3,44,No,0.0,4,2,No
+EMP0431,44,Female,Human Resources,HR Specialist,3,2,10,4,3,1,6601,13.4,3.67,3,6.83,2,4,49,No,0.0,2,10,No
+EMP0432,39,Male,Operations,Operations Analyst,3,4,11,8,3,2,6385,16.8,4.05,4,6.2,2,3,44,No,0.0,3,21,No
+EMP0433,36,Male,Operations,Supply Chain Lead,3,4,13,6,4,3,7652,16.7,3.77,3,7.24,3,3,42,No,0.0,2,16,Yes
+EMP0434,33,Male,Operations,Operations Coordinator,1,2,3,1,0,0,3388,14.2,3.22,3,5.14,1,3,56,Yes,17.7,0,5,No
+EMP0435,33,Male,Research & Development,Research Scientist,2,4,7,4,2,1,4766,14.2,3.94,3,4.88,3,3,51,Yes,6.4,1,23,No
+EMP0436,27,Male,Research & Development,Laboratory Technician,2,4,8,5,5,3,3968,17.3,3.42,3,6.46,2,2,49,Yes,25.0,3,21,No
+EMP0437,39,Male,Research & Development,Laboratory Technician,1,4,9,3,2,1,4104,19.5,5.0,4,9.36,4,3,43,No,0.0,1,12,No
+EMP0438,44,Female,Sales,Sales Director,4,3,15,13,5,8,15173,18.2,3.71,3,6.72,4,3,41,No,0.0,2,8,No
+EMP0439,44,Male,Operations,Supply Chain Lead,4,3,13,8,4,7,14206,16.2,3.43,3,6.68,4,2,48,Yes,20.2,6,5,No
+EMP0440,26,Female,Sales,Sales Representative,1,3,1,1,1,1,2790,20.3,4.79,4,8.63,3,3,58,No,0.0,1,9,No
+EMP0441,35,Male,Operations,Operations Coordinator,1,2,1,1,0,0,2330,17.9,3.91,3,5.38,2,3,65,Yes,19.0,3,25,Yes
+EMP0442,36,Female,Research & Development,Research Scientist,3,3,17,14,13,7,7847,15.6,4.03,4,6.71,2,2,52,No,0.0,0,5,No
+EMP0443,30,Female,Operations,Supply Chain Lead,3,4,11,2,1,0,8875,17.8,4.84,4,9.9,2,3,80,No,0.0,1,26,No
+EMP0444,25,Male,Research & Development,Laboratory Technician,1,3,6,1,0,1,3814,14.7,3.52,3,8.43,4,3,45,No,0.0,2,16,No
+EMP0445,46,Male,Research & Development,Senior Researcher,3,4,10,7,5,1,6825,13.3,3.24,3,7.53,3,4,45,No,0.0,1,9,No
+EMP0446,43,Female,Operations,Supply Chain Lead,3,2,10,4,3,3,5256,21.4,5.0,4,8.3,3,4,62,No,0.0,1,21,No
+EMP0447,32,Male,Human Resources,HR Specialist,2,4,13,2,1,1,4646,15.6,3.61,3,8.22,4,3,46,Yes,13.8,2,9,No
+EMP0448,46,Female,Sales,Account Manager,3,3,9,5,5,1,6076,17.9,4.3,4,6.58,3,3,39,No,0.0,0,8,Yes
+EMP0449,43,Male,Research & Development,Senior Researcher,3,3,11,3,3,2,7262,14.1,3.78,3,4.94,2,3,48,No,0.0,1,19,No
+EMP0450,37,Male,Sales,Account Manager,3,2,17,6,3,2,8246,17.6,3.96,3,7.2,3,2,36,Yes,13.1,2,10,No
+EMP0451,38,Male,Research & Development,Senior Researcher,3,3,11,2,1,1,8519,15.7,3.89,3,7.92,3,3,46,No,0.0,1,9,No
+EMP0452,36,Female,Operations,Operations Analyst,2,4,11,5,3,1,4318,19.4,4.46,4,6.93,3,3,35,No,0.0,4,6,Yes
+EMP0453,34,Male,Operations,Supply Chain Lead,3,3,12,11,8,3,7587,15.0,3.77,3,8.52,3,2,36,No,0.0,1,8,No
+EMP0454,29,Female,Research & Development,Laboratory Technician,1,3,0,0,0,0,2745,18.0,3.84,3,7.47,2,3,51,Yes,19.7,5,29,Yes
+EMP0455,30,Female,Research & Development,Laboratory Technician,1,4,4,2,1,1,2166,17.8,3.98,3,7.95,3,3,34,No,0.0,1,1,Yes
+EMP0456,20,Male,Research & Development,Laboratory Technician,1,3,1,0,0,0,3036,14.7,3.53,3,7.57,4,3,39,No,0.0,3,5,No
+EMP0457,27,Male,Human Resources,HR Coordinator,1,3,4,3,2,0,2388,15.9,2.91,2,4.6,2,3,37,No,0.0,0,5,No
+EMP0458,27,Male,Sales,Sales Representative,1,3,2,0,0,0,2297,16.8,3.47,3,6.19,3,2,40,Yes,24.1,5,9,Yes
+EMP0459,50,Male,Operations,Operations Manager,4,2,15,4,3,2,11013,17.1,3.95,3,4.85,2,3,52,No,0.0,2,8,No
+EMP0460,34,Female,Sales,Account Manager,4,3,12,8,3,3,12576,15.0,3.97,3,4.63,4,2,40,Yes,28.5,4,11,No
+EMP0461,32,Male,Sales,Sales Executive,2,4,7,6,3,1,4840,19.7,4.87,4,7.2,2,3,67,No,0.0,1,2,No
+EMP0462,26,Male,Research & Development,Laboratory Technician,1,5,7,3,1,1,3356,14.7,3.21,3,7.7,2,3,42,No,0.0,0,11,No
+EMP0463,44,Female,Human Resources,HR Specialist,3,4,20,6,5,3,8682,16.4,3.93,3,6.23,4,4,31,No,0.0,1,29,No
+EMP0464,44,Female,Research & Development,Research Director,4,3,22,9,5,1,12561,15.8,3.68,3,7.84,4,4,39,No,0.0,0,10,No
+EMP0465,44,Male,Sales,Sales Executive,2,2,6,1,1,0,3018,15.6,3.66,3,7.81,4,3,47,No,0.0,1,8,No
+EMP0466,48,Female,Operations,Supply Chain Lead,4,3,13,11,7,5,11862,14.2,3.54,3,6.31,2,3,36,No,0.0,1,9,No
+EMP0467,31,Male,Sales,Sales Executive,2,4,9,3,2,0,5180,12.8,3.34,3,5.9,3,3,38,No,0.0,2,7,Yes
+EMP0468,35,Female,Human Resources,HR Specialist,2,3,8,4,4,2,4141,12.4,3.3,3,6.74,2,2,62,Yes,34.7,1,16,No
+EMP0469,32,Male,Research & Development,Research Scientist,2,4,10,5,3,3,5470,14.9,3.15,2,5.08,2,3,72,Yes,8.9,0,12,Yes
+EMP0470,33,Male,Sales,Sales Representative,1,3,3,1,1,0,2446,12.7,3.81,3,5.36,3,3,33,No,0.0,0,11,No
+EMP0471,21,Male,Sales,Sales Representative,1,4,2,0,0,0,2633,16.9,3.74,3,5.28,2,3,42,No,0.0,0,21,No
+EMP0472,24,Female,Sales,Sales Representative,1,4,4,2,1,1,2509,16.6,3.75,3,5.99,1,3,47,Yes,17.3,4,16,Yes
+EMP0473,31,Female,Research & Development,Laboratory Technician,1,4,3,1,0,0,3193,14.7,3.44,3,5.72,1,3,61,No,0.0,0,1,No
+EMP0474,46,Male,Research & Development,Senior Researcher,3,3,9,7,3,3,6945,18.7,4.31,4,7.1,4,3,44,No,0.0,2,7,No
+EMP0475,22,Female,Research & Development,Research Scientist,2,3,3,1,1,1,6091,16.0,3.94,3,6.75,2,3,50,Yes,13.8,0,3,No
+EMP0476,36,Female,Research & Development,Laboratory Technician,1,4,5,3,2,1,2819,16.6,3.81,3,6.91,2,3,64,No,0.0,1,5,No
+EMP0477,28,Male,Sales,Sales Representative,1,3,8,3,2,1,3307,11.0,2.8,2,3.77,2,2,45,Yes,15.3,3,6,No
+EMP0478,23,Female,Sales,Sales Executive,2,4,4,1,0,0,4168,13.3,3.99,3,8.32,4,3,29,No,0.0,2,5,Yes
+EMP0479,20,Male,Sales,Sales Executive,2,3,1,1,1,1,5098,15.6,3.78,3,7.71,2,3,42,No,0.0,0,16,No
+EMP0480,20,Female,Sales,Sales Representative,1,3,1,0,0,0,3252,16.2,3.64,3,6.47,2,3,37,No,0.0,0,15,No
+EMP0481,34,Male,Sales,Sales Executive,2,3,15,9,7,3,5059,17.4,3.81,3,7.24,3,4,37,No,0.0,2,7,No
+EMP0482,28,Male,Research & Development,Laboratory Technician,1,4,9,4,4,1,3393,16.8,4.23,4,9.01,3,3,41,No,0.0,2,14,No
+EMP0483,42,Male,Sales,Sales Executive,3,3,13,5,2,1,9507,16.3,3.78,3,6.4,3,4,30,Yes,15.4,2,13,Yes
+EMP0484,36,Male,Research & Development,Research Scientist,3,3,13,5,2,2,8597,16.7,3.62,3,5.62,2,3,70,Yes,32.6,4,10,No
+EMP0485,33,Female,Research & Development,Senior Researcher,3,5,13,6,4,3,7436,17.5,4.5,4,8.14,4,3,62,No,0.0,2,9,No
+EMP0486,37,Male,Sales,Sales Executive,3,3,14,7,4,5,8352,18.6,4.55,4,6.89,2,4,70,No,0.0,0,18,No
+EMP0487,49,Male,Sales,Sales Director,5,3,24,16,12,13,21232,16.8,4.8,4,6.33,2,3,82,No,0.0,1,9,No
+EMP0488,30,Male,Research & Development,Laboratory Technician,1,3,5,1,1,0,3053,12.8,3.43,3,6.92,2,4,50,No,0.0,1,11,No
+EMP0489,35,Female,Sales,Sales Executive,3,3,16,2,1,1,6921,16.6,4.36,4,8.08,2,3,39,No,0.0,1,11,Yes
+EMP0490,44,Female,Sales,Account Manager,3,3,21,13,12,5,8600,16.4,3.52,3,7.61,2,4,50,No,0.0,1,6,No
+EMP0491,35,Male,Operations,Operations Analyst,3,4,12,3,1,3,5912,16.6,4.44,4,7.76,4,3,51,No,0.0,0,6,No
+EMP0492,29,Male,Sales,Sales Representative,2,1,8,6,5,2,3992,15.9,3.37,3,5.6,2,3,39,Yes,6.7,4,8,Yes
+EMP0493,36,Male,Sales,Account Manager,3,5,11,3,2,1,6943,15.1,4.02,4,6.52,3,3,39,No,0.0,1,16,No
+EMP0494,50,Female,Research & Development,Senior Researcher,4,4,18,7,5,4,13946,17.1,4.58,4,7.49,2,3,47,No,0.0,2,9,No
+EMP0495,33,Female,Operations,Operations Analyst,2,2,7,3,1,1,3552,15.6,3.5,3,5.08,2,3,38,No,0.0,2,2,Yes
+EMP0496,40,Female,Sales,Sales Director,4,2,14,2,2,1,11335,16.8,4.51,4,9.9,4,4,51,No,0.0,1,12,Yes
+EMP0497,44,Female,Sales,Account Manager,3,2,14,6,5,0,8208,15.3,3.81,3,7.55,4,2,34,No,0.0,1,6,No
+EMP0498,45,Male,Sales,Sales Executive,2,4,6,5,3,1,5191,12.3,3.77,3,6.77,4,4,54,No,0.0,0,5,No
+EMP0499,40,Female,Research & Development,Senior Researcher,3,3,16,2,1,1,6232,19.0,4.54,4,5.73,1,3,68,Yes,16.5,2,15,Yes
+EMP0500,40,Male,Sales,Sales Executive,2,3,11,3,2,1,4563,15.7,3.73,3,4.4,1,2,88,Yes,22.4,2,15,No
+EMP0501,45,Male,Operations,Supply Chain Lead,3,3,20,7,5,1,10056,14.2,3.58,3,7.43,4,3,69,No,0.0,2,10,No
+EMP0502,25,Male,Operations,Operations Coordinator,1,4,6,1,1,0,3004,19.7,4.26,4,6.02,3,4,88,No,0.0,2,8,No
+EMP0503,34,Male,Human Resources,HR Specialist,2,3,11,2,1,1,4852,15.7,4.14,4,6.61,2,4,51,No,0.0,0,7,No
+EMP0504,27,Female,Sales,Sales Executive,2,4,8,2,2,1,5081,14.7,3.54,3,6.06,4,4,33,No,0.0,0,3,No
+EMP0505,38,Male,Sales,Sales Executive,3,2,18,13,9,1,7502,14.3,3.64,3,5.86,3,2,46,Yes,21.1,2,1,No
+EMP0506,41,Female,Operations,Supply Chain Lead,4,4,17,5,2,2,12944,17.8,3.88,3,6.67,3,4,80,No,0.0,0,7,No
+EMP0507,42,Female,Research & Development,Senior Researcher,4,3,14,3,3,1,13970,18.1,3.82,3,5.49,1,3,71,No,0.0,1,7,No
+EMP0508,35,Female,Operations,Operations Analyst,3,2,13,4,2,2,7694,18.0,3.84,3,6.48,3,3,41,No,0.0,5,5,No
+EMP0509,43,Female,Sales,Account Manager,4,5,20,17,8,15,12882,16.7,3.29,3,7.86,4,3,31,No,0.0,2,21,Yes
+EMP0510,37,Male,Research & Development,Laboratory Technician,2,3,13,8,8,1,5366,16.2,4.22,4,7.68,2,4,54,No,0.0,0,6,No
+EMP0511,28,Male,Research & Development,Laboratory Technician,1,3,1,1,0,0,2425,18.6,3.91,3,8.42,4,4,37,No,0.0,3,10,No
+EMP0512,29,Male,Operations,Supply Chain Lead,3,3,10,7,3,1,8042,17.5,4.55,4,7.82,2,3,50,No,0.0,0,12,No
+EMP0513,35,Male,Research & Development,Senior Researcher,3,3,11,4,3,1,6643,14.8,4.21,4,6.49,3,2,55,No,0.0,0,13,No
+EMP0514,20,Female,Research & Development,Laboratory Technician,1,3,1,0,0,0,2552,16.1,4.1,4,8.39,4,4,70,No,0.0,2,6,Yes
+EMP0515,40,Male,Research & Development,Research Scientist,3,4,19,1,0,0,9861,15.1,3.23,3,7.19,2,4,35,No,0.0,3,8,No
+EMP0516,42,Male,Research & Development,Senior Researcher,3,4,12,6,4,1,8556,15.7,4.06,4,8.3,3,3,61,No,0.0,3,10,No
+EMP0517,30,Male,Research & Development,Laboratory Technician,1,4,10,4,2,1,3100,17.3,4.23,4,6.77,3,4,47,No,0.0,0,6,No
+EMP0518,29,Male,Operations,Operations Coordinator,2,2,5,3,2,1,3447,18.5,4.5,4,7.6,3,3,73,Yes,14.3,4,20,Yes
+EMP0519,40,Female,Research & Development,Senior Researcher,3,4,18,3,2,3,8926,16.7,3.84,3,4.85,2,2,60,Yes,26.9,6,37,Yes
+EMP0520,26,Male,Operations,Operations Coordinator,1,4,7,6,3,3,2580,16.0,3.39,3,5.8,2,2,47,No,0.0,1,12,No
+EMP0521,38,Female,Operations,Operations Manager,4,2,18,15,14,6,13689,16.2,3.97,3,6.62,3,2,37,No,0.0,2,12,No
+EMP0522,48,Female,Research & Development,Research Director,4,3,20,6,4,3,13306,14.5,3.61,3,7.64,3,3,48,No,0.0,3,19,No
+EMP0523,43,Female,Research & Development,Research Scientist,3,2,21,3,3,1,7477,15.1,4.29,4,5.56,2,3,66,No,0.0,0,16,Yes
+EMP0524,55,Male,Sales,Sales Director,5,3,27,9,8,8,19688,15.5,3.65,3,6.93,4,3,45,No,0.0,2,9,No
+EMP0525,30,Female,Research & Development,Research Scientist,2,3,8,6,5,3,4536,13.5,3.05,2,5.98,2,3,48,No,0.0,1,27,No
+EMP0526,51,Male,Research & Development,Senior Researcher,4,4,17,12,10,2,14333,18.2,4.77,4,6.89,2,4,48,No,0.0,1,6,No
+EMP0527,31,Male,Human Resources,HR Specialist,2,5,8,6,3,2,3651,12.6,3.59,3,5.7,2,3,39,No,0.0,1,15,No
+EMP0528,32,Female,Human Resources,HR Coordinator,1,2,4,3,3,2,2339,13.5,3.65,3,6.84,2,3,36,No,0.0,1,7,No
+EMP0529,41,Female,Operations,Supply Chain Lead,4,3,20,4,3,1,14433,15.3,3.21,3,6.87,3,3,37,No,0.0,2,13,No
+EMP0530,38,Male,Research & Development,Research Scientist,3,3,12,2,1,0,9651,14.8,4.25,4,7.47,2,4,49,No,0.0,1,7,No
+EMP0531,26,Female,Operations,Supply Chain Lead,3,1,7,2,1,0,7297,17.4,4.48,4,7.02,3,3,58,Yes,10.1,1,27,No
+EMP0532,42,Male,Operations,Operations Manager,4,4,16,11,6,7,12069,16.3,4.41,4,9.15,4,3,48,Yes,13.6,1,20,No
+EMP0533,39,Female,Research & Development,Senior Researcher,3,3,12,8,5,4,7673,16.9,4.68,4,7.1,3,4,66,Yes,19.1,0,12,Yes
+EMP0534,31,Female,Sales,Sales Executive,2,4,6,3,2,2,5024,17.5,4.35,4,5.68,2,4,68,No,0.0,0,16,No
+EMP0535,49,Male,Research & Development,Senior Researcher,3,4,16,7,4,1,8460,17.5,4.38,4,6.64,2,4,85,No,0.0,3,5,No
+EMP0536,38,Female,Research & Development,Senior Researcher,4,3,12,1,1,0,14342,16.5,3.67,3,7.48,3,4,82,No,0.0,0,3,No
+EMP0537,25,Female,Sales,Sales Representative,1,3,6,2,1,0,3290,12.3,2.88,2,4.86,1,2,34,No,0.0,2,6,Yes
+EMP0538,29,Female,Research & Development,Laboratory Technician,2,3,10,5,4,2,5546,17.1,4.78,4,7.74,2,3,56,Yes,11.6,0,26,No
+EMP0539,31,Female,Research & Development,Laboratory Technician,2,5,9,2,1,1,4655,17.4,3.71,3,5.23,1,3,44,Yes,18.0,1,7,No
+EMP0540,39,Female,Operations,Operations Analyst,2,3,9,3,2,0,4235,14.3,3.2,3,5.19,2,3,37,Yes,31.7,3,17,No
+EMP0541,52,Male,Human Resources,HR Manager,4,3,13,7,6,3,8980,16.6,3.83,3,8.0,4,3,43,No,0.0,1,8,No
+EMP0542,30,Female,Sales,Sales Executive,2,3,7,4,3,2,4617,15.2,3.76,3,4.57,1,3,71,Yes,21.4,3,8,Yes
+EMP0543,25,Male,Operations,Operations Coordinator,1,3,6,3,2,3,2823,18.0,4.37,4,7.47,3,3,62,Yes,26.2,2,7,No
+EMP0544,27,Female,Human Resources,HR Coordinator,2,4,8,4,3,1,3646,14.3,4.54,4,7.05,2,4,46,Yes,20.5,2,7,No
+EMP0545,36,Male,Research & Development,Laboratory Technician,1,2,5,2,1,0,4264,18.7,4.23,4,6.96,2,4,59,No,0.0,2,16,No
+EMP0546,35,Male,Sales,Sales Representative,1,1,8,6,5,1,3344,16.6,4.3,4,8.64,4,4,51,No,0.0,1,7,No
+EMP0547,33,Female,Research & Development,Research Scientist,2,3,6,2,1,1,4286,15.1,4.16,4,7.12,4,3,46,Yes,9.6,3,7,No
+EMP0548,26,Male,Research & Development,Research Scientist,2,3,7,3,2,3,6419,14.0,3.58,3,5.78,3,3,42,No,0.0,1,9,No
+EMP0549,21,Male,Operations,Operations Coordinator,1,3,2,0,0,0,2426,14.6,3.38,3,7.15,3,4,45,No,0.0,2,8,No
+EMP0550,29,Female,Sales,Sales Representative,1,2,7,1,1,1,3251,13.0,2.62,2,4.67,2,1,56,Yes,37.9,5,5,Yes
+EMP0551,37,Male,Sales,Sales Executive,2,3,17,7,4,2,5626,17.6,4.36,4,5.28,3,3,74,No,0.0,0,15,Yes
+EMP0552,28,Male,Research & Development,Research Scientist,3,3,9,9,6,4,7321,14.8,3.97,3,6.46,3,4,56,No,0.0,1,11,No
+EMP0553,32,Male,Research & Development,Research Scientist,2,3,10,4,3,1,4853,17.3,3.82,3,6.04,3,3,43,No,0.0,4,6,No
+EMP0554,43,Male,Human Resources,HR Specialist,2,4,4,1,1,1,4867,13.8,3.17,2,5.67,4,2,36,Yes,36.3,7,5,No
+EMP0555,38,Male,Research & Development,Senior Researcher,3,4,17,5,3,2,10122,16.3,4.26,4,7.86,2,3,54,No,0.0,0,19,No
+EMP0556,47,Male,Research & Development,Senior Researcher,3,3,9,7,6,0,7684,16.2,4.0,4,7.7,3,3,35,No,0.0,3,4,No
+EMP0557,32,Male,Research & Development,Laboratory Technician,1,4,0,0,0,0,2139,18.7,4.51,4,7.78,3,2,104,Yes,4.0,1,14,Yes
+EMP0558,33,Male,Sales,Account Manager,3,3,8,7,5,2,7696,16.3,3.93,3,8.06,4,2,53,No,0.0,0,2,No
+EMP0559,32,Male,Sales,Sales Representative,2,4,13,6,3,1,4444,17.8,4.86,4,8.68,4,3,66,Yes,7.2,0,10,Yes
+EMP0560,28,Female,Sales,Sales Representative,1,3,7,1,1,0,3242,15.8,3.88,3,7.86,4,3,61,No,0.0,2,10,No
+EMP0561,39,Female,Research & Development,Senior Researcher,4,4,17,9,8,4,12701,19.6,4.58,4,9.27,4,3,56,No,0.0,1,3,No
+EMP0562,28,Male,Research & Development,Research Scientist,2,5,9,2,1,1,4551,16.7,3.48,3,6.41,4,2,55,No,0.0,2,3,Yes
+EMP0563,47,Male,Operations,Operations Analyst,3,4,8,1,1,0,6466,17.5,4.19,4,7.0,4,2,57,Yes,20.8,1,11,Yes
+EMP0564,23,Female,Sales,Sales Representative,1,4,4,2,1,0,3266,15.5,3.48,3,6.86,4,3,42,No,0.0,0,3,No
+EMP0565,45,Female,Sales,Account Manager,3,2,10,4,3,2,5426,19.8,4.02,4,7.24,1,4,46,Yes,6.5,4,22,Yes
+EMP0566,36,Male,Sales,Sales Executive,3,2,13,6,2,3,9009,18.3,4.49,4,7.86,3,4,59,No,0.0,2,6,No
+EMP0567,28,Male,Operations,Operations Coordinator,1,3,5,3,2,2,2886,15.9,3.66,3,7.1,1,3,34,No,0.0,3,24,No
+EMP0568,37,Male,Research & Development,Research Scientist,2,3,11,4,4,1,5225,17.4,4.51,4,6.3,4,3,49,Yes,8.0,4,21,No
+EMP0569,30,Female,Research & Development,Laboratory Technician,2,4,11,6,4,3,4891,17.1,4.06,4,6.39,3,2,48,No,0.0,2,9,No
+EMP0570,32,Female,Sales,Sales Representative,1,4,1,0,0,0,2861,11.0,3.16,2,4.9,2,3,31,No,0.0,2,11,Yes
+EMP0571,33,Female,Research & Development,Senior Researcher,4,3,14,8,7,2,12381,18.1,4.05,4,6.56,1,4,57,No,0.0,2,18,No
+EMP0572,47,Male,Operations,Operations Manager,4,2,16,11,9,7,11710,15.1,4.17,4,6.57,3,3,49,Yes,9.4,1,4,No
+EMP0573,20,Male,Sales,Sales Representative,1,3,1,0,0,0,2763,15.4,3.97,3,7.29,3,3,46,Yes,25.7,6,7,Yes
+EMP0574,32,Male,Operations,Operations Coordinator,2,2,5,3,2,0,5438,13.8,3.68,3,6.11,2,3,62,Yes,20.3,2,24,No
+EMP0575,33,Male,Operations,Operations Coordinator,1,3,1,0,0,0,2096,15.0,3.79,3,4.57,2,3,59,No,0.0,2,17,No
+EMP0576,37,Male,Sales,Sales Executive,2,4,5,3,2,0,4774,14.5,3.36,3,4.76,2,3,60,Yes,10.3,1,8,No
+EMP0577,21,Female,Human Resources,HR Coordinator,1,3,2,1,1,0,2497,17.8,4.03,4,7.11,3,3,45,Yes,7.0,2,11,No
+EMP0578,27,Male,Sales,Sales Executive,2,3,5,1,1,1,4415,18.6,4.12,4,6.78,2,2,41,No,0.0,2,6,No
+EMP0579,30,Female,Operations,Operations Coordinator,2,3,5,3,3,1,3458,18.6,3.74,3,5.47,4,2,48,No,0.0,0,7,No
+EMP0580,45,Male,Research & Development,Research Director,4,4,16,10,7,1,10427,15.2,3.4,3,7.38,3,4,56,No,0.0,1,14,No
+EMP0581,23,Male,Sales,Sales Executive,2,2,4,1,1,0,4559,14.1,3.11,2,5.25,1,4,56,No,0.0,0,7,No
+EMP0582,34,Female,Sales,Sales Executive,2,3,8,2,2,1,3962,17.1,3.81,3,5.5,3,2,37,Yes,16.2,3,15,Yes
+EMP0583,35,Female,Research & Development,Research Scientist,2,4,6,2,1,0,5381,13.1,3.08,2,6.59,3,3,55,No,0.0,2,3,Yes
+EMP0584,43,Male,Research & Development,Senior Researcher,4,3,13,4,2,2,11434,16.6,4.62,4,7.7,4,2,68,No,0.0,2,13,No
+EMP0585,42,Female,Human Resources,HR Specialist,3,3,13,8,6,4,7945,16.4,4.17,4,7.16,4,3,38,No,0.0,0,4,No
+EMP0586,45,Male,Sales,Sales Director,4,4,16,6,5,2,11960,16.0,3.8,3,4.7,2,3,31,No,0.0,1,8,No
+EMP0587,46,Male,Research & Development,Research Director,5,3,19,7,7,2,20138,13.1,3.79,3,7.11,4,2,33,Yes,23.0,5,5,No
+EMP0588,23,Male,Research & Development,Research Scientist,2,4,4,1,1,1,4068,17.6,3.83,3,6.01,2,2,45,No,0.0,5,14,No
+EMP0589,34,Male,Research & Development,Research Scientist,2,5,8,2,1,2,5235,16.4,3.8,3,6.31,3,4,39,Yes,10.3,1,4,No
+EMP0590,28,Female,Research & Development,Research Scientist,2,5,5,1,1,0,5140,16.4,3.49,3,6.92,3,3,57,No,0.0,1,15,No
+EMP0591,31,Male,Human Resources,HR Specialist,2,3,7,2,1,1,4121,14.8,4.2,4,7.25,4,2,50,No,0.0,0,9,No
+EMP0592,36,Female,Sales,Sales Executive,2,3,11,3,3,1,5469,16.2,4.27,4,7.87,4,3,32,No,0.0,0,8,No
+EMP0593,52,Female,Research & Development,Research Director,4,5,15,6,3,0,13635,17.0,4.62,4,7.59,4,3,67,No,0.0,0,6,No
+EMP0594,33,Male,Sales,Sales Executive,2,3,11,5,3,1,4070,14.8,3.41,3,6.16,2,3,39,Yes,23.3,1,7,No
+EMP0595,32,Male,Research & Development,Laboratory Technician,1,3,8,6,4,2,3362,16.4,3.98,3,7.16,3,3,40,No,0.0,3,21,No
+EMP0596,26,Male,Research & Development,Research Scientist,2,2,7,0,0,0,4752,19.0,4.55,4,7.99,3,3,53,No,0.0,4,6,No
+EMP0597,30,Female,Operations,Operations Coordinator,1,4,5,0,0,0,1947,17.4,4.33,4,8.35,2,4,41,No,0.0,2,21,No
+EMP0598,28,Female,Sales,Sales Representative,1,3,4,1,1,0,2733,15.8,4.13,4,5.86,2,2,48,Yes,18.5,2,25,Yes
+EMP0599,51,Female,Human Resources,Talent Partner,4,2,18,6,2,1,9554,18.3,3.46,3,7.24,4,3,44,No,0.0,2,8,No
+EMP0600,46,Male,Sales,Sales Director,5,3,19,15,14,1,18115,17.2,4.43,4,6.72,4,4,66,No,0.0,1,3,No
+EMP0601,43,Male,Sales,Sales Director,4,4,18,9,8,4,13198,16.4,4.49,4,7.93,4,2,49,Yes,10.5,2,17,Yes
+EMP0602,34,Male,Operations,Operations Coordinator,1,3,5,2,1,0,2741,13.6,3.89,3,5.73,2,3,43,No,0.0,2,17,No
+EMP0603,33,Male,Human Resources,HR Specialist,2,4,5,2,2,1,3735,17.6,4.41,4,9.44,3,3,45,No,0.0,0,21,No
+EMP0604,28,Female,Operations,Operations Analyst,2,3,9,6,3,1,5104,19.9,5.0,4,9.62,3,3,61,Yes,9.3,2,9,No
+EMP0605,48,Male,Human Resources,HR Specialist,2,5,9,4,2,3,4236,12.8,3.11,2,7.01,3,3,37,No,0.0,3,12,No
+EMP0606,33,Male,Operations,Operations Analyst,3,4,14,9,5,3,7286,17.3,3.97,3,5.38,3,2,54,No,0.0,1,7,No
+EMP0607,33,Male,Operations,Operations Analyst,2,2,5,2,2,0,4375,17.2,4.25,4,8.45,4,3,46,No,0.0,1,7,No
+EMP0608,41,Male,Research & Development,Senior Researcher,3,4,13,7,5,2,10089,15.8,4.75,4,9.9,4,4,50,No,0.0,0,11,No
+EMP0609,46,Female,Operations,Supply Chain Lead,4,1,15,8,4,3,9066,17.6,4.11,4,5.34,2,3,36,No,0.0,0,18,Yes
+EMP0610,38,Male,Sales,Account Manager,3,5,8,5,4,2,8842,15.9,3.91,3,8.79,3,3,41,Yes,9.1,1,16,No
+EMP0611,33,Female,Sales,Sales Executive,2,2,4,0,0,0,4112,15.2,4.13,4,6.07,4,3,40,No,0.0,1,10,No
+EMP0612,32,Female,Sales,Sales Representative,2,3,13,8,6,2,4615,17.7,3.94,3,5.83,3,3,46,No,0.0,0,20,Yes
+EMP0613,28,Female,Human Resources,HR Coordinator,2,4,9,2,1,0,4116,16.6,3.5,3,6.26,1,3,34,No,0.0,4,4,No
+EMP0614,46,Female,Human Resources,HR Coordinator,2,2,8,2,2,0,3788,13.7,3.52,3,8.18,3,3,31,No,0.0,2,40,No
+EMP0615,27,Female,Research & Development,Laboratory Technician,1,5,1,0,0,0,2455,16.6,3.85,3,7.15,3,3,44,No,0.0,3,4,No
+EMP0616,37,Female,Operations,Operations Analyst,2,1,15,5,2,2,5738,17.3,4.21,4,6.82,2,3,62,Yes,7.8,1,9,No
+EMP0617,37,Male,Operations,Supply Chain Lead,3,3,10,6,5,5,7513,17.4,4.4,4,8.63,4,2,53,No,0.0,0,11,No
+EMP0618,42,Male,Research & Development,Senior Researcher,4,3,17,3,2,1,10587,16.1,4.13,4,8.99,4,3,48,No,0.0,0,11,Yes
+EMP0619,36,Female,Research & Development,Research Scientist,3,3,13,11,9,6,9166,16.4,4.03,4,6.87,3,4,40,No,0.0,1,18,No
+EMP0620,36,Male,Research & Development,Research Director,4,4,17,8,6,3,14685,16.9,3.62,3,6.64,3,4,33,No,0.0,0,5,No
+EMP0621,33,Male,Operations,Operations Analyst,2,4,8,5,3,1,3723,18.0,4.4,4,8.46,3,4,39,No,0.0,0,12,No
+EMP0622,37,Female,Sales,Account Manager,3,3,11,2,1,0,7370,15.3,4.61,4,7.89,3,4,43,No,0.0,0,15,No
+EMP0623,45,Male,Human Resources,HR Specialist,3,3,13,2,2,1,7867,12.3,3.52,3,7.15,2,3,35,No,0.0,1,20,No
+EMP0624,38,Male,Sales,Account Manager,4,4,17,8,7,6,10562,13.7,3.92,3,4.95,2,1,51,Yes,20.4,3,8,Yes
+EMP0625,31,Female,Human Resources,HR Specialist,2,4,12,11,9,3,4884,15.5,4.39,4,7.82,3,3,51,No,0.0,0,10,No
+EMP0626,24,Male,Sales,Sales Representative,1,1,4,3,2,1,2601,15.0,3.8,3,7.04,4,4,40,No,0.0,2,9,No
+EMP0627,36,Female,Operations,Operations Coordinator,1,4,2,2,1,1,2808,14.5,3.41,3,7.69,3,4,44,No,0.0,1,14,No
+EMP0628,34,Male,Research & Development,Senior Researcher,3,2,11,5,3,0,7124,16.9,4.2,4,7.09,4,2,47,Yes,23.8,6,15,Yes
+EMP0629,37,Female,Sales,Sales Executive,2,3,9,1,1,0,5540,15.6,3.66,3,6.7,2,3,50,No,0.0,3,7,No
+EMP0630,39,Female,Operations,Operations Analyst,2,3,10,3,2,1,4512,16.3,3.95,3,7.95,3,3,37,No,0.0,2,9,No
+EMP0631,38,Male,Human Resources,HR Specialist,3,4,9,2,2,1,6279,17.9,3.9,3,6.86,4,3,97,No,0.0,0,10,No
+EMP0632,37,Male,Operations,Operations Manager,4,2,15,5,3,1,11065,14.4,4.09,4,6.98,2,2,34,No,0.0,1,4,Yes
+EMP0633,21,Male,Research & Development,Laboratory Technician,1,3,2,1,0,1,3230,15.8,3.53,3,6.01,2,2,41,Yes,14.1,2,12,No
+EMP0634,44,Male,Research & Development,Senior Researcher,3,4,10,3,2,1,7223,17.5,4.21,4,6.46,3,3,51,No,0.0,0,12,No
+EMP0635,22,Male,Research & Development,Laboratory Technician,1,3,3,1,1,0,3415,14.7,3.98,3,6.57,4,3,78,No,0.0,1,4,No
+EMP0636,36,Female,Research & Development,Research Scientist,2,3,7,5,4,2,5004,16.9,3.87,3,8.38,2,3,43,No,0.0,2,13,No
+EMP0637,34,Male,Sales,Sales Executive,2,3,8,6,3,3,3905,16.7,3.87,3,6.67,3,2,36,Yes,8.9,4,43,No
+EMP0638,36,Female,Operations,Operations Analyst,2,3,5,3,3,2,4255,15.0,3.41,3,6.87,3,3,42,No,0.0,6,5,No
+EMP0639,31,Male,Operations,Operations Coordinator,1,2,4,3,2,2,2768,13.5,4.18,4,4.88,1,3,55,No,0.0,4,4,Yes
+EMP0640,29,Female,Operations,Operations Analyst,2,3,9,6,5,0,3804,18.5,4.28,4,8.49,3,4,55,No,0.0,2,15,No
+EMP0641,34,Male,Operations,Supply Chain Lead,3,5,12,9,6,4,7481,16.6,3.9,3,7.55,2,3,52,No,0.0,1,7,No
+EMP0642,38,Male,Operations,Operations Analyst,2,3,8,3,2,2,9401,17.7,4.25,4,8.24,3,4,78,No,0.0,1,18,No
+EMP0643,30,Female,Research & Development,Research Scientist,2,2,11,6,5,1,6118,12.2,4.17,4,7.77,4,3,59,No,0.0,2,9,No
+EMP0644,29,Male,Research & Development,Senior Researcher,4,3,10,6,4,4,14668,17.5,4.72,4,7.92,3,3,63,No,0.0,1,6,No
+EMP0645,42,Female,Sales,Account Manager,3,3,13,6,4,2,10104,13.9,3.75,3,6.33,3,3,61,Yes,4.0,0,9,No
+EMP0646,28,Male,Operations,Operations Analyst,2,5,4,2,1,0,4184,17.1,3.5,3,7.15,4,2,35,Yes,25.5,4,15,No
+EMP0647,36,Female,Research & Development,Laboratory Technician,2,3,14,10,4,3,5874,14.7,3.89,3,6.33,2,4,47,Yes,18.3,4,14,Yes
+EMP0648,47,Female,Sales,Sales Executive,3,1,12,3,3,1,6654,19.4,4.34,4,7.09,2,4,37,No,0.0,3,3,No
+EMP0649,39,Female,Sales,Sales Executive,3,3,16,6,3,2,9943,17.8,3.97,3,5.86,4,2,38,No,0.0,2,15,No
+EMP0650,34,Male,Research & Development,Laboratory Technician,1,2,0,0,0,0,2522,18.2,4.59,4,8.74,3,2,45,No,0.0,3,10,No
+EMP0651,35,Male,Sales,Sales Executive,2,2,11,6,5,3,11248,18.6,4.2,4,8.75,3,3,50,No,0.0,0,11,No
+EMP0652,48,Male,Operations,Supply Chain Lead,3,5,10,7,3,3,9377,16.5,4.55,4,5.92,4,2,73,Yes,22.7,0,12,No
+EMP0653,33,Male,Sales,Sales Executive,3,3,12,3,3,2,7155,16.5,4.45,4,6.89,2,2,54,No,0.0,2,4,No
+EMP0654,34,Male,Research & Development,Research Scientist,2,2,11,2,1,1,6004,17.7,3.97,3,4.78,2,3,54,Yes,15.9,2,3,Yes
+EMP0655,37,Female,Operations,Operations Analyst,2,3,8,5,3,2,4821,15.1,3.96,3,6.42,2,2,41,No,0.0,0,3,Yes
+EMP0656,33,Male,Research & Development,Research Scientist,2,3,10,3,1,1,4784,13.9,3.69,3,5.12,3,3,80,No,0.0,3,18,No
+EMP0657,40,Female,Operations,Operations Analyst,2,2,7,2,1,1,4290,14.5,3.37,3,4.96,2,2,34,Yes,44.0,30,17,No
+EMP0658,31,Male,Research & Development,Research Scientist,2,4,12,9,4,3,5457,14.9,3.85,3,6.38,2,4,59,No,0.0,0,2,No
+EMP0659,45,Male,Sales,Sales Executive,2,3,8,3,1,2,5012,19.2,4.04,4,8.31,3,3,31,No,0.0,2,9,No
+EMP0660,40,Male,Research & Development,Laboratory Technician,1,4,4,2,1,0,3734,18.5,4.4,4,9.05,3,4,50,No,0.0,3,7,No
+EMP0661,30,Male,Research & Development,Laboratory Technician,1,5,4,1,1,1,3225,15.3,3.82,3,7.89,2,3,65,Yes,12.3,3,5,No
+EMP0662,37,Male,Operations,Operations Coordinator,2,2,8,2,1,1,4064,15.1,3.99,3,7.94,2,4,46,No,0.0,2,20,No
+EMP0663,51,Male,Research & Development,Senior Researcher,4,5,13,11,5,8,14549,18.0,4.44,4,6.8,3,2,70,Yes,9.5,2,23,Yes
+EMP0664,22,Male,Research & Development,Laboratory Technician,1,4,2,2,1,2,2242,17.2,3.6,3,6.59,1,4,40,No,0.0,1,11,Yes
+EMP0665,32,Female,Research & Development,Research Scientist,3,3,13,3,1,2,7852,16.5,3.82,3,7.57,3,3,33,No,0.0,1,6,No
+EMP0666,35,Male,Operations,Operations Coordinator,1,4,8,1,0,1,2814,15.6,4.17,4,6.61,4,4,34,Yes,13.8,2,7,No
+EMP0667,46,Male,Operations,Operations Manager,4,1,19,11,6,1,14231,14.2,3.9,3,8.55,3,4,42,No,0.0,1,4,No
+EMP0668,48,Male,Human Resources,HR Manager,5,3,21,3,1,0,25507,15.4,3.76,3,7.06,2,3,50,Yes,7.4,1,7,No
+EMP0669,44,Male,Research & Development,Research Director,4,4,14,4,2,0,13506,16.7,3.88,3,7.91,3,3,42,No,0.0,0,5,No
+EMP0670,20,Female,Sales,Sales Representative,1,2,1,1,1,0,2578,15.0,3.64,3,4.42,2,3,47,No,0.0,1,22,No
+EMP0671,27,Male,Research & Development,Laboratory Technician,1,5,4,3,2,3,2740,18.7,4.31,4,7.64,3,3,56,No,0.0,0,2,No
+EMP0672,35,Female,Sales,Account Manager,3,2,16,7,3,2,8633,17.6,4.16,4,7.11,2,3,37,Yes,17.4,5,16,Yes
+EMP0673,44,Male,Human Resources,Talent Partner,3,4,13,9,7,1,7138,17.0,4.08,4,6.83,2,4,37,No,0.0,2,5,Yes
+EMP0674,44,Male,Operations,Operations Analyst,3,1,10,8,5,2,6715,16.6,3.75,3,6.48,3,2,33,No,0.0,1,14,No
+EMP0675,37,Female,Sales,Sales Executive,2,2,5,1,0,0,5121,13.6,3.6,3,4.68,1,3,67,No,0.0,1,9,Yes
+EMP0676,41,Male,Research & Development,Senior Researcher,3,3,16,15,12,7,10206,15.1,3.7,3,5.48,2,4,71,No,0.0,0,16,No
+EMP0677,36,Female,Human Resources,HR Manager,4,4,17,10,8,7,10458,14.0,3.58,3,6.99,2,4,47,No,0.0,4,4,No
+EMP0678,42,Male,Sales,Sales Executive,3,2,9,2,2,0,6021,16.1,3.62,3,6.62,2,4,34,No,0.0,1,6,Yes
+EMP0679,32,Female,Research & Development,Laboratory Technician,1,5,8,4,4,2,3189,16.1,4.44,4,7.34,4,2,75,No,0.0,1,8,No
+EMP0680,46,Male,Research & Development,Senior Researcher,3,3,14,10,7,5,7275,17.2,4.26,4,9.03,4,2,41,No,0.0,2,10,No
+EMP0681,56,Male,Research & Development,Senior Researcher,4,3,14,3,2,1,10903,15.6,3.72,3,6.02,3,3,37,No,0.0,2,10,No
+EMP0682,30,Female,Research & Development,Senior Researcher,3,3,11,4,2,2,6873,16.1,3.5,3,7.13,3,4,40,No,0.0,0,4,No
+EMP0683,26,Male,Research & Development,Laboratory Technician,1,3,2,0,0,0,3445,16.9,4.87,4,8.82,3,3,40,No,0.0,1,3,No
+EMP0684,24,Male,Sales,Sales Representative,1,4,4,3,2,1,3053,14.6,2.96,2,6.14,3,3,35,Yes,31.0,4,8,No
+EMP0685,29,Female,Sales,Sales Representative,1,3,5,2,1,1,4069,14.0,3.57,3,6.03,1,3,39,No,0.0,1,9,No
+EMP0686,34,Female,Research & Development,Research Scientist,2,4,14,4,1,3,5007,15.5,4.15,4,6.49,3,3,49,Yes,22.1,1,8,No
+EMP0687,32,Female,Sales,Sales Executive,2,3,8,5,4,2,5743,16.4,4.05,4,7.26,2,3,56,No,0.0,2,2,No
+EMP0688,39,Female,Human Resources,HR Specialist,2,3,6,2,1,1,4414,16.4,3.25,3,5.26,3,3,42,No,0.0,1,9,No
+EMP0689,28,Female,Operations,Operations Analyst,2,3,9,2,2,0,4261,15.4,4.04,4,6.77,3,2,42,No,0.0,0,13,No
+EMP0690,23,Female,Sales,Sales Representative,1,4,4,1,0,0,2763,12.5,3.35,3,7.51,3,4,42,No,0.0,0,11,No
+EMP0691,33,Female,Research & Development,Senior Researcher,3,4,10,4,3,1,7436,16.2,4.42,4,6.09,4,2,37,Yes,21.7,3,8,No
+EMP0692,32,Male,Operations,Operations Analyst,2,3,6,1,0,0,4550,16.0,4.02,4,6.67,2,2,55,No,0.0,0,10,No
+EMP0693,22,Male,Research & Development,Laboratory Technician,1,4,2,0,0,0,3346,19.5,4.18,4,8.33,4,2,65,No,0.0,2,5,No
+EMP0694,28,Female,Research & Development,Laboratory Technician,1,4,9,6,4,0,3055,16.4,3.74,3,7.64,3,3,74,No,0.0,1,20,No
+EMP0695,38,Female,Human Resources,Talent Partner,3,3,14,3,2,1,8236,14.1,3.45,3,7.41,2,2,41,Yes,24.7,5,7,No
+EMP0696,24,Male,Sales,Sales Representative,1,3,4,2,1,1,3456,16.8,4.2,4,7.67,4,4,69,No,0.0,1,13,No
+EMP0697,39,Male,Operations,Operations Coordinator,2,3,13,7,3,2,6187,20.5,4.77,4,7.68,3,3,58,No,0.0,0,8,No
+EMP0698,44,Male,Sales,Account Manager,4,4,14,10,5,4,10722,16.2,4.01,4,7.01,2,4,35,Yes,11.1,6,17,Yes
+EMP0699,40,Male,Sales,Sales Executive,2,5,8,4,3,1,4719,16.0,3.94,3,7.61,4,3,37,No,0.0,2,6,No
+EMP0700,33,Female,Research & Development,Laboratory Technician,2,5,5,2,1,0,5261,16.6,4.29,4,8.54,3,4,50,No,0.0,1,17,No
+EMP0701,44,Male,Research & Development,Research Director,4,4,20,6,5,4,12732,19.4,4.8,4,6.2,2,2,46,Yes,16.7,2,22,Yes
+EMP0702,31,Female,Research & Development,Research Scientist,2,4,6,2,2,1,3910,14.1,3.29,3,5.2,2,2,37,No,0.0,1,5,No
+EMP0703,39,Female,Research & Development,Research Scientist,3,4,10,3,1,2,8079,19.4,4.69,4,7.27,3,2,50,Yes,16.2,2,16,No
+EMP0704,48,Female,Operations,Supply Chain Lead,4,2,17,9,8,5,11785,17.2,3.68,3,5.87,2,2,46,No,0.0,2,25,No
+EMP0705,42,Male,Research & Development,Senior Researcher,4,3,12,7,6,2,12397,17.1,3.91,3,6.65,3,2,61,No,0.0,1,11,No
+EMP0706,37,Female,Sales,Sales Executive,2,2,5,1,1,0,4224,15.8,3.82,3,7.59,4,3,39,No,0.0,0,19,Yes
+EMP0707,24,Female,Operations,Operations Coordinator,1,1,5,3,3,1,3735,14.0,3.77,3,7.91,3,3,37,No,0.0,1,22,No
+EMP0708,43,Female,Operations,Supply Chain Lead,3,5,10,3,2,2,6852,16.7,4.23,4,8.86,4,3,33,No,0.0,1,17,No
+EMP0709,31,Male,Sales,Sales Executive,2,4,12,9,9,6,5361,13.4,3.1,2,7.06,3,3,48,No,0.0,1,5,No
+EMP0710,44,Male,Sales,Account Manager,3,3,13,6,3,2,8622,15.5,4.05,4,7.37,4,2,47,No,0.0,2,13,No
+EMP0711,34,Female,Human Resources,HR Specialist,2,2,5,1,0,0,3259,15.8,3.85,3,6.14,4,4,74,No,0.0,0,14,Yes
+EMP0712,42,Male,Sales,Sales Executive,2,3,16,9,7,4,6589,16.5,3.73,3,6.91,4,2,56,No,0.0,3,2,No
+EMP0713,27,Male,Operations,Operations Analyst,2,3,8,1,1,0,4840,13.9,3.3,3,6.93,4,3,39,No,0.0,1,9,No
+EMP0714,31,Female,Human Resources,HR Specialist,3,4,12,3,2,1,7284,13.7,3.65,3,5.36,1,1,45,Yes,16.2,4,10,No
+EMP0715,30,Female,Operations,Operations Coordinator,2,5,9,3,2,1,5273,14.2,3.61,3,6.59,3,3,34,Yes,20.7,2,13,No
+EMP0716,26,Male,Research & Development,Research Scientist,2,3,5,1,1,0,4617,17.6,3.47,3,4.78,2,1,44,Yes,17.7,4,4,No
+EMP0717,36,Male,Sales,Account Manager,4,2,16,9,8,1,14537,16.1,3.5,3,6.9,3,2,47,Yes,8.4,2,8,No
+EMP0718,37,Male,Research & Development,Research Scientist,2,3,6,2,1,0,3713,15.7,4.21,4,6.9,3,2,79,No,0.0,2,11,Yes
+EMP0719,49,Female,Sales,Sales Director,5,1,19,4,2,1,23329,16.6,3.3,3,4.8,3,3,36,No,0.0,5,7,No
+EMP0720,47,Female,Human Resources,HR Manager,5,3,18,9,7,3,19544,15.9,3.89,3,7.64,2,3,66,No,0.0,0,2,No
+EMP0721,32,Male,Sales,Sales Executive,2,1,9,2,2,0,4966,19.6,3.95,3,7.78,3,3,48,Yes,15.8,1,20,Yes
+EMP0722,36,Male,Sales,Sales Executive,3,2,11,5,4,2,6871,16.6,3.9,3,7.6,4,3,56,No,0.0,1,31,No
+EMP0723,43,Male,Research & Development,Research Scientist,2,3,7,0,0,0,4665,16.2,3.55,3,6.18,2,3,48,Yes,29.8,0,12,No
+EMP0724,35,Male,Human Resources,HR Specialist,3,2,10,1,1,0,11847,16.7,3.59,3,5.79,2,3,38,Yes,19.7,2,12,No
+EMP0725,26,Female,Research & Development,Research Scientist,2,4,5,3,2,0,3949,17.0,3.36,3,5.07,2,3,68,No,0.0,4,9,No
+EMP0726,33,Male,Research & Development,Laboratory Technician,1,3,1,1,1,0,2978,15.3,3.76,3,7.86,2,2,44,Yes,21.5,5,3,Yes
+EMP0727,43,Male,Research & Development,Senior Researcher,4,5,13,7,3,1,16011,17.9,3.76,3,8.17,3,4,58,No,0.0,1,3,No
+EMP0728,50,Male,Research & Development,Senior Researcher,3,3,15,3,2,0,7139,16.6,4.41,4,8.35,3,4,38,No,0.0,1,19,No
+EMP0729,36,Male,Sales,Account Manager,3,2,9,3,2,0,8129,16.8,4.35,4,7.81,4,4,36,No,0.0,0,28,Yes
+EMP0730,38,Female,Sales,Sales Executive,2,1,6,1,1,0,4385,17.2,4.29,4,7.27,2,3,31,Yes,15.6,0,13,No
+EMP0731,34,Female,Research & Development,Laboratory Technician,1,4,3,1,0,0,2685,16.4,3.42,3,5.91,3,3,47,No,0.0,1,7,No
+EMP0732,31,Female,Research & Development,Research Scientist,2,3,7,2,1,1,4998,17.2,4.48,4,7.6,4,3,52,No,0.0,0,8,No
+EMP0733,30,Male,Research & Development,Laboratory Technician,2,4,10,8,6,2,5193,19.0,4.08,4,7.29,2,3,49,No,0.0,2,14,No
+EMP0734,53,Female,Research & Development,Research Director,5,3,19,12,7,4,22504,17.7,3.72,3,7.48,4,4,36,No,0.0,0,19,No
+EMP0735,42,Male,Research & Development,Senior Researcher,3,5,16,7,5,3,7416,16.1,3.79,3,8.08,3,3,39,No,0.0,5,9,No
+EMP0736,26,Female,Operations,Operations Coordinator,2,2,5,2,1,1,5027,15.1,4.0,4,7.5,3,3,55,No,0.0,0,7,Yes
+EMP0737,38,Female,Research & Development,Research Director,4,3,19,10,9,1,14153,16.5,3.41,3,5.45,2,1,43,Yes,33.6,29,4,No
+EMP0738,20,Male,Research & Development,Laboratory Technician,1,5,1,0,0,0,3084,13.2,3.83,3,6.28,3,2,49,No,0.0,0,6,Yes
+EMP0739,37,Female,Research & Development,Laboratory Technician,2,3,8,3,2,1,5878,17.6,4.03,4,8.46,4,4,42,No,0.0,3,13,No
+EMP0740,37,Male,Sales,Sales Executive,3,2,9,6,5,3,5789,16.0,4.29,4,8.67,3,3,53,Yes,15.1,0,11,No
+EMP0741,28,Female,Research & Development,Laboratory Technician,1,4,6,2,1,1,3407,19.0,4.31,4,7.01,3,3,42,Yes,14.5,1,11,No
+EMP0742,20,Male,Research & Development,Laboratory Technician,1,3,1,0,0,0,2776,14.2,3.86,3,7.74,3,3,46,No,0.0,1,5,No
+EMP0743,33,Male,Operations,Supply Chain Lead,3,1,13,5,4,3,8799,15.7,4.06,4,7.01,2,2,60,No,0.0,1,8,No
+EMP0744,26,Male,Research & Development,Laboratory Technician,1,3,7,4,4,2,2774,16.2,3.61,3,6.12,3,3,49,No,0.0,0,16,No
+EMP0745,35,Male,Sales,Sales Executive,3,1,11,4,1,1,8765,16.7,3.72,3,6.83,3,2,36,No,0.0,0,24,No
+EMP0746,40,Male,Sales,Sales Executive,3,4,11,7,5,0,6578,14.3,3.44,3,6.44,2,3,51,No,0.0,1,15,No
+EMP0747,37,Male,Research & Development,Laboratory Technician,2,4,18,3,1,2,5990,13.9,3.12,2,5.44,3,4,36,No,0.0,2,19,No
+EMP0748,41,Female,Sales,Sales Representative,1,3,6,3,3,2,3149,19.3,4.63,4,7.96,3,3,36,No,0.0,1,2,Yes
+EMP0749,28,Male,Operations,Operations Coordinator,1,2,9,6,4,3,2820,15.7,3.07,2,7.19,4,4,33,No,0.0,1,21,No
+EMP0750,35,Male,Operations,Operations Coordinator,1,3,8,2,2,1,2541,16.6,4.23,4,8.48,4,3,54,No,0.0,2,13,No
+EMP0751,40,Female,Research & Development,Research Director,4,4,21,11,8,3,14046,16.1,4.19,4,6.86,4,2,53,No,0.0,2,11,No
+EMP0752,20,Female,Research & Development,Laboratory Technician,1,2,1,1,0,0,3299,15.9,4.54,4,8.78,2,4,55,No,0.0,1,12,No
+EMP0753,32,Male,Research & Development,Laboratory Technician,2,5,12,2,1,1,6495,16.7,3.95,3,5.79,2,2,51,Yes,11.6,4,27,Yes
+EMP0754,25,Male,Sales,Sales Executive,2,3,6,2,2,1,6245,20.0,5.0,4,9.66,4,3,64,No,0.0,0,7,No
+EMP0755,39,Female,Operations,Supply Chain Lead,3,4,8,4,2,1,7510,16.1,3.74,3,6.12,3,2,47,Yes,26.9,33,12,Yes
+EMP0756,35,Female,Research & Development,Senior Researcher,3,3,10,4,2,1,8319,16.1,4.37,4,7.16,3,3,43,No,0.0,0,9,No
+EMP0757,28,Male,Research & Development,Research Scientist,3,3,9,8,6,0,8416,19.9,4.37,4,8.08,2,3,40,No,0.0,2,5,No
+EMP0758,54,Female,Human Resources,HR Manager,4,3,15,7,5,1,15432,13.9,4.14,4,4.87,2,2,47,Yes,23.9,3,3,No
+EMP0759,36,Male,Research & Development,Senior Researcher,3,4,12,5,2,1,8877,18.2,4.21,4,7.01,3,2,66,No,0.0,1,5,No
+EMP0760,20,Male,Sales,Sales Representative,1,3,1,0,0,0,2750,16.1,3.71,3,6.73,1,4,34,No,0.0,3,6,No
+EMP0761,44,Female,Operations,Operations Analyst,3,1,8,2,1,0,6726,16.7,3.81,3,6.14,1,3,52,Yes,8.6,1,9,No
+EMP0762,30,Female,Research & Development,Research Scientist,2,4,7,4,3,3,4761,15.3,3.95,3,7.25,3,3,46,No,0.0,2,19,No
+EMP0763,50,Female,Research & Development,Senior Researcher,4,3,13,8,5,5,13769,16.9,4.27,4,6.75,2,4,63,No,0.0,0,5,No
+EMP0764,35,Male,Research & Development,Research Scientist,3,3,12,4,3,3,7207,15.0,3.2,3,7.76,3,2,36,No,0.0,6,6,No
+EMP0765,41,Male,Human Resources,Talent Partner,4,3,17,4,3,1,11256,17.5,4.48,4,8.25,4,4,74,No,0.0,2,26,No
+EMP0766,41,Male,Research & Development,Research Scientist,3,2,11,7,4,3,8074,14.7,4.31,4,7.51,2,3,46,No,0.0,1,7,Yes
+EMP0767,37,Male,Research & Development,Research Scientist,2,2,5,2,2,1,4320,16.8,3.14,2,6.34,1,3,35,No,0.0,4,6,No
+EMP0768,38,Male,Research & Development,Research Scientist,2,2,8,5,3,2,5312,16.3,3.54,3,7.83,3,3,38,No,0.0,1,6,No
+EMP0769,28,Male,Research & Development,Laboratory Technician,1,5,9,8,5,4,3626,17.9,4.58,4,7.42,2,2,82,No,0.0,0,10,No
+EMP0770,37,Male,Sales,Sales Executive,2,3,10,7,5,2,5151,17.5,4.34,4,6.67,3,2,52,No,0.0,0,9,No
+EMP0771,38,Female,Research & Development,Research Scientist,2,4,11,6,5,1,5545,18.5,3.87,3,8.51,3,4,45,No,0.0,1,6,No
+EMP0772,40,Male,Sales,Sales Executive,3,5,11,6,6,2,7966,16.3,4.35,4,6.95,3,3,85,Yes,4.6,2,7,No
+EMP0773,43,Male,Sales,Sales Director,4,3,14,10,5,5,7393,14.8,3.84,3,6.13,3,4,47,No,0.0,0,16,No
+EMP0774,26,Female,Operations,Operations Analyst,2,3,7,6,2,3,3960,18.1,4.15,4,6.22,3,3,58,Yes,27.1,3,11,Yes
+EMP0775,32,Male,Research & Development,Laboratory Technician,1,4,0,0,0,0,3047,15.8,3.43,3,6.52,3,3,39,No,0.0,0,22,Yes
+EMP0776,29,Female,Operations,Operations Coordinator,1,3,2,1,1,0,2329,14.2,3.62,3,6.66,2,3,41,Yes,11.6,0,8,No
+EMP0777,26,Male,Sales,Sales Representative,1,3,7,1,0,0,3428,18.7,4.27,4,7.19,3,4,46,No,0.0,1,16,No
+EMP0778,46,Male,Research & Development,Senior Researcher,3,5,12,6,5,4,9187,15.8,3.53,3,6.96,2,4,43,No,0.0,0,17,No
+EMP0779,31,Female,Operations,Supply Chain Lead,3,4,9,8,7,2,6943,15.9,4.29,4,8.79,4,3,64,No,0.0,2,5,Yes
+EMP0780,38,Female,Operations,Operations Coordinator,1,3,6,5,3,1,2616,17.7,4.2,4,8.87,3,4,51,No,0.0,2,12,No
+EMP0781,28,Female,Research & Development,Laboratory Technician,1,3,3,1,1,1,2960,17.3,4.12,4,5.84,1,3,37,Yes,16.5,2,10,No
+EMP0782,30,Female,Human Resources,HR Coordinator,1,4,1,1,0,0,2451,15.1,3.48,3,7.23,2,3,42,Yes,15.6,3,2,No
+EMP0783,32,Male,Sales,Sales Executive,2,2,9,4,3,3,5216,16.1,3.59,3,7.66,4,3,37,No,0.0,1,3,No
+EMP0784,25,Female,Sales,Sales Executive,2,4,6,2,1,1,3303,16.9,3.81,3,4.67,2,2,51,Yes,7.4,5,10,Yes
+EMP0785,38,Female,Human Resources,Talent Partner,3,2,12,4,4,0,6494,17.7,3.98,3,5.36,3,2,40,Yes,19.0,4,2,Yes
+EMP0786,30,Female,Research & Development,Laboratory Technician,1,4,6,1,1,0,2663,16.1,3.76,3,7.39,4,2,35,No,0.0,2,2,No
+EMP0787,32,Male,Operations,Operations Coordinator,1,4,2,0,0,0,1861,16.1,3.98,3,8.22,3,4,49,No,0.0,1,10,Yes
+EMP0788,27,Male,Research & Development,Laboratory Technician,1,3,6,4,2,1,2864,16.3,3.77,3,5.94,2,3,43,Yes,18.6,3,2,No
+EMP0789,20,Female,Operations,Operations Coordinator,1,2,1,0,0,0,2097,17.5,3.74,3,8.09,3,2,67,No,0.0,0,4,No
+EMP0790,20,Female,Sales,Sales Representative,1,4,1,0,0,0,2544,15.7,3.32,3,6.87,1,3,35,Yes,33.6,5,10,Yes
+EMP0791,50,Male,Research & Development,Senior Researcher,3,3,10,8,7,3,7454,16.4,4.16,4,5.75,2,3,41,No,0.0,0,8,No
+EMP0792,22,Male,Sales,Sales Representative,1,3,3,2,2,1,2974,15.5,3.54,3,7.98,2,2,41,Yes,15.2,1,8,Yes
+EMP0793,42,Male,Research & Development,Laboratory Technician,2,4,12,3,3,0,9186,17.7,3.51,3,5.91,3,4,53,No,0.0,1,14,No
+EMP0794,29,Male,Research & Development,Research Scientist,2,3,8,4,2,3,3931,18.0,4.18,4,7.83,2,2,63,Yes,10.7,2,18,Yes
+EMP0795,38,Male,Research & Development,Senior Researcher,3,4,12,4,3,1,8560,16.3,3.81,3,7.18,3,3,44,No,0.0,2,19,No
+EMP0796,32,Male,Research & Development,Laboratory Technician,1,3,0,0,0,0,3955,18.4,4.13,4,6.03,3,2,50,Yes,28.5,1,28,No
+EMP0797,40,Male,Research & Development,Senior Researcher,4,3,16,6,3,4,15625,14.9,3.67,3,7.82,4,3,36,No,0.0,2,2,No
+EMP0798,37,Female,Research & Development,Laboratory Technician,1,5,7,5,3,2,3361,14.8,3.1,2,5.58,2,2,41,No,0.0,1,5,No
+EMP0799,29,Male,Operations,Operations Coordinator,1,1,4,2,1,1,2672,19.4,4.13,4,8.02,2,3,40,No,0.0,0,4,No
+EMP0800,36,Male,Operations,Operations Coordinator,2,3,13,7,6,3,4487,15.8,3.32,3,5.72,3,2,41,Yes,23.5,4,28,Yes
+EMP0801,27,Male,Operations,Operations Coordinator,1,3,6,4,2,3,2622,19.1,4.14,4,6.92,3,4,53,No,0.0,1,10,No
+EMP0802,32,Male,Research & Development,Laboratory Technician,1,5,13,2,2,1,3551,15.9,3.78,3,5.28,2,3,84,No,0.0,0,9,No
+EMP0803,37,Female,Operations,Operations Coordinator,1,3,3,1,1,0,2259,14.5,3.46,3,5.05,2,2,38,Yes,23.9,2,7,Yes
+EMP0804,28,Female,Sales,Sales Representative,1,4,7,4,4,1,3041,16.3,3.24,3,6.08,3,2,51,Yes,8.4,1,6,Yes
+EMP0805,43,Male,Research & Development,Research Scientist,2,3,5,3,1,1,4313,14.1,4.08,4,5.49,1,4,68,No,0.0,1,6,No
+EMP0806,36,Male,Research & Development,Senior Researcher,3,3,11,8,4,2,6410,17.5,4.32,4,7.29,3,4,66,No,0.0,2,7,No
+EMP0807,38,Male,Operations,Operations Analyst,2,4,10,1,1,0,4200,17.0,3.59,3,6.77,4,3,36,No,0.0,0,6,No
+EMP0808,31,Male,Research & Development,Laboratory Technician,1,5,7,3,2,1,3715,16.7,3.77,3,7.85,2,2,65,No,0.0,3,24,No
+EMP0809,23,Male,Sales,Sales Representative,1,3,3,1,0,0,2842,12.4,3.5,3,5.35,1,2,34,Yes,9.1,6,35,Yes
+EMP0810,40,Male,Human Resources,HR Specialist,3,3,17,2,2,2,4780,15.2,4.25,4,7.79,4,3,34,Yes,15.8,1,33,No
+EMP0811,39,Male,Research & Development,Research Scientist,3,3,19,10,4,3,8345,16.3,3.99,3,8.28,3,4,49,No,0.0,1,2,No
+EMP0812,24,Female,Research & Development,Laboratory Technician,1,2,3,1,1,0,5781,17.0,3.95,3,9.38,3,4,43,No,0.0,1,6,No
+EMP0813,46,Male,Human Resources,HR Manager,4,4,15,8,7,2,11476,18.8,4.66,4,7.45,2,3,69,No,0.0,3,2,No
+EMP0814,35,Male,Sales,Sales Executive,2,4,7,2,1,1,5065,16.9,4.16,4,6.6,2,4,31,No,0.0,1,34,No
+EMP0815,39,Male,Research & Development,Research Scientist,3,3,11,6,5,0,7682,18.0,4.2,4,6.44,3,4,49,No,0.0,1,12,No
+EMP0816,39,Male,Operations,Supply Chain Lead,3,2,18,11,7,10,8555,18.0,4.35,4,8.15,4,3,58,No,0.0,1,16,No
+EMP0817,28,Male,Operations,Operations Coordinator,1,3,9,4,2,1,2943,15.4,3.61,3,7.49,2,3,31,Yes,4.5,3,8,No
+EMP0818,32,Male,Sales,Sales Executive,2,2,7,2,1,1,4258,16.8,3.83,3,7.34,3,3,41,No,0.0,1,9,Yes
+EMP0819,40,Male,Sales,Sales Executive,3,3,14,10,6,8,8692,14.5,3.54,3,5.71,1,3,58,Yes,12.8,1,20,No
+EMP0820,30,Male,Research & Development,Research Scientist,2,4,11,1,1,0,6414,17.1,3.86,3,6.43,2,3,48,Yes,14.6,2,10,No
+EMP0821,48,Female,Research & Development,Research Scientist,2,3,9,2,2,0,5314,15.3,4.01,4,5.43,3,3,48,No,0.0,3,10,No
+EMP0822,21,Female,Sales,Sales Representative,1,3,2,1,1,0,2830,17.3,4.05,4,7.35,3,3,60,No,0.0,0,15,Yes
+EMP0823,36,Male,Research & Development,Research Scientist,3,5,10,2,1,1,7010,16.6,3.77,3,6.67,1,3,54,No,0.0,2,14,No
+EMP0824,26,Male,Sales,Sales Representative,1,2,7,1,0,0,3399,15.1,3.6,3,7.48,4,3,38,Yes,12.4,2,9,No
+EMP0825,40,Female,Operations,Operations Coordinator,1,3,1,1,1,0,2447,18.0,4.27,4,8.03,3,2,74,No,0.0,1,7,No
+EMP0826,21,Female,Research & Development,Laboratory Technician,1,4,2,1,1,0,3101,17.8,3.63,3,8.68,4,2,46,No,0.0,4,6,No
+EMP0827,31,Male,Sales,Sales Representative,1,2,3,1,1,0,3076,13.2,3.22,3,6.48,3,2,34,No,0.0,3,19,No
+EMP0828,35,Male,Research & Development,Research Scientist,2,4,5,2,1,1,5521,19.3,4.6,4,8.25,4,3,48,No,0.0,1,10,Yes
+EMP0829,46,Male,Operations,Operations Manager,4,3,16,5,2,2,14172,17.4,3.74,3,7.87,4,3,43,No,0.0,2,5,No
+EMP0830,40,Female,Research & Development,Research Scientist,2,3,8,5,3,2,5565,14.6,3.35,3,3.9,2,2,53,Yes,20.7,4,17,No
+EMP0831,46,Male,Sales,Sales Executive,3,2,10,1,0,0,6429,18.0,4.15,4,7.28,3,4,52,No,0.0,1,9,No
+EMP0832,36,Male,Sales,Sales Executive,3,4,17,4,3,1,7407,14.4,3.28,3,5.06,2,3,33,Yes,22.2,0,2,No
+EMP0833,40,Male,Research & Development,Research Scientist,3,3,15,4,2,1,7098,18.2,3.99,3,7.34,3,3,45,No,0.0,0,5,No
+EMP0834,23,Male,Sales,Sales Executive,2,3,4,2,1,0,3692,13.6,4.38,4,8.11,3,4,50,No,0.0,2,9,Yes
+EMP0835,39,Male,Operations,Supply Chain Lead,3,3,16,9,6,4,9632,16.4,3.11,2,6.1,3,2,44,Yes,26.1,30,3,No
+EMP0836,24,Female,Sales,Sales Representative,1,4,5,1,0,0,2528,14.4,3.78,3,4.96,2,2,39,Yes,21.1,4,12,No
+EMP0837,38,Male,Operations,Operations Analyst,3,3,18,14,12,2,7009,16.2,3.82,3,6.81,2,3,55,No,0.0,2,13,No
+EMP0838,30,Male,Human Resources,Talent Partner,3,4,10,3,2,2,6995,16.2,4.36,4,9.53,3,3,55,No,0.0,1,18,Yes
+EMP0839,31,Male,Sales,Sales Representative,1,3,8,3,3,0,2744,18.1,3.79,3,4.53,2,3,28,No,0.0,2,11,No
+EMP0840,40,Female,Sales,Sales Director,5,3,19,12,8,1,28824,15.2,3.61,3,7.06,2,4,47,No,0.0,1,6,Yes
+EMP0841,29,Male,Research & Development,Laboratory Technician,1,3,5,2,1,1,2930,15.8,4.03,4,6.69,3,3,53,No,0.0,0,2,No
+EMP0842,22,Male,Operations,Operations Coordinator,1,3,3,2,1,0,2875,18.4,4.12,4,7.06,3,4,42,No,0.0,2,2,No
+EMP0843,24,Male,Sales,Sales Representative,1,3,4,1,1,0,2553,16.7,3.67,3,7.73,4,3,46,No,0.0,2,8,No
+EMP0844,35,Female,Sales,Sales Representative,1,2,8,1,1,0,2394,14.9,3.52,3,7.13,3,4,42,No,0.0,2,8,Yes
+EMP0845,37,Female,Research & Development,Research Scientist,2,3,16,8,5,4,5092,15.2,4.05,4,8.4,4,3,53,No,0.0,0,3,No
+EMP0846,40,Female,Operations,Operations Analyst,2,3,8,1,0,0,4034,13.7,3.5,3,5.86,2,3,39,Yes,20.2,2,11,No
+EMP0847,42,Female,Research & Development,Research Scientist,2,2,6,4,2,2,4276,17.2,3.54,3,5.16,3,3,43,No,0.0,0,7,No
+EMP0848,24,Male,Operations,Operations Coordinator,1,2,5,4,1,2,2206,16.5,3.77,3,6.26,1,2,42,Yes,27.2,1,4,No
+EMP0849,37,Male,Research & Development,Laboratory Technician,1,4,2,1,1,0,2937,16.3,3.8,3,7.29,1,4,53,No,0.0,1,3,No
+EMP0850,20,Male,Human Resources,HR Coordinator,1,3,1,1,1,0,2390,17.2,4.0,4,5.34,1,4,51,Yes,12.3,1,24,Yes
+EMP0851,33,Female,Research & Development,Laboratory Technician,1,4,3,1,1,0,2418,15.3,4.62,4,7.26,3,3,69,No,0.0,0,2,No
+EMP0852,36,Female,Research & Development,Research Scientist,3,4,8,2,1,0,7827,16.2,4.08,4,7.75,2,3,38,No,0.0,1,29,No
+EMP0853,23,Male,Operations,Operations Coordinator,1,4,4,2,1,1,3023,15.6,3.78,3,7.2,1,4,31,No,0.0,1,4,No
+EMP0854,32,Female,Human Resources,HR Coordinator,1,4,2,0,0,0,2993,17.4,3.81,3,7.63,2,2,55,No,0.0,0,30,No
+EMP0855,49,Male,Research & Development,Senior Researcher,4,2,13,1,0,0,8996,12.5,3.18,2,7.32,3,2,48,No,0.0,4,2,No
+EMP0856,39,Male,Sales,Sales Representative,2,5,9,5,4,4,4365,18.0,3.99,3,7.47,3,2,31,Yes,8.9,1,12,Yes
+EMP0857,35,Male,Operations,Operations Analyst,2,1,16,7,2,4,4294,19.9,4.36,4,8.8,3,4,42,No,0.0,0,21,No
+EMP0858,34,Female,Operations,Operations Analyst,2,3,10,6,6,2,4286,14.5,4.15,4,7.13,3,4,60,No,0.0,0,21,No
+EMP0859,37,Female,Research & Development,Laboratory Technician,2,4,5,3,3,1,5756,16.8,4.12,4,7.01,2,3,43,No,0.0,1,12,No
+EMP0860,51,Male,Sales,Sales Director,5,3,32,18,12,5,23374,16.3,3.64,3,4.41,3,2,47,Yes,20.6,4,11,No
+EMP0861,37,Female,Operations,Operations Analyst,2,3,9,7,6,2,4273,17.1,3.75,3,5.96,3,4,38,No,0.0,1,3,No
+EMP0862,35,Female,Operations,Operations Analyst,2,3,12,2,1,1,4338,14.2,4.31,4,7.68,3,3,35,No,0.0,0,17,No
+EMP0863,38,Female,Operations,Operations Coordinator,2,1,5,3,3,1,5496,18.1,4.47,4,8.45,4,3,57,No,0.0,3,20,No
+EMP0864,25,Female,Sales,Sales Executive,2,1,6,4,2,1,3366,16.8,4.25,4,6.34,3,3,38,Yes,19.9,1,9,Yes
+EMP0865,43,Male,Research & Development,Senior Researcher,4,2,15,6,6,1,12515,17.1,4.42,4,6.88,3,4,45,No,0.0,0,11,No
+EMP0866,26,Female,Human Resources,HR Coordinator,2,1,5,3,1,0,3612,18.1,3.44,3,7.12,3,4,45,No,0.0,4,45,Yes
+EMP0867,40,Female,Operations,Operations Analyst,3,3,13,4,2,1,6000,16.4,4.08,4,7.14,3,2,38,No,0.0,2,3,Yes
+EMP0868,53,Female,Operations,Supply Chain Lead,4,3,20,14,13,4,15245,16.1,3.59,3,3.34,1,2,93,Yes,7.3,3,12,No
+EMP0869,31,Male,Research & Development,Research Scientist,2,3,11,10,6,8,4025,16.1,3.89,3,8.52,4,4,58,No,0.0,0,17,No
+EMP0870,40,Female,Research & Development,Senior Researcher,3,4,14,6,3,3,7867,16.1,3.69,3,6.34,2,3,37,Yes,11.3,1,2,No
+EMP0871,43,Female,Operations,Supply Chain Lead,3,1,14,8,3,2,7854,19.3,4.86,4,8.07,4,3,58,No,0.0,1,2,No
+EMP0872,22,Male,Research & Development,Research Scientist,2,3,3,1,0,0,4086,17.2,3.75,3,7.09,3,3,51,No,0.0,0,5,No
+EMP0873,31,Female,Human Resources,HR Specialist,2,4,5,3,2,0,3181,13.6,3.26,3,6.77,4,4,49,No,0.0,1,5,No
+EMP0874,36,Male,Research & Development,Research Scientist,2,5,8,2,1,1,4734,15.0,3.27,3,6.42,3,4,46,No,0.0,1,5,No
+EMP0875,20,Male,Operations,Operations Analyst,2,3,1,0,0,0,3673,17.5,4.31,4,9.28,4,3,41,No,0.0,2,6,No
+EMP0876,28,Male,Operations,Operations Analyst,2,1,9,5,4,1,5091,13.2,3.6,3,5.98,2,3,58,No,0.0,1,6,No
+EMP0877,45,Female,Research & Development,Research Scientist,3,4,17,7,3,4,9320,13.2,3.19,2,7.36,2,3,39,No,0.0,2,9,No
+EMP0878,55,Female,Research & Development,Research Director,5,5,18,5,4,2,28385,17.2,3.78,3,6.43,3,4,66,No,0.0,1,4,No
+EMP0879,36,Male,Sales,Sales Executive,2,3,11,10,7,3,5038,15.3,3.78,3,6.21,1,4,46,No,0.0,2,7,No
+EMP0880,49,Female,Sales,Sales Director,4,2,16,6,5,2,14177,20.2,4.03,4,5.63,2,3,33,Yes,21.8,1,9,No
+EMP0881,30,Male,Sales,Sales Representative,1,1,1,0,0,0,2556,16.3,3.35,3,6.16,2,3,32,Yes,6.3,1,7,No
+EMP0882,47,Male,Sales,Sales Director,4,3,12,4,4,1,15417,16.5,3.72,3,5.58,2,3,38,Yes,27.4,3,12,Yes
+EMP0883,27,Female,Human Resources,HR Coordinator,1,4,7,2,1,0,2785,19.3,4.29,4,8.83,3,4,39,No,0.0,0,23,No
+EMP0884,34,Female,Sales,Sales Representative,2,3,6,3,2,0,4501,16.8,3.68,3,8.79,3,2,32,No,0.0,0,3,No
+EMP0885,35,Female,Research & Development,Research Scientist,3,3,9,4,4,1,8449,16.9,4.07,4,7.44,3,3,54,No,0.0,1,4,No
+EMP0886,41,Female,Research & Development,Research Scientist,2,4,6,3,2,1,4358,14.0,3.8,3,7.07,3,4,56,No,0.0,1,15,No
+EMP0887,42,Female,Research & Development,Research Scientist,2,4,11,7,3,4,4832,17.2,3.9,3,5.33,2,3,55,No,0.0,1,11,No
+EMP0888,46,Male,Research & Development,Senior Researcher,3,3,17,5,4,0,9533,18.0,3.83,3,6.5,4,3,60,No,0.0,2,16,No
+EMP0889,26,Male,Research & Development,Laboratory Technician,1,4,7,3,2,1,3435,14.7,3.58,3,8.59,3,3,43,No,0.0,3,15,No
+EMP0890,23,Male,Operations,Operations Coordinator,1,3,1,0,0,0,2796,12.8,3.54,3,5.19,2,3,48,No,0.0,2,6,No
+EMP0891,41,Female,Research & Development,Research Scientist,2,3,6,2,1,0,4805,16.0,4.42,4,6.1,3,2,60,Yes,17.5,1,24,Yes
+EMP0892,42,Female,Human Resources,Talent Partner,3,3,10,7,6,1,7311,19.7,4.31,4,7.98,4,3,50,No,0.0,0,25,No
+EMP0893,36,Female,Research & Development,Research Scientist,2,3,11,2,1,0,5909,16.1,3.79,3,4.12,2,3,50,No,0.0,0,4,No
+EMP0894,41,Male,Research & Development,Research Director,4,5,14,1,0,0,11400,19.4,4.35,4,4.89,2,2,67,Yes,10.5,3,22,Yes
+EMP0895,31,Male,Operations,Operations Coordinator,1,3,4,3,2,0,2692,15.2,3.46,3,5.32,2,3,41,No,0.0,0,24,No
+EMP0896,33,Female,Operations,Supply Chain Lead,3,3,14,0,0,0,5067,14.5,3.47,3,5.96,2,3,40,No,0.0,1,30,Yes
+EMP0897,42,Female,Research & Development,Research Scientist,3,3,12,6,4,2,9026,18.9,3.74,3,7.46,3,3,49,No,0.0,3,15,No
+EMP0898,41,Male,Research & Development,Research Scientist,2,4,9,8,6,0,4430,14.5,3.39,3,7.2,1,4,49,No,0.0,2,7,No
+EMP0899,53,Male,Research & Development,Research Director,4,3,15,6,4,1,12152,17.0,4.37,4,6.58,3,3,49,No,0.0,1,5,No
+EMP0900,43,Male,Sales,Sales Executive,3,3,16,6,5,0,8155,16.1,3.58,3,6.77,3,3,32,No,0.0,1,7,Yes
+EMP0901,26,Male,Sales,Sales Executive,2,3,7,4,3,2,5034,14.9,3.51,3,6.32,3,2,59,Yes,20.9,1,3,No
+EMP0902,40,Male,Research & Development,Research Scientist,3,3,14,1,1,0,11957,18.4,4.34,4,6.44,3,3,52,No,0.0,1,12,No
+EMP0903,40,Male,Research & Development,Laboratory Technician,1,4,9,2,1,1,2591,16.6,3.77,3,7.86,3,4,33,No,0.0,3,8,No
+EMP0904,29,Female,Sales,Sales Executive,2,1,10,4,2,2,4386,17.6,4.17,4,8.26,4,3,31,No,0.0,1,3,No
+EMP0905,33,Male,Human Resources,HR Specialist,2,3,11,5,4,2,4673,15.0,3.72,3,5.24,4,3,63,No,0.0,1,5,No
+EMP0906,52,Male,Sales,Sales Director,4,3,16,2,1,1,11711,13.7,3.8,3,7.08,3,2,39,Yes,19.5,4,21,No
+EMP0907,32,Male,Sales,Sales Representative,1,3,6,3,2,2,3326,15.0,3.88,3,6.71,2,3,45,No,0.0,2,13,No
+EMP0908,47,Female,Research & Development,Laboratory Technician,2,4,14,13,5,1,11323,15.3,3.95,3,7.09,2,4,39,No,0.0,1,5,No
+EMP0909,24,Male,Research & Development,Laboratory Technician,1,4,3,1,1,1,3352,17.3,4.18,4,7.96,2,4,100,No,0.0,0,29,No
+EMP0910,23,Male,Research & Development,Laboratory Technician,1,5,3,3,2,1,2846,15.4,4.01,4,5.51,3,3,47,No,0.0,1,11,No
+EMP0911,35,Male,Operations,Operations Coordinator,1,3,6,4,2,3,3038,14.2,3.89,3,5.78,3,3,39,Yes,9.4,1,4,Yes
+EMP0912,27,Female,Operations,Operations Analyst,2,3,8,3,2,2,3998,15.7,4.32,4,7.76,4,3,57,No,0.0,1,7,No
+EMP0913,43,Female,Human Resources,Talent Partner,4,3,13,10,4,4,14518,15.0,3.13,2,5.0,3,3,34,No,0.0,1,3,No
+EMP0914,33,Male,Human Resources,HR Coordinator,2,3,9,4,2,0,3456,16.8,3.73,3,7.63,4,3,60,No,0.0,1,24,Yes
+EMP0915,45,Male,Human Resources,HR Specialist,3,3,19,6,4,1,7423,17.2,4.58,4,8.88,4,4,42,No,0.0,0,17,No
+EMP0916,37,Male,Human Resources,HR Coordinator,2,3,10,4,3,0,3597,14.1,3.22,3,6.97,2,3,54,No,0.0,0,5,No
+EMP0917,41,Female,Research & Development,Research Scientist,3,4,9,1,1,1,8720,17.1,3.91,3,6.67,2,3,51,No,0.0,1,16,No
+EMP0918,37,Female,Research & Development,Senior Researcher,3,3,15,4,4,2,9268,16.6,3.96,3,6.99,3,3,45,No,0.0,1,11,No
+EMP0919,51,Male,Research & Development,Senior Researcher,4,4,15,1,0,0,11117,17.1,3.56,3,6.18,2,3,36,No,0.0,1,22,No
+EMP0920,62,Male,Sales,Sales Director,5,2,31,14,7,4,29566,16.2,3.96,3,6.5,3,2,45,No,0.0,3,1,No
+EMP0921,38,Female,Research & Development,Laboratory Technician,2,3,10,4,3,1,4636,15.3,3.98,3,7.43,3,3,40,No,0.0,3,15,Yes
+EMP0922,34,Female,Operations,Operations Analyst,2,3,7,1,1,0,4638,16.9,3.53,3,5.65,3,4,45,Yes,13.5,2,9,No
+EMP0923,27,Male,Sales,Sales Executive,2,3,8,1,1,1,5286,17.5,4.59,4,8.85,3,4,56,No,0.0,1,38,No
+EMP0924,30,Male,Sales,Sales Executive,2,3,9,5,4,1,4670,15.3,3.97,3,5.66,2,3,50,Yes,9.1,1,3,No
+EMP0925,38,Male,Research & Development,Research Scientist,3,5,18,13,8,3,10198,17.3,3.82,3,7.13,3,2,33,Yes,14.4,2,18,No
+EMP0926,26,Female,Research & Development,Laboratory Technician,1,4,3,1,1,0,2842,17.3,3.48,3,7.04,3,2,44,No,0.0,4,16,Yes
+EMP0927,44,Female,Research & Development,Research Director,4,4,18,11,10,8,14544,15.9,3.65,3,5.49,2,3,41,No,0.0,0,3,Yes
+EMP0928,38,Female,Operations,Operations Coordinator,1,4,1,0,0,0,2549,16.4,4.53,4,7.82,2,3,39,No,0.0,2,7,Yes
+EMP0929,51,Female,Sales,Sales Director,4,3,16,5,4,2,10050,18.7,4.03,4,8.86,4,3,46,No,0.0,0,14,No
+EMP0930,28,Male,Operations,Operations Coordinator,1,4,2,2,2,1,2612,17.3,4.1,4,6.34,4,3,39,No,0.0,1,5,No
+EMP0931,22,Male,Research & Development,Laboratory Technician,1,3,3,1,0,1,2542,14.8,3.17,2,7.39,3,4,40,No,0.0,1,5,No
+EMP0932,46,Male,Research & Development,Research Scientist,3,3,14,4,4,1,10146,14.8,3.53,3,7.16,3,2,37,No,0.0,0,19,No
+EMP0933,28,Female,Sales,Sales Representative,1,3,6,1,1,0,2404,16.5,3.33,3,5.86,4,3,40,No,0.0,1,32,Yes
+EMP0934,29,Female,Operations,Operations Analyst,3,2,10,3,2,1,8651,15.3,4.13,4,4.82,3,3,54,Yes,15.1,3,18,Yes
+EMP0935,48,Male,Operations,Operations Manager,4,3,16,9,4,0,12118,14.9,4.05,4,6.42,3,3,55,No,0.0,1,3,No
+EMP0936,34,Male,Research & Development,Laboratory Technician,1,3,10,9,4,3,3516,19.8,4.27,4,6.83,4,4,51,No,0.0,2,1,No
+EMP0937,31,Female,Human Resources,HR Manager,4,3,12,5,4,3,9072,14.0,3.47,3,5.85,2,4,30,No,0.0,5,4,No
+EMP0938,34,Female,Research & Development,Research Scientist,3,3,13,8,3,1,7909,17.1,3.7,3,5.34,2,3,50,No,0.0,2,15,No
+EMP0939,33,Female,Operations,Operations Analyst,2,2,14,2,1,1,4547,18.5,4.04,4,7.09,3,3,66,No,0.0,1,17,Yes
+EMP0940,38,Male,Research & Development,Research Scientist,2,5,6,0,0,0,6509,17.6,4.35,4,5.75,3,2,38,Yes,14.4,0,7,No
+EMP0941,41,Female,Research & Development,Senior Researcher,4,4,15,9,3,3,12047,14.7,3.77,3,8.27,3,3,43,No,0.0,2,4,No
+EMP0942,29,Female,Operations,Operations Analyst,2,4,9,3,2,1,5406,17.4,3.99,3,8.25,4,4,54,No,0.0,2,7,Yes
+EMP0943,38,Female,Research & Development,Laboratory Technician,2,4,8,2,1,1,5731,17.0,3.41,3,7.34,2,3,34,No,0.0,0,2,No
+EMP0944,42,Female,Sales,Sales Director,4,1,15,4,2,1,15019,16.8,3.92,3,5.39,3,3,40,Yes,8.5,0,12,Yes
+EMP0945,42,Female,Sales,Sales Executive,3,3,17,5,3,2,7137,15.3,3.95,3,7.48,4,4,71,No,0.0,3,11,No
+EMP0946,33,Female,Research & Development,Senior Researcher,3,4,10,5,2,2,10496,19.0,4.87,4,6.97,2,4,72,No,0.0,1,3,No
+EMP0947,21,Female,Operations,Operations Coordinator,1,1,2,1,0,0,3526,14.9,4.14,4,7.02,2,3,69,No,0.0,0,18,No
+EMP0948,38,Male,Operations,Operations Analyst,2,4,5,2,1,1,4501,14.4,3.69,3,5.6,1,4,40,No,0.0,3,10,No
+EMP0949,30,Male,Operations,Operations Coordinator,1,3,6,4,3,3,2654,16.4,4.1,4,6.48,3,2,63,No,0.0,5,5,No
+EMP0950,39,Female,Research & Development,Research Scientist,2,4,7,6,3,1,4307,16.3,3.88,3,6.84,3,3,50,No,0.0,1,12,No
+EMP0951,36,Female,Sales,Sales Executive,3,3,16,8,6,4,8120,14.4,3.81,3,6.93,3,3,36,No,0.0,1,37,Yes
+EMP0952,35,Male,Research & Development,Senior Researcher,3,4,13,3,2,1,8457,17.3,4.19,4,8.44,2,3,42,Yes,8.4,2,2,No
+EMP0953,46,Male,Research & Development,Senior Researcher,3,3,11,3,2,0,8357,18.0,4.31,4,6.84,3,2,53,Yes,16.9,2,39,Yes
+EMP0954,41,Female,Research & Development,Research Director,5,5,18,3,2,2,17817,15.3,3.62,3,7.0,3,2,34,No,0.0,1,10,No
+EMP0955,41,Female,Human Resources,HR Coordinator,2,3,4,1,1,0,4009,11.7,3.26,3,5.76,3,2,42,No,0.0,2,14,No
+EMP0956,41,Female,Operations,Operations Analyst,2,2,8,2,1,0,5294,16.3,3.87,3,5.42,2,3,45,No,0.0,1,15,No
+EMP0957,44,Male,Operations,Supply Chain Lead,3,1,9,1,0,1,8010,19.1,4.01,4,7.01,3,3,52,No,0.0,1,5,No
+EMP0958,25,Female,Sales,Sales Representative,1,3,6,4,3,3,2718,14.7,2.99,2,7.2,2,2,31,Yes,8.7,4,7,No
+EMP0959,34,Female,Sales,Sales Executive,3,5,11,4,3,3,6852,15.4,3.53,3,5.18,1,2,42,Yes,13.9,4,24,Yes
+EMP0960,33,Male,Sales,Sales Executive,2,4,5,2,1,1,3754,17.3,4.54,4,7.06,3,3,57,No,0.0,0,27,No
+EMP0961,32,Male,Sales,Sales Executive,3,3,13,3,2,1,7207,16.3,3.6,3,5.07,2,3,78,Yes,32.5,5,8,No
+EMP0962,23,Female,Sales,Sales Representative,1,5,4,1,1,1,2679,14.9,3.23,3,5.56,3,3,36,No,0.0,2,33,No
+EMP0963,32,Male,Research & Development,Laboratory Technician,1,4,7,1,0,0,3390,16.5,3.6,3,7.26,2,4,66,No,0.0,1,9,No
+EMP0964,32,Female,Research & Development,Laboratory Technician,1,3,3,1,1,0,2650,14.4,3.77,3,6.97,3,3,59,No,0.0,0,17,No
+EMP0965,23,Female,Human Resources,HR Coordinator,1,3,4,2,1,0,2265,16.4,3.88,3,8.25,4,3,67,No,0.0,0,5,No
+EMP0966,32,Female,Sales,Sales Representative,1,1,2,1,1,0,3089,15.7,3.92,3,8.23,4,4,31,No,0.0,0,16,No
+EMP0967,31,Male,Human Resources,HR Coordinator,1,2,4,1,1,1,2468,16.7,3.88,3,6.91,4,3,53,No,0.0,1,8,No
+EMP0968,37,Female,Research & Development,Laboratory Technician,1,3,1,0,0,0,2537,13.8,4.01,4,7.42,3,3,66,No,0.0,0,45,Yes
+EMP0969,47,Male,Sales,Account Manager,4,2,22,10,7,4,15819,14.6,3.44,3,5.36,2,3,44,No,0.0,2,13,No
+EMP0970,34,Female,Research & Development,Laboratory Technician,1,5,3,2,2,0,3171,18.0,4.32,4,6.28,2,3,44,Yes,20.6,1,30,Yes
+EMP0971,42,Male,Research & Development,Research Scientist,3,5,13,7,4,1,8020,16.7,3.69,3,6.78,2,4,49,No,0.0,0,11,No
+EMP0972,55,Female,Research & Development,Research Director,5,3,22,20,10,3,22288,17.2,4.3,4,7.71,2,3,64,Yes,13.6,3,10,Yes
+EMP0973,42,Female,Research & Development,Research Director,5,4,23,9,8,4,24788,13.2,3.9,3,7.01,4,3,40,No,0.0,1,11,No
+EMP0974,38,Male,Human Resources,Talent Partner,3,3,13,2,1,0,7759,16.1,3.44,3,5.08,2,2,36,No,0.0,3,36,No
+EMP0975,39,Male,Research & Development,Research Scientist,3,3,12,5,4,1,8364,17.9,3.68,3,5.58,1,3,33,No,0.0,0,6,No
+EMP0976,27,Female,Sales,Sales Representative,1,3,8,4,2,1,3139,15.9,4.23,4,7.51,3,3,43,Yes,11.3,3,43,Yes
+EMP0977,36,Male,Sales,Sales Executive,2,2,10,8,4,2,4447,14.7,3.5,3,3.77,2,3,33,Yes,6.4,0,19,No
+EMP0978,48,Male,Sales,Sales Director,4,3,15,5,2,1,11929,17.9,4.11,4,6.69,3,2,43,Yes,44.0,7,35,No
+EMP0979,31,Male,Sales,Sales Representative,1,2,11,10,7,2,3010,14.3,2.59,2,5.08,1,3,35,Yes,27.7,4,4,No
+EMP0980,33,Female,Research & Development,Research Scientist,2,3,10,4,2,1,4423,17.2,3.64,3,5.51,2,3,42,No,0.0,0,17,No
+EMP0981,24,Female,Human Resources,HR Coordinator,1,2,2,1,1,1,2160,16.9,3.56,3,7.23,4,2,40,No,0.0,2,24,No
+EMP0982,40,Male,Operations,Operations Analyst,2,4,16,10,9,3,5131,15.1,4.32,4,5.64,2,2,46,No,0.0,1,25,No
+EMP0983,36,Female,Operations,Operations Coordinator,2,1,7,2,2,1,5084,15.3,3.78,3,6.05,3,3,47,No,0.0,1,17,No
+EMP0984,23,Male,Sales,Sales Representative,1,3,4,0,0,0,2075,14.5,2.8,2,5.62,3,4,41,No,0.0,0,7,No
+EMP0985,38,Male,Research & Development,Senior Researcher,3,4,9,2,1,1,7422,16.6,4.1,4,6.64,2,2,43,Yes,15.6,0,7,No
+EMP0986,29,Male,Human Resources,HR Specialist,3,3,10,1,1,0,7204,16.6,3.81,3,6.43,3,2,38,No,0.0,3,6,No
+EMP0987,49,Male,Research & Development,Research Director,5,4,17,2,2,1,24992,16.7,4.14,4,6.84,3,3,35,No,0.0,2,12,No
+EMP0988,27,Male,Research & Development,Laboratory Technician,1,2,5,1,0,1,3912,15.9,3.99,3,8.26,3,4,64,No,0.0,3,11,Yes
+EMP0989,31,Female,Research & Development,Research Scientist,2,4,10,5,3,1,4931,16.1,3.98,3,7.63,4,2,40,No,0.0,0,7,No
+EMP0990,37,Male,Operations,Operations Coordinator,1,3,4,3,3,1,3554,13.8,3.52,3,6.1,4,2,44,No,0.0,3,8,No
+EMP0991,27,Female,Sales,Sales Executive,2,3,8,1,0,0,5013,14.5,3.6,3,7.29,3,2,34,Yes,12.5,2,10,No
+EMP0992,32,Male,Operations,Operations Coordinator,1,3,2,1,1,0,2996,17.1,4.3,4,8.87,3,4,53,No,0.0,2,2,No
+EMP0993,46,Male,Operations,Operations Analyst,2,3,12,3,1,1,4162,16.5,4.03,4,7.49,3,3,45,Yes,7.9,0,8,No
+EMP0994,45,Male,Research & Development,Senior Researcher,3,3,13,2,1,1,8946,17.9,4.25,4,6.39,3,3,51,No,0.0,0,6,No
+EMP0995,44,Female,Human Resources,Talent Partner,4,2,14,8,4,3,12901,14.9,3.5,3,4.24,1,3,34,Yes,13.1,3,4,Yes
+EMP0996,27,Female,Sales,Sales Representative,2,3,8,6,5,3,4322,18.8,4.0,4,6.35,3,3,49,No,0.0,2,4,No
+EMP0997,26,Male,Sales,Sales Executive,2,1,7,1,1,0,3193,16.7,3.38,3,7.93,4,3,31,No,0.0,2,8,No
+EMP0998,31,Male,Research & Development,Laboratory Technician,2,3,9,4,3,1,5187,16.5,4.3,4,6.86,1,2,41,Yes,8.6,2,12,Yes
+EMP0999,40,Male,Human Resources,Talent Partner,4,3,12,1,1,0,10532,14.4,3.01,2,4.88,2,2,34,Yes,29.6,5,13,Yes
+EMP1000,35,Female,Research & Development,Research Scientist,3,3,11,7,6,1,9780,18.5,4.13,4,6.22,2,4,48,No,0.0,1,14,No
+EMP1001,42,Male,Research & Development,Research Director,4,2,20,4,3,1,13645,16.9,4.55,4,8.18,3,3,66,No,0.0,1,13,No
+EMP1002,33,Female,Sales,Sales Executive,2,3,11,7,5,2,4530,15.5,4.04,4,7.42,4,3,51,No,0.0,0,7,No
+EMP1003,52,Male,Research & Development,Research Director,5,3,22,10,8,7,20201,20.4,4.85,4,8.22,2,3,70,No,0.0,2,4,No
+EMP1004,32,Male,Research & Development,Senior Researcher,3,4,13,2,2,1,7458,15.6,3.24,3,7.07,3,3,48,No,0.0,0,5,No
+EMP1005,30,Female,Sales,Sales Executive,2,4,11,6,5,1,7257,18.0,4.01,4,8.57,3,4,53,No,0.0,1,9,No
+EMP1006,43,Male,Research & Development,Senior Researcher,4,5,14,11,5,6,10720,18.4,4.6,4,7.82,3,4,62,No,0.0,1,11,No
+EMP1007,27,Male,Human Resources,HR Coordinator,1,3,2,0,0,0,2159,17.9,4.75,4,7.88,3,3,58,No,0.0,1,18,No
+EMP1008,44,Female,Research & Development,Laboratory Technician,2,3,18,6,3,0,5713,13.8,3.67,3,6.67,2,4,37,No,0.0,0,25,No
+EMP1009,40,Male,Operations,Supply Chain Lead,3,3,10,1,1,0,19813,14.6,3.11,2,7.97,4,4,36,No,0.0,1,7,No
+EMP1010,30,Male,Sales,Sales Executive,3,3,9,3,2,2,8369,18.6,4.15,4,8.23,4,3,56,No,0.0,1,11,No
+EMP1011,36,Male,Sales,Sales Executive,2,3,8,5,2,1,5947,18.7,4.18,4,7.35,2,3,67,No,0.0,1,15,No
+EMP1012,37,Male,Sales,Sales Executive,2,3,9,3,2,1,4629,18.8,4.33,4,8.14,4,3,36,Yes,7.5,0,10,No
+EMP1013,28,Female,Sales,Sales Representative,1,1,9,5,3,4,2524,16.4,3.48,3,5.78,3,4,37,No,0.0,4,5,No
+EMP1014,22,Male,Human Resources,HR Coordinator,1,2,3,1,1,0,2393,18.4,3.5,3,6.92,3,2,51,Yes,11.3,5,5,Yes
+EMP1015,38,Female,Research & Development,Laboratory Technician,1,3,3,1,1,0,2894,14.3,4.0,4,6.59,3,3,43,No,0.0,0,19,No
+EMP1016,28,Female,Research & Development,Research Scientist,2,3,8,4,3,1,4922,16.2,3.73,3,5.09,2,2,60,Yes,29.4,3,7,No
+EMP1017,43,Female,Sales,Sales Executive,3,4,11,4,2,3,6801,14.6,3.77,3,7.02,2,3,52,No,0.0,1,8,No
+EMP1018,30,Female,Operations,Operations Coordinator,1,1,1,1,1,0,2861,19.5,4.34,4,7.42,1,3,60,Yes,6.6,1,2,No
+EMP1019,37,Female,Research & Development,Research Scientist,2,4,5,2,2,1,4214,14.6,3.53,3,6.42,3,3,44,Yes,22.7,26,22,Yes
+EMP1020,53,Female,Sales,Account Manager,4,4,22,14,12,4,12647,18.2,4.1,4,8.04,2,3,39,Yes,17.1,4,15,No
+EMP1021,37,Male,Operations,Operations Analyst,2,3,11,8,5,4,3959,14.8,3.55,3,7.04,4,4,37,No,0.0,0,3,No
+EMP1022,41,Male,Operations,Supply Chain Lead,4,3,16,5,5,2,12895,17.9,4.33,4,6.98,2,2,66,Yes,21.1,0,14,No
+EMP1023,45,Female,Human Resources,HR Specialist,3,3,14,2,1,1,7560,16.5,4.06,4,7.0,2,3,34,No,0.0,1,15,Yes
+EMP1024,30,Male,Sales,Sales Executive,2,3,11,3,2,1,5686,14.6,3.23,3,8.03,4,3,33,No,0.0,1,30,Yes
+EMP1025,40,Female,Sales,Sales Executive,3,3,10,4,3,2,8772,18.3,4.57,4,8.77,3,4,45,No,0.0,0,5,Yes
+EMP1026,27,Male,Research & Development,Research Scientist,2,4,6,3,2,2,4044,17.6,3.93,3,7.48,4,4,42,No,0.0,0,13,Yes
+EMP1027,23,Female,Human Resources,HR Coordinator,1,4,4,1,0,0,2641,16.5,4.05,4,8.42,3,3,58,No,0.0,2,6,No
+EMP1028,39,Male,Research & Development,Research Scientist,3,4,8,6,5,3,7441,17.4,3.85,3,7.38,4,2,36,No,0.0,2,6,No
+EMP1029,31,Female,Operations,Operations Coordinator,1,5,7,5,3,1,2269,16.4,3.34,3,6.17,3,2,42,Yes,7.0,1,26,No
+EMP1030,24,Male,Sales,Sales Executive,2,3,5,3,1,0,4079,13.3,2.92,2,5.95,3,3,31,No,0.0,1,19,No
+EMP1031,31,Male,Sales,Sales Representative,1,4,9,6,3,2,3847,18.5,3.72,3,8.97,3,4,40,No,0.0,4,3,No
+EMP1032,24,Female,Operations,Operations Coordinator,1,3,5,3,2,2,2488,15.8,3.26,3,7.04,2,2,45,Yes,15.4,6,3,Yes
+EMP1033,36,Female,Sales,Sales Representative,1,3,7,2,1,1,2623,13.7,3.07,2,4.86,1,2,43,Yes,16.3,3,14,Yes
+EMP1034,37,Female,Human Resources,Talent Partner,3,3,10,3,2,1,6815,16.1,3.47,3,7.98,3,4,42,No,0.0,0,8,No
+EMP1035,22,Female,Sales,Sales Representative,1,4,3,1,1,0,3254,18.9,4.4,4,7.7,4,2,52,No,0.0,0,4,No
+EMP1036,45,Male,Sales,Sales Director,4,4,18,4,3,2,12267,13.3,2.31,2,4.03,1,1,35,Yes,44.0,6,14,Yes
+EMP1037,34,Female,Research & Development,Research Scientist,3,3,10,4,3,1,14223,17.3,4.21,4,8.38,3,4,52,No,0.0,1,13,No
+EMP1038,35,Male,Sales,Sales Representative,1,3,5,2,1,2,2114,11.4,3.88,3,5.18,1,3,42,Yes,7.8,3,10,No
+EMP1039,39,Male,Sales,Account Manager,3,2,9,3,1,1,8095,14.7,3.83,3,5.13,3,3,40,No,0.0,2,10,No
+EMP1040,38,Male,Research & Development,Senior Researcher,3,4,12,2,1,0,8469,17.5,4.04,4,7.71,3,4,53,No,0.0,0,5,No
+EMP1041,32,Male,Research & Development,Laboratory Technician,1,4,13,5,2,1,3881,14.5,3.73,3,7.02,3,2,49,No,0.0,1,13,No
+EMP1042,23,Female,Sales,Sales Representative,1,4,2,1,0,0,2131,16.7,3.79,3,6.4,3,2,49,No,0.0,0,34,Yes
+EMP1043,27,Female,Sales,Sales Executive,2,3,5,2,1,0,4473,20.0,4.94,4,7.23,4,4,77,No,0.0,1,3,No
+EMP1044,41,Male,Sales,Sales Executive,3,3,9,5,4,2,8580,16.2,3.94,3,6.11,4,3,42,Yes,9.6,1,18,No
+EMP1045,22,Female,Research & Development,Laboratory Technician,1,3,3,1,0,0,2711,13.6,3.84,3,5.76,2,3,37,Yes,19.4,1,4,Yes
+EMP1046,22,Male,Research & Development,Laboratory Technician,1,3,3,2,1,1,3008,16.6,4.46,4,7.0,4,3,39,No,0.0,0,16,No
+EMP1047,33,Male,Research & Development,Laboratory Technician,1,3,5,1,1,1,2906,18.4,4.4,4,8.13,3,3,70,No,0.0,2,8,No
+EMP1048,37,Female,Operations,Operations Analyst,2,4,5,3,1,1,4110,18.7,4.17,4,7.08,2,3,40,No,0.0,1,16,Yes
+EMP1049,32,Male,Operations,Operations Analyst,3,3,13,4,3,2,8976,13.7,4.03,4,6.13,2,3,52,No,0.0,0,4,No
+EMP1050,35,Male,Research & Development,Senior Researcher,3,5,8,2,1,1,6369,17.5,4.35,4,8.58,4,4,47,No,0.0,0,11,No
+EMP1051,34,Female,Sales,Sales Executive,3,2,9,3,2,1,6678,13.1,3.46,3,7.11,3,3,35,No,0.0,1,17,No
+EMP1052,49,Male,Research & Development,Research Scientist,3,4,11,3,1,1,8216,15.2,3.42,3,5.96,1,4,49,No,0.0,1,11,No
+EMP1053,33,Male,Research & Development,Laboratory Technician,1,4,9,3,1,2,3635,14.9,3.43,3,6.57,3,3,41,Yes,23.4,1,15,No
+EMP1054,37,Female,Research & Development,Senior Researcher,3,4,13,10,8,4,8298,20.8,4.43,4,8.64,3,2,42,No,0.0,0,7,No
+EMP1055,37,Male,Research & Development,Research Scientist,2,4,9,2,1,0,5814,16.4,4.28,4,7.82,3,3,47,No,0.0,0,15,No
+EMP1056,31,Female,Sales,Account Manager,3,3,9,4,2,2,6817,18.4,4.17,4,6.93,3,3,32,No,0.0,1,26,No
+EMP1057,35,Female,Human Resources,HR Specialist,3,4,11,7,4,3,7252,18.4,4.21,4,8.31,3,4,52,No,0.0,1,7,No
+EMP1058,29,Male,Research & Development,Laboratory Technician,1,4,9,5,3,3,3296,16.6,4.17,4,8.64,4,3,42,No,0.0,3,15,No
+EMP1059,47,Male,Sales,Sales Director,4,1,17,2,1,1,14759,17.9,4.53,4,7.68,4,3,54,Yes,15.9,1,5,No
+EMP1060,38,Male,Operations,Operations Analyst,3,2,15,6,4,3,8486,16.5,4.01,4,7.15,3,4,53,No,0.0,1,28,No
+EMP1061,40,Female,Human Resources,HR Specialist,3,3,12,2,1,1,6111,14.8,3.72,3,5.9,3,1,42,Yes,17.3,2,3,Yes
+EMP1062,39,Male,Sales,Account Manager,3,3,16,14,10,1,8497,13.8,3.37,3,6.81,4,3,45,No,0.0,1,13,No
+EMP1063,33,Female,Research & Development,Laboratory Technician,2,4,5,3,3,1,5086,15.8,3.95,3,7.38,3,3,52,No,0.0,3,10,No
+EMP1064,27,Male,Sales,Sales Representative,1,3,4,1,1,0,3497,14.2,3.7,3,7.25,4,3,40,No,0.0,0,7,No
+EMP1065,26,Female,Research & Development,Laboratory Technician,1,3,7,3,3,1,2728,15.8,4.02,4,7.05,3,4,35,No,0.0,1,6,No
+EMP1066,30,Male,Human Resources,HR Coordinator,1,4,1,0,0,0,2728,17.0,4.33,4,7.8,3,3,46,No,0.0,2,9,No
+EMP1067,41,Male,Research & Development,Research Scientist,3,4,8,6,4,1,7444,18.0,4.53,4,9.18,4,2,61,No,0.0,0,25,No
+EMP1068,45,Male,Operations,Supply Chain Lead,4,3,26,9,7,2,15232,18.6,4.61,4,6.62,2,3,37,Yes,13.2,2,11,No
+EMP1069,27,Female,Research & Development,Laboratory Technician,2,4,8,3,2,2,4276,16.5,4.1,4,7.11,3,3,58,No,0.0,1,3,No
+EMP1070,33,Female,Sales,Account Manager,3,4,9,1,0,1,6834,15.6,4.06,4,5.91,2,2,34,Yes,16.5,1,11,Yes
+EMP1071,41,Male,Operations,Supply Chain Lead,3,3,12,7,7,4,7821,16.9,3.93,3,7.67,2,3,41,No,0.0,0,20,No
+EMP1072,37,Male,Sales,Sales Representative,1,5,2,0,0,0,2376,15.8,3.23,3,6.34,1,3,42,No,0.0,2,5,No
+EMP1073,45,Male,Sales,Account Manager,4,2,14,10,5,6,15431,15.6,3.91,3,7.64,3,4,43,No,0.0,0,11,No
+EMP1074,31,Male,Human Resources,HR Specialist,2,3,12,3,2,2,3764,15.7,4.25,4,7.21,3,2,36,No,0.0,2,20,Yes
+EMP1075,40,Female,Operations,Supply Chain Lead,3,3,11,4,3,2,7718,13.5,3.0,2,5.0,3,3,34,Yes,34.2,2,12,No
+EMP1076,22,Female,Research & Development,Laboratory Technician,1,3,3,1,1,1,2069,15.2,3.56,3,6.71,2,2,45,No,0.0,3,10,No
+EMP1077,41,Female,Sales,Sales Executive,2,2,5,2,1,1,4348,17.6,3.77,3,6.13,3,2,50,No,0.0,1,7,No
+EMP1078,35,Male,Sales,Sales Executive,2,3,7,4,1,2,4957,16.6,3.65,3,7.33,3,2,37,No,0.0,5,8,No
+EMP1079,25,Male,Sales,Sales Representative,1,3,5,2,2,1,3242,16.8,4.14,4,5.99,3,3,42,Yes,21.0,3,15,Yes
+EMP1080,28,Female,Research & Development,Laboratory Technician,1,5,3,2,1,2,2972,21.1,4.79,4,7.15,2,3,80,No,0.0,1,17,No
+EMP1081,36,Male,Research & Development,Research Scientist,3,3,17,14,11,12,8586,16.4,3.99,3,7.06,3,3,50,No,0.0,1,17,No
+EMP1082,36,Female,Human Resources,HR Coordinator,1,2,2,0,0,0,2720,17.4,3.56,3,4.88,1,3,41,No,0.0,3,5,No
+EMP1083,38,Male,Human Resources,Talent Partner,3,3,10,3,2,0,8010,18.6,4.18,4,5.84,2,3,43,Yes,19.0,3,1,No
+EMP1084,45,Male,Operations,Operations Manager,4,3,15,6,3,4,15144,19.9,4.74,4,9.31,3,3,71,No,0.0,1,7,No
+EMP1085,32,Female,Human Resources,HR Coordinator,1,1,13,5,3,2,2476,15.1,3.24,3,5.05,3,3,51,No,0.0,3,18,No
+EMP1086,40,Male,Operations,Supply Chain Lead,4,3,19,17,12,2,12487,15.6,3.55,3,5.88,1,2,37,No,0.0,1,29,No
+EMP1087,40,Female,Operations,Supply Chain Lead,3,3,11,7,4,1,5435,16.7,4.06,4,5.34,2,4,52,Yes,21.7,2,4,Yes
+EMP1088,40,Male,Operations,Supply Chain Lead,3,2,11,5,2,2,6080,17.5,3.94,3,7.88,3,3,35,Yes,25.7,3,15,No
+EMP1089,25,Male,Sales,Sales Representative,2,3,6,3,1,1,4119,14.3,3.53,3,8.86,4,4,45,No,0.0,2,6,No
+EMP1090,30,Male,Sales,Sales Representative,1,3,3,1,1,0,3177,15.7,3.82,3,6.19,2,2,61,Yes,13.0,3,24,No
+EMP1091,28,Male,Research & Development,Laboratory Technician,1,4,4,1,1,1,2775,18.2,3.73,3,8.08,3,3,48,No,0.0,1,18,No
+EMP1092,45,Male,Sales,Account Manager,4,3,19,8,6,0,12919,16.0,3.43,3,5.59,2,2,35,Yes,39.4,4,12,No
+EMP1093,39,Male,Research & Development,Senior Researcher,3,3,14,7,5,0,8773,17.3,3.78,3,7.47,3,4,47,No,0.0,3,13,No
+EMP1094,35,Female,Research & Development,Laboratory Technician,2,5,7,3,3,1,4413,14.3,3.81,3,6.02,2,3,65,No,0.0,1,22,No
+EMP1095,46,Female,Sales,Account Manager,3,3,19,8,5,2,5978,14.7,3.51,3,6.25,2,3,37,No,0.0,1,2,No
+EMP1096,38,Male,Sales,Sales Director,4,1,14,12,5,6,11486,17.7,4.31,4,6.77,3,3,52,No,0.0,1,9,No
+EMP1097,37,Male,Research & Development,Research Scientist,3,4,9,1,0,0,7718,16.8,4.14,4,6.19,3,2,66,Yes,31.3,4,4,No
+EMP1098,43,Male,Operations,Supply Chain Lead,3,2,13,0,0,0,7978,13.2,3.36,3,3.56,2,1,48,Yes,29.5,6,13,Yes
+EMP1099,42,Female,Operations,Supply Chain Lead,3,4,17,11,9,5,7974,18.4,4.36,4,7.57,2,3,44,No,0.0,3,11,No
+EMP1100,36,Female,Research & Development,Research Scientist,2,4,8,6,4,4,5362,19.3,4.53,4,9.06,3,3,41,No,0.0,1,12,No
+EMP1101,49,Male,Research & Development,Research Scientist,2,5,5,1,1,1,5246,14.2,3.19,2,6.57,3,3,42,Yes,9.3,0,3,No
+EMP1102,32,Male,Research & Development,Laboratory Technician,1,5,5,2,2,0,3565,17.8,4.07,4,6.81,2,1,45,Yes,15.8,29,20,Yes
+EMP1103,50,Male,Operations,Operations Manager,4,2,17,6,5,2,12903,19.3,3.97,3,7.08,3,3,52,No,0.0,3,16,No
+EMP1104,32,Male,Operations,Operations Analyst,2,4,10,3,3,1,3941,17.7,3.61,3,6.02,2,3,84,No,0.0,3,7,No
+EMP1105,39,Male,Research & Development,Senior Researcher,4,3,17,3,2,1,11463,15.3,3.64,3,5.98,2,2,40,No,0.0,0,17,No
+EMP1106,32,Female,Operations,Operations Analyst,2,3,13,4,2,1,4147,14.4,3.78,3,6.04,3,1,50,Yes,30.1,4,2,No
+EMP1107,43,Male,Research & Development,Senior Researcher,3,4,9,3,1,1,6836,18.1,4.55,4,6.52,3,3,61,No,0.0,1,4,No
+EMP1108,31,Male,Research & Development,Laboratory Technician,1,2,0,0,0,0,2809,18.7,3.55,3,7.28,3,3,47,Yes,20.3,3,9,No
+EMP1109,46,Male,Human Resources,HR Manager,4,1,12,5,4,1,14659,18.9,4.22,4,7.34,4,3,43,No,0.0,2,7,No
+EMP1110,27,Female,Research & Development,Laboratory Technician,1,2,1,0,0,0,2963,17.2,4.28,4,6.81,4,3,36,No,0.0,0,23,No
+EMP1111,42,Male,Research & Development,Senior Researcher,4,3,20,10,5,1,14559,20.1,4.59,4,6.57,2,3,49,No,0.0,1,15,No
+EMP1112,28,Male,Sales,Sales Representative,1,2,4,1,1,0,3142,14.4,2.46,2,6.3,3,2,43,No,0.0,3,27,No
+EMP1113,38,Male,Sales,Sales Executive,2,4,16,6,4,5,4909,15.4,4.63,4,7.77,4,4,40,No,0.0,1,3,No
+EMP1114,44,Female,Human Resources,Talent Partner,3,3,9,3,2,2,8014,18.7,4.3,4,7.16,3,3,48,No,0.0,0,7,No
+EMP1115,23,Male,Human Resources,HR Coordinator,1,4,4,2,2,1,2893,13.5,2.68,2,5.94,3,3,35,No,0.0,1,4,No
+EMP1116,43,Female,Research & Development,Research Scientist,3,4,10,5,3,1,7922,14.4,3.64,3,7.36,1,3,40,No,0.0,0,12,No
+EMP1117,25,Male,Research & Development,Laboratory Technician,1,4,4,1,1,0,4045,17.3,4.27,4,7.11,2,2,49,No,0.0,0,3,No
+EMP1118,41,Male,Operations,Operations Analyst,3,3,9,6,3,2,8426,17.8,4.3,4,6.86,3,4,66,No,0.0,0,11,No
+EMP1119,27,Female,Research & Development,Laboratory Technician,1,5,8,2,1,1,3168,14.3,3.55,3,6.82,2,4,45,No,0.0,1,5,No
+EMP1120,48,Female,Operations,Supply Chain Lead,3,4,12,5,3,1,7375,16.6,4.13,4,7.3,3,3,44,Yes,20.6,4,17,No
+EMP1121,31,Male,Sales,Sales Representative,2,4,12,8,4,1,4785,16.2,4.06,4,6.26,2,3,44,Yes,21.2,2,9,Yes
+EMP1122,40,Female,Research & Development,Research Scientist,3,5,17,14,10,8,8658,17.0,3.75,3,7.76,1,3,39,No,0.0,0,2,No
+EMP1123,42,Male,Operations,Operations Analyst,3,3,11,6,5,1,7217,15.5,3.75,3,6.61,2,4,41,No,0.0,2,19,No
+EMP1124,34,Male,Research & Development,Research Scientist,3,4,10,8,3,0,7708,15.3,4.49,4,8.34,3,3,49,No,0.0,1,19,No
+EMP1125,33,Female,Sales,Sales Executive,2,4,12,9,6,5,4841,14.5,3.43,3,5.94,3,3,45,No,0.0,4,16,No
+EMP1126,37,Female,Sales,Sales Executive,3,3,12,7,5,4,5971,13.9,3.46,3,6.71,4,3,49,No,0.0,1,6,No
+EMP1127,31,Male,Sales,Sales Executive,2,4,6,3,2,2,4228,14.1,3.77,3,8.81,3,3,35,No,0.0,2,14,No
+EMP1128,36,Female,Operations,Supply Chain Lead,3,1,13,9,5,8,5985,16.8,3.42,3,6.43,2,4,38,No,0.0,1,21,Yes
+EMP1129,45,Male,Sales,Sales Executive,3,1,8,8,4,2,7564,14.8,2.84,2,4.33,1,4,32,Yes,31.2,2,9,Yes
+EMP1130,25,Male,Human Resources,HR Coordinator,1,3,6,2,1,0,2700,13.9,3.46,3,7.16,3,3,63,No,0.0,1,9,Yes
+EMP1131,37,Female,Human Resources,HR Specialist,2,1,11,3,3,1,4495,14.9,4.06,4,8.41,3,3,39,No,0.0,1,10,No
+EMP1132,35,Female,Sales,Sales Representative,2,5,5,1,1,0,5161,16.7,4.16,4,7.1,4,3,46,No,0.0,0,17,No
+EMP1133,26,Female,Research & Development,Research Scientist,2,2,7,4,4,2,4289,14.1,3.76,3,8.04,4,4,47,No,0.0,1,11,No
+EMP1134,47,Female,Operations,Supply Chain Lead,4,3,20,13,7,5,11764,14.7,3.41,3,5.5,4,2,30,Yes,12.8,1,15,No
+EMP1135,21,Female,Human Resources,HR Coordinator,1,2,2,0,0,0,2035,15.3,3.45,3,6.39,2,4,34,No,0.0,1,8,No
+EMP1136,53,Male,Research & Development,Research Director,5,5,17,10,7,2,24716,16.9,4.0,4,8.53,4,2,46,No,0.0,5,8,No
+EMP1137,31,Female,Sales,Sales Executive,2,3,11,4,3,1,5469,17.5,4.2,4,6.71,3,4,50,No,0.0,1,15,Yes
+EMP1138,34,Female,Sales,Sales Executive,2,1,7,5,4,0,5537,13.9,3.37,3,5.63,2,4,49,No,0.0,2,6,No
+EMP1139,27,Female,Research & Development,Research Scientist,2,2,8,5,3,3,6042,14.8,3.23,3,4.98,1,2,37,No,0.0,3,4,No
+EMP1140,29,Male,Sales,Sales Representative,1,3,8,3,2,0,2833,16.7,3.35,3,6.88,3,4,35,No,0.0,3,6,No
+EMP1141,34,Male,Research & Development,Laboratory Technician,1,5,1,0,0,0,2596,14.0,4.17,4,6.03,1,2,51,Yes,16.6,2,8,No
+EMP1142,40,Male,Operations,Operations Manager,4,5,12,5,5,3,9037,16.8,3.95,3,6.95,2,3,49,No,0.0,4,10,Yes
+EMP1143,30,Male,Operations,Operations Coordinator,2,3,7,3,3,2,3796,14.3,3.78,3,5.76,2,1,33,Yes,35.1,8,7,Yes
+EMP1144,41,Male,Operations,Supply Chain Lead,3,3,22,15,7,3,8399,18.4,3.98,3,6.43,3,2,48,Yes,22.2,1,7,No
+EMP1145,47,Female,Sales,Sales Director,4,2,28,12,4,3,11978,18.6,4.38,4,7.24,4,3,43,No,0.0,0,12,No
+EMP1146,20,Female,Research & Development,Research Scientist,2,4,1,0,0,0,3772,16.8,3.67,3,6.72,3,4,44,No,0.0,1,5,No
+EMP1147,50,Male,Operations,Supply Chain Lead,3,3,17,10,8,9,8011,15.2,3.94,3,7.25,2,4,67,No,0.0,1,16,No
+EMP1148,47,Male,Operations,Operations Manager,4,2,16,9,4,5,14060,16.9,4.0,4,7.48,1,3,42,No,0.0,0,5,No
+EMP1149,43,Female,Sales,Sales Executive,3,3,13,9,5,0,6470,15.6,3.39,3,5.82,3,1,38,No,0.0,4,9,No
+EMP1150,43,Male,Operations,Operations Manager,4,4,15,7,5,3,12183,11.6,3.33,3,6.49,3,4,53,No,0.0,0,9,No
+EMP1151,23,Female,Research & Development,Research Scientist,2,2,4,3,1,1,6051,16.9,4.1,4,5.51,2,3,56,No,0.0,4,23,No
+EMP1152,37,Male,Operations,Operations Analyst,2,2,16,8,6,2,4043,18.3,4.39,4,8.87,4,4,62,No,0.0,1,8,No
+EMP1153,25,Male,Research & Development,Laboratory Technician,1,3,5,1,0,0,3498,13.6,3.6,3,6.55,2,3,55,No,0.0,2,18,No
+EMP1154,37,Male,Research & Development,Laboratory Technician,2,3,9,1,1,0,5327,17.6,4.11,4,7.12,2,3,54,No,0.0,1,15,No
+EMP1155,38,Female,Sales,Account Manager,3,2,12,4,2,1,8518,16.2,3.83,3,6.48,3,2,44,No,0.0,1,6,No
+EMP1156,35,Male,Research & Development,Research Scientist,2,4,16,2,1,0,6592,20.2,4.74,4,7.43,2,4,84,No,0.0,1,22,No
+EMP1157,29,Female,Research & Development,Research Scientist,2,3,10,5,3,2,4646,15.7,3.89,3,6.94,3,3,39,No,0.0,3,6,No
+EMP1158,33,Male,Research & Development,Laboratory Technician,1,4,2,1,1,0,2871,16.0,3.67,3,5.99,3,4,53,No,0.0,1,8,No
+EMP1159,27,Male,Sales,Sales Executive,2,4,8,3,2,1,3904,17.5,4.21,4,8.71,4,3,35,No,0.0,1,13,No
+EMP1160,51,Female,Operations,Operations Analyst,3,4,8,7,6,2,6524,12.4,3.95,3,7.43,3,4,44,No,0.0,0,7,No
+EMP1161,46,Male,Research & Development,Research Scientist,2,4,16,3,2,1,5640,15.8,3.92,3,6.41,3,2,47,Yes,10.4,4,3,No
+EMP1162,48,Male,Sales,Account Manager,3,2,17,7,3,6,8933,16.9,4.1,4,5.79,2,1,44,Yes,22.6,3,8,No
+EMP1163,41,Male,Operations,Operations Coordinator,2,1,9,5,4,3,5005,11.1,3.12,2,6.09,3,4,32,No,0.0,2,8,No
+EMP1164,33,Female,Research & Development,Research Scientist,2,3,9,1,0,0,6217,16.6,3.65,3,7.44,3,3,43,Yes,7.2,0,4,No
+EMP1165,40,Male,Research & Development,Research Scientist,2,5,8,7,4,0,4660,16.6,3.99,3,6.64,3,3,90,No,0.0,1,9,No
+EMP1166,49,Male,Operations,Operations Manager,5,5,17,15,9,4,22439,14.7,3.21,3,5.55,3,1,45,Yes,40.5,5,10,Yes
+EMP1167,20,Female,Operations,Operations Coordinator,1,3,1,1,1,1,2748,18.7,4.51,4,7.89,3,2,56,Yes,6.0,0,13,No
+EMP1168,52,Female,Sales,Account Manager,4,3,16,2,1,0,10767,15.2,3.71,3,8.07,3,4,48,No,0.0,0,4,No
+EMP1169,45,Female,Operations,Supply Chain Lead,3,3,10,7,4,2,7142,16.9,4.16,4,6.42,2,3,77,No,0.0,1,4,No
+EMP1170,39,Female,Research & Development,Senior Researcher,3,3,20,8,3,5,9439,17.4,3.88,3,7.48,4,2,51,No,0.0,0,17,No
+EMP1171,32,Female,Research & Development,Senior Researcher,3,5,13,7,4,2,7330,15.7,3.63,3,2.79,1,3,48,Yes,30.0,0,5,No
+EMP1172,41,Male,Operations,Supply Chain Lead,4,2,18,17,12,12,11110,14.2,4.11,4,5.95,3,3,34,Yes,19.1,2,11,No
+EMP1173,29,Male,Research & Development,Research Scientist,3,3,10,4,3,3,6807,16.3,3.87,3,6.03,2,2,37,Yes,18.7,3,8,Yes
+EMP1174,44,Female,Operations,Operations Analyst,3,3,15,11,4,7,7333,17.1,4.21,4,6.77,4,3,38,Yes,13.3,3,5,No
+EMP1175,35,Female,Sales,Account Manager,4,2,14,3,1,0,10832,15.1,2.91,2,4.93,3,2,42,Yes,30.7,4,23,Yes
+EMP1176,30,Female,Operations,Operations Coordinator,1,3,7,4,3,3,3456,17.1,4.45,4,7.92,3,4,34,No,0.0,0,10,No
+EMP1177,29,Female,Sales,Sales Executive,2,4,6,1,1,0,3232,14.2,3.6,3,8.15,4,2,45,Yes,27.0,6,6,No
+EMP1178,21,Male,Research & Development,Laboratory Technician,1,3,2,1,1,0,2958,15.5,4.16,4,6.52,3,3,48,No,0.0,1,3,No
+EMP1179,40,Male,Research & Development,Research Scientist,3,4,13,8,4,2,9177,20.3,4.75,4,8.91,4,4,73,No,0.0,1,15,No
+EMP1180,37,Female,Research & Development,Research Scientist,3,3,16,11,5,3,7730,17.8,4.39,4,7.28,2,3,77,No,0.0,2,5,No
+EMP1181,38,Male,Operations,Operations Coordinator,2,2,7,2,1,1,4346,19.0,4.25,4,6.28,3,3,53,No,0.0,1,22,No
+EMP1182,27,Female,Research & Development,Laboratory Technician,2,2,8,4,3,0,4747,19.1,4.17,4,5.9,2,3,57,No,0.0,1,9,No
+EMP1183,24,Female,Research & Development,Laboratory Technician,1,3,4,3,2,2,2994,16.3,4.37,4,8.92,3,3,63,No,0.0,0,44,No
+EMP1184,20,Male,Research & Development,Laboratory Technician,1,2,1,1,0,0,3086,14.2,3.53,3,5.9,3,2,51,No,0.0,2,8,No
+EMP1185,22,Female,Research & Development,Research Scientist,2,3,3,2,1,1,4984,16.8,4.19,4,7.25,4,3,64,No,0.0,1,4,No
+EMP1186,49,Female,Operations,Supply Chain Lead,3,4,22,16,12,1,8072,17.2,3.94,3,8.46,2,3,33,No,0.0,3,10,No
+EMP1187,50,Female,Research & Development,Research Scientist,3,4,11,8,4,2,6591,15.2,4.27,4,7.29,4,3,59,No,0.0,4,6,No
+EMP1188,29,Male,Human Resources,HR Coordinator,1,4,3,1,1,0,2660,17.5,4.16,4,8.13,2,4,35,No,0.0,2,2,No
+EMP1189,24,Female,Research & Development,Laboratory Technician,1,3,5,2,1,0,2751,16.4,3.72,3,6.24,3,3,39,No,0.0,3,17,No
+EMP1190,37,Male,Sales,Sales Executive,3,3,15,5,3,1,7729,15.5,4.22,4,7.34,3,3,59,No,0.0,4,12,No
+EMP1191,39,Male,Sales,Sales Representative,2,3,20,7,3,1,5890,14.2,3.66,3,7.99,3,2,37,No,0.0,0,5,No
+EMP1192,41,Male,Research & Development,Senior Researcher,4,3,22,9,8,3,13988,16.7,3.83,3,5.9,2,2,39,No,0.0,2,4,No
+EMP1193,40,Female,Operations,Operations Analyst,3,3,9,3,1,0,7342,18.2,3.48,3,7.55,3,4,49,No,0.0,1,4,No
+EMP1194,44,Female,Human Resources,Talent Partner,4,3,16,11,5,4,16764,15.2,3.64,3,7.3,2,3,37,No,0.0,2,9,No
+EMP1195,31,Female,Operations,Operations Coordinator,2,4,10,8,7,1,5140,16.9,3.96,3,7.22,4,4,36,No,0.0,1,32,No
+EMP1196,46,Female,Research & Development,Research Director,5,3,21,11,5,6,28015,16.9,4.54,4,8.97,2,4,36,No,0.0,0,8,No
+EMP1197,35,Male,Research & Development,Laboratory Technician,2,3,8,5,3,1,5255,15.8,3.58,3,6.63,2,2,43,Yes,28.0,4,2,Yes
+EMP1198,28,Female,Sales,Sales Executive,2,5,9,1,1,0,4880,15.5,3.94,3,6.5,2,4,53,No,0.0,1,4,No
+EMP1199,47,Male,Research & Development,Research Director,4,3,17,10,8,1,14938,16.6,4.2,4,6.37,2,3,59,No,0.0,2,10,No
+EMP1200,42,Female,Operations,Supply Chain Lead,4,4,14,3,2,1,12978,20.7,4.34,4,8.16,2,2,41,No,0.0,1,5,No
+EMP1201,29,Male,Sales,Sales Representative,1,4,10,4,3,1,3574,16.7,4.02,4,6.87,3,3,69,No,0.0,0,3,No
+EMP1202,36,Female,Sales,Sales Representative,1,4,14,9,7,3,3337,12.8,3.35,3,6.14,2,3,49,No,0.0,0,8,No
+EMP1203,28,Male,Operations,Operations Coordinator,1,4,8,5,3,2,2448,18.0,4.27,4,7.36,2,3,60,Yes,12.9,3,4,Yes
+EMP1204,44,Female,Operations,Supply Chain Lead,3,2,14,7,3,5,6347,18.7,4.24,4,5.51,2,4,38,No,0.0,1,11,No
+EMP1205,20,Female,Research & Development,Laboratory Technician,1,4,1,1,1,0,2994,16.1,3.46,3,7.14,3,3,44,No,0.0,0,11,No
+EMP1206,42,Male,Research & Development,Research Director,4,4,17,4,3,1,11775,16.2,3.98,3,7.29,3,3,45,No,0.0,2,13,No
+EMP1207,29,Male,Sales,Sales Representative,1,4,6,4,3,1,3227,14.2,3.57,3,6.09,3,3,40,Yes,18.0,2,15,No
+EMP1208,44,Female,Sales,Sales Executive,2,2,6,4,2,1,5585,15.6,4.15,4,5.1,2,3,30,No,0.0,1,5,No
+EMP1209,33,Female,Research & Development,Research Director,4,3,14,5,4,3,12649,15.6,3.74,3,7.28,3,3,48,No,0.0,2,17,No
+EMP1210,33,Male,Sales,Sales Representative,2,3,7,3,2,0,5532,15.7,3.89,3,6.59,2,2,48,Yes,16.1,1,7,No
+EMP1211,37,Male,Operations,Operations Coordinator,1,3,12,7,6,3,3189,14.9,3.64,3,6.81,3,4,47,No,0.0,1,2,No
+EMP1212,29,Male,Operations,Operations Coordinator,2,3,9,4,2,1,4472,15.6,2.93,2,4.09,2,1,72,Yes,35.2,7,16,Yes
+EMP1213,33,Female,Sales,Sales Executive,2,4,13,3,2,1,5173,17.2,3.77,3,7.16,1,3,74,No,0.0,0,23,No
+EMP1214,30,Female,Research & Development,Laboratory Technician,1,4,8,5,4,1,2844,18.4,4.04,4,8.33,4,3,35,No,0.0,3,8,No
+EMP1215,40,Male,Research & Development,Senior Researcher,3,4,9,2,2,0,6944,16.7,4.53,4,6.88,3,4,68,Yes,9.5,0,18,Yes
+EMP1216,53,Female,Sales,Account Manager,4,2,23,10,8,2,11712,16.1,4.35,4,7.33,3,2,71,Yes,20.3,5,8,No
+EMP1217,47,Female,Research & Development,Research Director,4,3,14,2,2,0,12001,17.5,4.38,4,7.44,3,3,34,No,0.0,1,6,No
+EMP1218,51,Female,Sales,Account Manager,4,3,15,9,5,3,17189,16.5,3.75,3,9.35,4,3,52,Yes,7.1,6,8,No
+EMP1219,37,Male,Sales,Sales Executive,3,2,11,5,2,1,6227,15.8,3.66,3,8.21,4,2,44,No,0.0,0,9,No
+EMP1220,35,Male,Research & Development,Senior Researcher,3,2,9,5,3,2,6598,16.6,3.84,3,6.14,3,4,73,No,0.0,3,10,No
+EMP1221,43,Male,Research & Development,Research Director,4,3,17,13,11,3,12382,19.1,4.16,4,5.96,2,3,71,No,0.0,1,7,No
+EMP1222,33,Male,Research & Development,Research Scientist,3,3,14,11,5,3,7603,16.1,3.95,3,6.01,2,3,105,No,0.0,1,15,No
+EMP1223,31,Male,Operations,Operations Coordinator,1,3,12,7,5,4,3203,17.0,3.74,3,6.51,1,4,53,No,0.0,1,13,No
+EMP1224,32,Male,Sales,Sales Executive,2,1,8,1,1,0,4382,17.5,4.1,4,7.17,3,4,50,No,0.0,1,4,No
+EMP1225,25,Male,Research & Development,Laboratory Technician,1,3,5,3,3,1,2960,16.7,4.02,4,5.89,3,2,40,No,0.0,0,6,Yes
+EMP1226,42,Female,Operations,Operations Analyst,3,1,16,12,9,6,7141,18.1,4.22,4,7.77,3,3,39,No,0.0,4,15,No
+EMP1227,27,Male,Sales,Sales Executive,2,3,8,2,2,0,4471,15.7,4.13,4,8.16,3,3,51,No,0.0,3,8,No
+EMP1228,38,Female,Sales,Sales Executive,2,3,14,4,2,1,5146,14.4,3.68,3,6.29,2,3,39,Yes,8.2,4,5,No
+EMP1229,31,Male,Human Resources,HR Specialist,2,3,8,6,4,2,4309,17.9,4.31,4,7.66,3,4,44,No,0.0,3,8,No
+EMP1230,45,Female,Research & Development,Senior Researcher,3,3,10,3,2,3,10611,15.2,4.41,4,6.91,4,3,36,No,0.0,0,3,No
+EMP1231,32,Male,Research & Development,Research Scientist,2,5,9,5,4,0,4989,16.8,3.83,3,5.22,1,2,49,No,0.0,1,21,No
+EMP1232,37,Female,Sales,Sales Executive,2,3,5,4,2,0,4336,13.6,3.47,3,6.06,3,2,31,Yes,17.5,2,9,No
+EMP1233,35,Female,Research & Development,Research Scientist,2,4,9,5,2,4,3590,19.5,4.38,4,8.36,4,3,62,No,0.0,1,6,No
+EMP1234,33,Male,Sales,Sales Representative,1,3,6,4,3,1,3075,16.1,4.05,4,7.45,3,3,46,No,0.0,0,3,No
+EMP1235,34,Female,Research & Development,Research Scientist,2,4,6,4,3,0,3572,17.0,3.38,3,5.66,1,3,41,No,0.0,4,28,No
+EMP1236,25,Male,Research & Development,Research Scientist,2,5,6,3,3,1,5182,16.2,3.99,3,5.99,2,2,46,No,0.0,0,3,No
+EMP1237,39,Female,Research & Development,Laboratory Technician,2,3,8,5,3,3,4973,14.8,3.46,3,4.35,1,4,42,No,0.0,0,12,No
+EMP1238,44,Male,Sales,Sales Director,4,3,14,8,7,1,14121,17.7,3.99,3,7.08,2,2,36,Yes,31.6,1,7,Yes
+EMP1239,43,Male,Research & Development,Senior Researcher,3,3,9,0,0,0,6976,14.9,3.17,2,4.61,2,3,43,No,0.0,3,8,No
+EMP1240,32,Male,Research & Development,Laboratory Technician,1,4,1,0,0,0,2812,14.9,3.39,3,8.48,4,4,43,No,0.0,0,9,No
+EMP1241,35,Female,Operations,Operations Analyst,3,3,16,6,5,1,8728,15.4,3.79,3,6.53,3,2,41,Yes,18.6,3,6,Yes
+EMP1242,29,Male,Research & Development,Research Scientist,2,2,8,2,1,0,4315,15.3,3.73,3,6.63,3,3,33,Yes,13.1,0,9,No
+EMP1243,43,Female,Research & Development,Senior Researcher,3,5,14,1,1,0,9126,19.0,3.65,3,7.57,4,2,64,No,0.0,4,10,No
+EMP1244,32,Male,Research & Development,Research Scientist,2,5,8,3,3,1,5226,12.1,3.15,2,4.81,2,2,64,Yes,36.2,5,14,Yes
+EMP1245,39,Male,Research & Development,Research Scientist,2,3,17,6,3,3,5682,15.8,4.4,4,7.58,3,2,47,No,0.0,3,13,No
+EMP1246,28,Male,Research & Development,Laboratory Technician,1,5,3,1,1,1,3699,18.7,4.23,4,6.58,4,3,79,No,0.0,0,4,No
+EMP1247,34,Female,Sales,Sales Representative,1,3,5,3,1,2,3128,17.7,3.87,3,7.77,3,4,40,No,0.0,2,5,No
+EMP1248,52,Female,Research & Development,Research Director,5,3,18,15,12,5,17042,14.4,3.66,3,6.57,3,3,48,No,0.0,0,17,No
+EMP1249,40,Male,Operations,Supply Chain Lead,3,4,17,5,2,2,9353,14.3,4.1,4,5.13,2,1,50,Yes,22.3,4,7,Yes
+EMP1250,32,Female,Human Resources,HR Coordinator,2,3,10,2,1,0,4044,17.2,3.57,3,6.21,2,3,45,No,0.0,0,11,No
+EMP1251,45,Male,Research & Development,Senior Researcher,4,3,16,15,10,11,15120,14.7,3.87,3,6.43,2,3,41,No,0.0,2,19,No
+EMP1252,40,Male,Research & Development,Research Scientist,2,4,5,0,0,0,4966,16.5,4.3,4,7.88,4,3,48,Yes,17.1,3,9,No
+EMP1253,28,Male,Research & Development,Laboratory Technician,1,3,9,3,2,1,2212,15.7,3.59,3,6.19,1,4,37,No,0.0,2,4,No
+EMP1254,42,Male,Sales,Account Manager,3,3,12,2,2,0,8734,16.5,4.61,4,8.97,4,4,36,No,0.0,3,4,No
+EMP1255,29,Male,Research & Development,Laboratory Technician,1,3,2,1,1,1,2841,18.7,4.37,4,8.2,3,3,60,No,0.0,1,7,No
+EMP1256,34,Female,Operations,Operations Analyst,2,3,5,2,2,0,4070,17.0,4.19,4,6.26,1,3,93,No,0.0,3,7,No
+EMP1257,43,Male,Operations,Operations Analyst,2,2,5,1,1,1,4057,15.0,3.91,3,8.23,4,2,38,No,0.0,0,4,Yes
+EMP1258,35,Female,Operations,Operations Coordinator,1,2,5,2,1,1,3117,15.7,4.14,4,7.88,2,2,42,Yes,15.5,2,5,No
+EMP1259,34,Female,Sales,Sales Executive,2,3,13,5,3,2,4456,16.9,3.43,3,5.25,2,3,41,No,0.0,0,13,No
+EMP1260,35,Female,Human Resources,HR Specialist,2,2,10,6,5,1,5276,16.5,4.17,4,7.49,3,2,47,Yes,19.5,4,17,No
+EMP1261,30,Female,Research & Development,Research Scientist,2,3,5,4,3,0,3832,17.7,4.13,4,8.06,2,3,62,No,0.0,2,7,Yes
+EMP1262,28,Female,Sales,Sales Representative,1,3,5,3,2,2,3015,15.7,3.67,3,6.6,2,3,45,Yes,16.2,1,1,Yes
+EMP1263,46,Male,Research & Development,Research Director,4,4,23,6,5,5,16857,13.8,3.88,3,9.02,3,3,37,No,0.0,1,12,No
+EMP1264,33,Female,Human Resources,HR Coordinator,1,1,4,3,3,1,2903,17.1,3.83,3,7.98,2,3,38,Yes,11.9,1,2,No
+EMP1265,43,Male,Sales,Account Manager,3,4,13,8,5,2,8147,17.3,3.72,3,6.27,2,3,48,No,0.0,1,3,No
+EMP1266,22,Female,Operations,Operations Coordinator,1,3,3,1,0,0,2640,19.8,4.32,4,6.96,3,3,40,No,0.0,1,8,No
+EMP1267,44,Male,Research & Development,Senior Researcher,3,3,14,8,6,3,7923,14.7,4.35,4,7.71,3,3,44,No,0.0,0,20,No
+EMP1268,44,Female,Human Resources,HR Manager,4,4,14,6,5,4,9665,11.6,3.78,3,6.37,3,2,41,No,0.0,4,14,No
+EMP1269,28,Female,Sales,Sales Representative,2,3,4,2,1,0,4067,17.6,4.09,4,8.71,2,3,43,Yes,18.2,3,13,Yes
+EMP1270,46,Male,Sales,Account Manager,3,3,9,3,2,1,6594,16.0,4.15,4,7.96,3,3,36,No,0.0,0,8,Yes
+EMP1271,37,Female,Human Resources,HR Coordinator,1,3,3,1,1,0,2245,15.8,4.53,4,6.63,2,3,56,No,0.0,1,3,No
+EMP1272,35,Male,Research & Development,Laboratory Technician,2,4,8,2,1,0,6324,16.0,3.72,3,5.25,2,3,37,No,0.0,1,18,No
+EMP1273,43,Male,Research & Development,Senior Researcher,3,5,11,5,4,0,6272,15.0,3.62,3,8.32,4,4,51,No,0.0,1,3,No
+EMP1274,43,Female,Sales,Sales Executive,3,3,11,5,3,1,8278,14.9,4.07,4,6.7,4,3,39,No,0.0,4,11,No
+EMP1275,41,Male,Research & Development,Research Scientist,2,4,13,4,3,2,4559,17.2,4.33,4,7.56,2,4,48,No,0.0,3,10,No
+EMP1276,48,Male,Research & Development,Senior Researcher,4,4,13,6,2,2,11414,18.7,4.59,4,4.21,2,3,67,No,0.0,2,3,Yes
+EMP1277,26,Male,Research & Development,Laboratory Technician,2,5,7,6,5,3,4230,17.0,4.11,4,7.28,1,3,67,No,0.0,0,2,No
+EMP1278,45,Male,Research & Development,Research Scientist,2,5,5,2,1,1,4042,16.8,4.0,4,6.19,2,3,62,No,0.0,1,13,Yes
+EMP1279,50,Female,Operations,Operations Manager,4,2,19,11,10,8,14933,17.8,4.27,4,5.85,3,4,68,No,0.0,0,9,No
+EMP1280,31,Female,Sales,Sales Representative,2,2,10,8,6,0,5330,14.0,3.96,3,7.19,3,3,87,No,0.0,4,18,No
+EMP1281,44,Female,Research & Development,Research Director,5,4,25,20,10,2,23542,16.4,3.97,3,6.98,3,2,60,No,0.0,0,11,No
+EMP1282,31,Male,Sales,Sales Representative,1,3,2,2,2,1,4073,16.9,4.04,4,6.88,3,3,50,Yes,10.6,0,10,No
+EMP1283,37,Male,Sales,Account Manager,3,3,18,6,4,2,8499,14.5,3.4,3,7.9,2,3,36,No,0.0,2,2,No
+EMP1284,36,Female,Sales,Sales Executive,2,4,6,3,2,1,7591,14.5,3.64,3,7.94,4,2,52,No,0.0,1,10,No
+EMP1285,43,Female,Human Resources,Talent Partner,3,4,11,6,5,2,6496,16.2,4.3,4,7.72,3,2,45,No,0.0,3,8,No
+EMP1286,41,Male,Human Resources,Talent Partner,4,3,13,4,4,2,10301,17.3,4.49,4,6.97,3,3,73,No,0.0,0,11,Yes
+EMP1287,22,Male,Research & Development,Laboratory Technician,1,4,3,1,1,0,2752,18.3,4.22,4,6.17,2,2,58,Yes,22.9,2,8,Yes
+EMP1288,41,Female,Research & Development,Research Scientist,3,3,14,2,2,1,9483,18.2,3.8,3,5.97,3,3,38,No,0.0,0,8,No
+EMP1289,36,Female,Sales,Account Manager,3,3,14,9,5,1,8061,18.8,4.17,4,7.81,4,3,48,Yes,10.6,2,8,No
+EMP1290,40,Male,Sales,Account Manager,3,1,10,4,2,0,9236,15.1,4.34,4,5.87,2,3,57,No,0.0,1,5,No
+EMP1291,26,Female,Sales,Sales Executive,2,3,4,3,1,0,4013,14.7,3.79,3,7.59,2,2,45,No,0.0,1,13,No
+EMP1292,38,Male,Sales,Sales Executive,3,3,11,5,3,3,8452,17.7,4.12,4,5.98,2,2,86,Yes,17.2,8,42,Yes
+EMP1293,43,Male,Sales,Sales Executive,3,3,11,2,1,1,8130,18.7,4.15,4,7.84,3,3,54,No,0.0,2,3,No
+EMP1294,47,Female,Research & Development,Research Director,4,4,12,11,6,8,13548,15.2,4.04,4,6.84,2,3,40,No,0.0,1,4,No
+EMP1295,29,Male,Research & Development,Laboratory Technician,2,3,8,6,4,2,4383,16.6,3.95,3,7.73,2,2,39,Yes,13.1,1,13,No
+EMP1296,22,Male,Research & Development,Laboratory Technician,1,2,3,2,1,1,2469,12.4,2.97,2,5.48,3,2,41,No,0.0,3,7,Yes
+EMP1297,39,Female,Research & Development,Research Scientist,3,3,14,12,7,11,9085,16.5,3.83,3,7.22,4,1,43,No,0.0,3,6,No
+EMP1298,32,Female,Research & Development,Laboratory Technician,1,5,0,0,0,0,3143,14.9,3.69,3,6.3,3,3,48,No,0.0,1,2,No
+EMP1299,31,Male,Operations,Operations Coordinator,1,4,2,1,0,0,2393,15.6,3.5,3,4.02,2,2,48,Yes,15.1,1,4,No
+EMP1300,26,Female,Research & Development,Laboratory Technician,1,3,2,1,1,0,3134,14.2,3.76,3,5.99,3,2,67,No,0.0,2,4,No
+EMP1301,35,Female,Research & Development,Research Scientist,2,3,14,6,5,1,6548,15.4,4.5,4,7.9,3,3,60,Yes,17.0,0,2,No
+EMP1302,58,Female,Sales,Sales Director,5,3,25,16,11,2,21975,19.9,3.61,3,8.05,4,4,41,No,0.0,2,16,No
+EMP1303,50,Female,Operations,Operations Manager,5,3,21,6,5,2,17133,16.9,4.14,4,7.0,3,3,41,No,0.0,1,9,No
+EMP1304,30,Female,Research & Development,Senior Researcher,3,3,11,7,6,2,6892,21.6,4.87,4,7.94,3,3,59,No,0.0,0,39,Yes
+EMP1305,35,Male,Operations,Operations Analyst,2,1,14,13,5,3,4466,17.4,3.5,3,6.7,2,3,39,No,0.0,3,10,No
+EMP1306,45,Male,Human Resources,HR Coordinator,2,3,9,3,2,3,4078,12.7,3.39,3,6.34,3,1,51,Yes,38.1,6,4,No
+EMP1307,21,Female,Sales,Sales Representative,1,2,2,0,0,0,2735,16.0,3.56,3,6.56,2,3,33,Yes,13.5,2,11,Yes
+EMP1308,34,Female,Sales,Sales Executive,2,3,10,2,1,2,4886,14.4,3.88,3,7.36,2,4,49,No,0.0,2,13,No
+EMP1309,27,Male,Research & Development,Laboratory Technician,1,3,1,1,1,0,2706,14.9,3.51,3,7.03,3,4,51,No,0.0,1,6,No
+EMP1310,29,Male,Human Resources,HR Coordinator,1,3,0,0,0,0,2764,15.4,4.65,4,8.82,4,3,39,No,0.0,3,12,No
+EMP1311,30,Female,Research & Development,Laboratory Technician,1,4,3,1,1,1,2619,13.4,3.63,3,5.65,3,2,37,Yes,6.5,2,12,Yes
+EMP1312,40,Male,Human Resources,HR Specialist,2,2,12,3,2,1,5454,14.1,3.5,3,7.38,3,4,33,No,0.0,0,5,No
+EMP1313,34,Male,Sales,Sales Representative,2,3,7,5,4,3,5184,13.3,2.99,2,5.84,1,2,46,Yes,36.7,5,14,Yes
+EMP1314,46,Female,Research & Development,Senior Researcher,3,4,19,8,6,3,10412,17.0,4.18,4,7.93,4,4,52,No,0.0,2,11,No
+EMP1315,33,Female,Research & Development,Research Scientist,2,4,12,7,3,2,4664,12.5,2.93,2,6.8,3,3,35,No,0.0,2,9,No
+EMP1316,27,Female,Operations,Operations Coordinator,1,4,8,1,0,0,2896,17.5,4.31,4,9.38,3,3,31,No,0.0,0,9,Yes
+EMP1317,30,Female,Sales,Sales Executive,2,2,7,3,2,1,5141,17.4,3.73,3,8.31,3,2,35,No,0.0,5,3,No
+EMP1318,34,Male,Research & Development,Senior Researcher,4,5,13,8,6,3,12612,17.1,4.08,4,7.34,3,3,39,No,0.0,3,21,No
+EMP1319,30,Female,Operations,Operations Coordinator,1,3,2,1,0,0,2373,15.4,3.59,3,5.67,2,3,37,No,0.0,2,7,No
+EMP1320,40,Male,Operations,Operations Coordinator,1,3,7,3,2,2,2575,16.6,3.84,3,4.54,2,4,46,Yes,14.8,1,6,Yes
+EMP1321,41,Male,Sales,Account Manager,3,3,9,2,1,1,6894,15.4,4.37,4,6.85,2,3,58,Yes,16.6,0,11,Yes
+EMP1322,37,Female,Sales,Sales Executive,2,3,5,3,2,2,3901,18.7,4.38,4,7.54,2,2,59,No,0.0,0,35,Yes
+EMP1323,37,Female,Research & Development,Research Scientist,3,2,10,3,2,1,12018,15.8,4.41,4,6.97,2,3,56,No,0.0,1,14,Yes
+EMP1324,38,Female,Operations,Supply Chain Lead,3,5,13,2,1,0,5769,18.3,3.85,3,6.2,4,3,58,No,0.0,1,7,No
+EMP1325,55,Male,Research & Development,Research Director,5,4,18,8,3,5,19473,19.7,4.87,4,7.98,4,3,40,No,0.0,0,11,Yes
+EMP1326,50,Female,Operations,Operations Analyst,3,3,17,11,6,8,8813,17.2,3.95,3,5.88,2,2,52,No,0.0,1,11,No
+EMP1327,42,Female,Research & Development,Research Scientist,2,4,15,6,4,1,5069,17.8,4.21,4,8.23,4,4,58,No,0.0,1,9,No
+EMP1328,38,Female,Sales,Sales Executive,2,1,4,2,2,1,4215,15.8,3.72,3,8.45,3,2,32,Yes,14.2,6,4,No
+EMP1329,29,Female,Research & Development,Laboratory Technician,1,3,6,3,1,2,3279,15.7,4.13,4,6.98,2,3,68,Yes,14.3,5,15,No
+EMP1330,45,Male,Research & Development,Senior Researcher,4,4,14,5,3,1,15320,15.9,4.28,4,6.89,2,2,58,No,0.0,1,6,No
+EMP1331,30,Female,Operations,Operations Analyst,2,3,11,5,3,1,4504,17.8,3.5,3,6.23,3,2,38,Yes,27.5,7,5,No
+EMP1332,26,Female,Sales,Sales Executive,2,4,7,5,4,1,5417,17.9,4.54,4,7.83,4,3,32,Yes,15.9,2,7,No
+EMP1333,22,Female,Sales,Sales Representative,1,3,3,2,1,1,2207,14.1,3.64,3,6.12,3,3,46,Yes,16.1,3,17,Yes
+EMP1334,44,Female,Human Resources,Talent Partner,4,3,16,6,2,2,11073,18.1,4.37,4,8.36,4,3,41,No,0.0,0,6,No
+EMP1335,32,Female,Human Resources,HR Specialist,2,4,5,2,2,0,4345,15.2,3.25,3,6.16,2,3,34,Yes,9.7,3,8,Yes
+EMP1336,26,Male,Operations,Operations Analyst,2,1,7,3,3,2,5977,17.4,4.58,4,7.05,4,3,44,No,0.0,0,30,No
+EMP1337,33,Male,Research & Development,Research Scientist,2,4,5,2,1,0,4071,14.2,3.56,3,7.98,3,3,43,No,0.0,2,6,No
+EMP1338,32,Female,Sales,Sales Executive,2,3,13,2,1,1,4413,17.9,4.14,4,3.6,1,2,55,No,0.0,3,8,No
+EMP1339,32,Female,Operations,Operations Analyst,3,2,13,3,1,0,7884,16.8,3.56,3,6.32,2,4,31,No,0.0,2,9,No
+EMP1340,26,Female,Research & Development,Laboratory Technician,1,3,3,1,0,0,2914,15.5,3.39,3,8.04,3,4,60,No,0.0,3,6,No
+EMP1341,32,Male,Research & Development,Laboratory Technician,2,3,7,5,2,3,4492,18.1,4.62,4,7.91,3,3,47,Yes,18.7,2,8,No
+EMP1342,41,Male,Operations,Operations Manager,4,2,12,4,3,3,9877,15.9,4.21,4,7.66,3,3,52,No,0.0,5,9,No
+EMP1343,44,Female,Sales,Account Manager,3,3,12,9,4,6,6660,17.0,3.94,3,6.32,3,2,66,No,0.0,0,6,Yes
+EMP1344,23,Female,Sales,Sales Executive,2,2,4,2,1,0,4814,15.8,4.08,4,6.79,2,4,49,No,0.0,1,3,No
+EMP1345,23,Male,Human Resources,HR Specialist,2,3,4,1,0,0,3943,15.7,4.41,4,8.11,4,3,57,No,0.0,2,8,No
+EMP1346,34,Female,Sales,Sales Executive,2,2,9,4,1,1,5736,18.6,4.22,4,9.56,4,4,33,No,0.0,0,23,No
+EMP1347,39,Male,Sales,Account Manager,3,1,12,7,4,1,7787,15.6,4.24,4,7.71,2,4,33,No,0.0,1,7,No
+EMP1348,41,Male,Research & Development,Research Scientist,3,3,13,7,5,2,8842,11.9,3.17,2,5.75,1,3,44,Yes,44.0,4,10,No
+EMP1349,31,Male,Sales,Sales Representative,2,2,10,3,2,1,5075,17.8,3.77,3,5.78,1,2,38,No,0.0,3,18,Yes
+EMP1350,23,Male,Research & Development,Laboratory Technician,1,5,4,1,1,0,2790,13.0,3.54,3,5.94,3,2,53,No,0.0,3,12,No
+EMP1351,49,Male,Operations,Operations Manager,5,3,19,8,5,2,22848,16.4,4.2,4,5.87,3,3,50,No,0.0,2,9,No
+EMP1352,36,Female,Operations,Supply Chain Lead,3,2,17,1,1,0,6816,14.6,3.85,3,6.3,2,3,61,No,0.0,0,8,No
+EMP1353,37,Female,Research & Development,Laboratory Technician,1,3,9,2,1,1,2957,14.3,3.51,3,7.62,3,2,47,No,0.0,0,5,No
+EMP1354,27,Female,Research & Development,Laboratory Technician,1,3,7,5,2,1,2890,17.6,3.17,2,4.89,1,3,36,Yes,24.2,2,14,No
+EMP1355,39,Male,Operations,Supply Chain Lead,3,3,11,4,3,2,7832,16.9,4.22,4,8.12,4,2,61,No,0.0,0,17,No
+EMP1356,53,Male,Research & Development,Research Scientist,3,4,8,5,4,2,8507,18.0,4.41,4,6.46,3,3,64,No,0.0,1,14,No
+EMP1357,27,Male,Sales,Sales Representative,1,3,7,3,2,1,2614,15.3,3.02,2,5.73,2,2,41,No,0.0,2,13,No
+EMP1358,32,Female,Sales,Sales Representative,1,3,5,0,0,0,2595,16.8,4.51,4,7.93,2,3,61,No,0.0,0,7,Yes
+EMP1359,42,Male,Operations,Supply Chain Lead,3,3,12,4,2,2,7512,17.3,3.71,3,8.19,3,4,32,No,0.0,0,5,No
+EMP1360,38,Female,Research & Development,Research Scientist,2,5,8,5,2,3,3882,14.7,3.05,2,7.05,3,4,45,Yes,4.7,0,12,No
+EMP1361,51,Female,Sales,Sales Director,5,3,17,2,2,1,23379,16.5,3.55,3,7.29,4,4,35,No,0.0,0,3,No
+EMP1362,35,Female,Research & Development,Research Scientist,2,3,6,6,4,1,4649,15.5,3.99,3,7.3,3,2,60,Yes,22.3,2,7,Yes
+EMP1363,34,Male,Sales,Sales Executive,2,3,13,7,3,2,4395,17.4,4.13,4,8.07,3,4,38,Yes,8.8,3,10,No
+EMP1364,25,Male,Research & Development,Laboratory Technician,1,4,0,0,0,0,2381,16.6,4.06,4,6.8,2,3,62,Yes,15.9,3,20,Yes
+EMP1365,41,Male,Sales,Sales Executive,3,3,16,9,5,6,8510,15.6,2.97,2,5.5,2,2,34,Yes,26.9,7,25,Yes
+EMP1366,40,Male,Sales,Sales Representative,1,5,12,5,3,3,3353,14.6,3.52,3,4.93,1,3,80,No,0.0,1,4,No
+EMP1367,35,Female,Research & Development,Laboratory Technician,1,5,7,5,3,2,2770,17.9,3.41,3,7.01,3,3,44,Yes,7.5,2,11,No
+EMP1368,41,Female,Research & Development,Research Scientist,3,3,14,9,5,5,8354,17.2,4.08,4,7.68,2,2,43,No,0.0,2,9,No
+EMP1369,38,Female,Research & Development,Research Scientist,2,4,6,1,1,1,4090,16.2,3.95,3,6.72,4,2,58,No,0.0,2,13,No
+EMP1370,34,Male,Research & Development,Research Scientist,3,4,10,4,3,2,7720,16.8,4.26,4,7.26,3,3,52,No,0.0,1,8,No
+EMP1371,32,Female,Research & Development,Laboratory Technician,2,4,7,3,3,0,5900,15.2,3.47,3,8.51,3,2,44,No,0.0,1,14,No
+EMP1372,49,Female,Human Resources,Talent Partner,4,3,13,5,4,2,15155,14.8,3.66,3,6.67,3,2,39,No,0.0,0,10,No
+EMP1373,37,Male,Sales,Sales Representative,1,4,2,1,1,0,2763,19.2,4.72,4,6.47,2,3,70,No,0.0,1,6,No
+EMP1374,35,Female,Operations,Operations Analyst,3,3,13,3,3,2,8083,16.4,3.97,3,6.18,3,4,43,No,0.0,1,14,No
+EMP1375,36,Male,Human Resources,Talent Partner,3,3,11,3,2,1,7476,19.1,3.95,3,8.05,3,4,43,No,0.0,0,8,No
+EMP1376,40,Female,Research & Development,Laboratory Technician,1,2,5,4,2,1,2338,14.1,3.26,3,6.51,3,3,38,No,0.0,1,9,No
+EMP1377,34,Female,Sales,Sales Executive,2,3,13,4,2,3,4428,17.0,4.29,4,5.73,3,3,65,No,0.0,0,4,No
+EMP1378,54,Female,Operations,Supply Chain Lead,4,4,17,8,6,3,9226,16.9,4.4,4,7.17,4,4,36,No,0.0,2,7,No
+EMP1379,35,Female,Sales,Sales Executive,2,3,10,2,2,0,5137,17.6,3.38,3,7.41,3,3,35,No,0.0,1,19,No
+EMP1380,51,Male,Sales,Sales Director,5,1,16,9,4,2,26157,13.2,3.45,3,4.47,1,3,57,No,0.0,2,6,Yes
+EMP1381,42,Female,Sales,Account Manager,4,4,21,12,10,0,16241,15.8,3.67,3,5.89,3,3,29,No,0.0,0,25,No
+EMP1382,34,Female,Research & Development,Laboratory Technician,1,4,1,0,0,0,2882,17.3,4.13,4,8.11,4,2,49,No,0.0,1,9,Yes
+EMP1383,46,Male,Sales,Sales Executive,3,3,11,4,3,3,7653,14.9,4.01,4,6.5,2,4,40,Yes,11.0,3,11,Yes
+EMP1384,33,Male,Human Resources,HR Specialist,3,1,9,3,2,2,6571,20.7,4.19,4,5.1,1,3,42,No,0.0,1,5,No
+EMP1385,32,Female,Human Resources,HR Specialist,2,3,4,1,0,0,4650,13.8,3.41,3,7.15,3,4,36,No,0.0,1,14,No
+EMP1386,39,Female,Research & Development,Research Scientist,2,2,9,5,3,2,5212,16.9,4.15,4,8.53,3,3,41,Yes,13.3,1,3,No
+EMP1387,28,Male,Operations,Operations Coordinator,1,3,7,1,0,1,2894,18.8,3.99,3,8.06,2,4,31,No,0.0,1,7,No
+EMP1388,31,Female,Research & Development,Research Scientist,2,4,12,6,4,3,4580,16.9,4.4,4,7.07,4,2,58,Yes,16.2,4,5,No
+EMP1389,44,Female,Human Resources,Talent Partner,3,4,13,1,1,0,13177,15.5,3.5,3,7.82,4,3,41,Yes,31.4,25,3,Yes
+EMP1390,45,Male,Research & Development,Senior Researcher,3,3,10,6,3,2,7738,15.6,3.83,3,6.33,1,4,62,No,0.0,0,13,No
+EMP1391,26,Male,Human Resources,HR Coordinator,1,4,3,1,1,0,2673,14.6,3.25,3,3.69,2,1,84,Yes,28.5,2,8,Yes
+EMP1392,40,Female,Operations,Supply Chain Lead,3,4,8,1,1,1,8059,17.8,3.89,3,4.11,1,3,35,No,0.0,1,9,No
+EMP1393,32,Female,Research & Development,Research Scientist,3,2,11,4,2,2,6353,15.1,3.65,3,6.6,3,4,55,No,0.0,5,5,No
+EMP1394,34,Female,Research & Development,Research Scientist,3,3,12,4,4,1,7744,11.5,3.47,3,5.23,2,4,39,Yes,4.7,2,15,No
+EMP1395,45,Male,Operations,Operations Manager,4,3,18,8,3,1,12135,17.1,4.25,4,7.72,3,4,37,No,0.0,2,10,No
+EMP1396,39,Female,Research & Development,Research Scientist,3,4,16,1,1,0,8022,15.6,3.6,3,7.31,4,3,46,No,0.0,4,22,No
+EMP1397,39,Female,Sales,Account Manager,4,3,18,12,4,0,11664,17.8,4.42,4,6.99,2,3,79,No,0.0,1,5,No
+EMP1398,40,Female,Human Resources,Talent Partner,4,3,13,4,2,2,9952,13.8,2.98,2,5.76,1,3,40,Yes,25.1,0,5,No
+EMP1399,38,Male,Sales,Sales Director,4,3,13,2,2,1,10640,15.1,3.94,3,6.63,1,3,42,No,0.0,3,12,No
+EMP1400,36,Female,Research & Development,Laboratory Technician,2,4,11,4,3,3,5818,15.9,3.91,3,6.95,4,3,49,No,0.0,3,23,No
+EMP1401,28,Male,Sales,Sales Executive,3,3,8,3,2,1,7834,19.4,4.18,4,8.02,4,3,42,Yes,11.8,5,6,No
+EMP1402,33,Male,Research & Development,Research Scientist,3,2,14,4,3,1,8694,15.1,3.44,3,6.55,3,4,38,No,0.0,0,2,No
+EMP1403,20,Female,Human Resources,HR Coordinator,1,2,1,0,0,0,1921,17.8,4.14,4,7.52,2,4,60,No,0.0,3,3,Yes
+EMP1404,31,Female,Research & Development,Laboratory Technician,1,3,10,1,1,0,4340,15.3,4.09,4,9.24,4,4,43,No,0.0,2,19,No
+EMP1405,29,Male,Research & Development,Research Scientist,3,5,10,5,2,1,7608,17.2,4.47,4,8.52,4,3,36,No,0.0,1,7,No
+EMP1406,29,Female,Research & Development,Laboratory Technician,1,5,7,1,1,0,4016,15.2,4.06,4,7.04,3,3,50,No,0.0,1,27,No
+EMP1407,38,Male,Human Resources,HR Coordinator,1,4,2,1,1,1,2790,17.3,3.56,3,6.91,2,3,61,Yes,8.6,2,4,Yes
+EMP1408,48,Male,Research & Development,Senior Researcher,3,3,12,8,7,6,7821,13.1,3.5,3,6.62,4,4,40,No,0.0,2,12,No
+EMP1409,20,Male,Operations,Operations Coordinator,1,3,1,0,0,0,3389,15.1,3.21,3,5.17,2,4,41,No,0.0,1,12,No
+EMP1410,41,Male,Operations,Supply Chain Lead,3,2,13,7,5,1,8258,17.1,4.05,4,7.65,3,3,43,No,0.0,2,3,No
+EMP1411,44,Female,Operations,Operations Manager,5,3,17,5,3,4,18919,16.7,3.93,3,7.21,1,3,38,No,0.0,2,3,Yes
+EMP1412,38,Female,Human Resources,Talent Partner,4,2,13,7,4,2,10657,12.5,3.69,3,5.1,2,3,43,Yes,12.8,3,7,No
+EMP1413,33,Female,Operations,Operations Coordinator,2,4,7,4,3,0,5305,16.1,5.0,4,6.85,2,4,69,No,0.0,1,13,No
+EMP1414,46,Male,Human Resources,HR Specialist,3,2,11,6,4,3,6558,16.5,3.92,3,8.25,4,3,44,No,0.0,0,11,No
+EMP1415,53,Male,Research & Development,Research Director,5,4,22,15,9,3,22344,16.4,4.51,4,5.8,2,3,53,Yes,8.4,4,8,No
+EMP1416,30,Male,Operations,Operations Analyst,2,5,10,2,2,0,4275,15.1,3.8,3,7.51,4,3,40,No,0.0,2,8,No
+EMP1417,38,Female,Sales,Sales Executive,2,3,9,4,2,1,4260,14.2,3.29,3,8.04,3,4,47,No,0.0,1,2,No
+EMP1418,32,Male,Sales,Account Manager,4,1,13,8,7,2,11327,15.4,4.14,4,7.31,3,3,48,No,0.0,1,5,Yes
+EMP1419,45,Male,Operations,Operations Manager,5,4,21,2,2,1,27240,16.2,4.61,4,7.32,3,3,54,No,0.0,1,2,No
+EMP1420,24,Female,Human Resources,HR Coordinator,1,3,5,2,1,0,3056,16.0,3.79,3,6.28,3,3,39,No,0.0,3,11,No
+EMP1421,50,Female,Operations,Operations Manager,5,3,17,5,2,3,20279,14.0,4.08,4,6.16,2,3,41,Yes,16.1,4,3,No
+EMP1422,27,Male,Sales,Sales Representative,1,3,8,7,5,4,2828,15.5,3.86,3,5.78,2,3,55,Yes,17.3,1,19,No
+EMP1423,38,Male,Sales,Account Manager,3,4,16,15,7,5,7704,14.8,3.69,3,7.13,3,4,40,No,0.0,1,9,No
+EMP1424,28,Female,Research & Development,Laboratory Technician,1,3,5,1,1,0,2867,15.8,3.74,3,4.88,1,2,38,Yes,13.1,4,4,Yes
+EMP1425,34,Female,Research & Development,Research Scientist,2,4,12,7,2,3,6740,19.3,3.78,3,7.8,4,3,42,No,0.0,1,17,No
+EMP1426,42,Male,Research & Development,Senior Researcher,3,3,12,4,2,2,8486,14.6,3.78,3,6.39,3,3,58,No,0.0,0,3,No
+EMP1427,29,Female,Research & Development,Laboratory Technician,1,2,10,8,3,2,3681,17.6,4.21,4,7.47,3,4,61,No,0.0,0,3,No
+EMP1428,37,Male,Research & Development,Senior Researcher,3,4,13,7,6,3,8562,16.7,3.97,3,6.57,3,3,55,Yes,11.6,3,4,No
+EMP1429,31,Male,Operations,Operations Coordinator,1,2,4,2,1,1,2435,17.9,4.26,4,5.44,2,3,61,Yes,10.6,1,17,No
+EMP1430,33,Male,Sales,Sales Representative,1,3,6,2,2,0,3009,16.1,3.97,3,5.36,3,3,67,No,0.0,0,27,Yes
+EMP1431,25,Male,Human Resources,HR Coordinator,1,3,6,2,2,1,2326,18.3,3.89,3,7.24,2,2,82,No,0.0,0,2,No
+EMP1432,39,Male,Sales,Sales Executive,3,2,11,5,4,2,9117,17.0,3.82,3,7.17,3,2,53,Yes,20.1,3,45,Yes
+EMP1433,45,Male,Research & Development,Research Scientist,3,3,13,9,4,3,7423,16.6,3.64,3,5.93,3,2,46,Yes,10.6,1,13,No
+EMP1434,43,Female,Research & Development,Research Director,5,4,18,8,3,2,20614,16.6,4.86,4,7.86,3,3,36,No,0.0,1,6,No
+EMP1435,54,Male,Research & Development,Research Director,4,3,16,10,9,6,15112,16.1,3.78,3,6.86,4,3,38,No,0.0,2,13,No
+EMP1436,26,Female,Human Resources,HR Specialist,2,2,6,4,2,0,3806,15.5,3.87,3,6.3,2,3,37,No,0.0,3,18,No
+EMP1437,27,Female,Research & Development,Laboratory Technician,1,5,6,5,4,2,2954,14.1,3.52,3,6.71,3,3,62,No,0.0,3,5,No
+EMP1438,34,Male,Sales,Account Manager,3,5,12,6,5,3,5327,13.8,3.26,3,5.96,1,4,37,No,0.0,3,18,No
+EMP1439,51,Male,Human Resources,Talent Partner,3,3,16,3,2,1,7119,14.0,2.99,2,6.22,3,1,37,Yes,44.0,7,9,No
+EMP1440,31,Female,Human Resources,HR Coordinator,2,3,12,10,7,1,5084,17.8,4.29,4,6.83,3,3,38,No,0.0,1,2,No
+EMP1441,31,Female,Research & Development,Research Scientist,2,2,12,6,6,2,4753,16.5,3.41,3,6.89,3,3,47,No,0.0,2,13,No
+EMP1442,32,Female,Research & Development,Research Scientist,2,2,7,2,2,0,5254,17.5,3.88,3,7.68,3,3,50,Yes,9.6,1,23,No
+EMP1443,34,Male,Research & Development,Laboratory Technician,2,3,10,2,2,1,5122,17.2,4.12,4,6.4,2,2,50,No,0.0,0,12,No
+EMP1444,27,Male,Research & Development,Laboratory Technician,1,5,8,1,1,0,3712,16.5,3.97,3,6.31,4,2,41,Yes,28.3,5,4,No
+EMP1445,49,Male,Research & Development,Research Director,5,4,17,10,6,3,19610,17.2,4.49,4,7.44,3,3,61,No,0.0,2,12,No
+EMP1446,20,Female,Sales,Sales Executive,2,3,1,0,0,0,4140,16.7,4.21,4,8.15,3,3,42,No,0.0,0,10,Yes
+EMP1447,29,Female,Human Resources,HR Coordinator,1,5,2,1,1,0,2053,14.7,3.7,3,7.59,2,3,55,No,0.0,0,12,No
+EMP1448,34,Male,Sales,Sales Executive,2,3,15,6,4,2,5154,14.3,3.35,3,6.82,4,4,44,No,0.0,0,2,No
+EMP1449,45,Female,Sales,Sales Executive,3,2,18,14,11,11,7290,15.4,3.32,3,5.65,3,3,38,Yes,14.1,0,3,Yes
+EMP1450,36,Male,Research & Development,Laboratory Technician,1,3,7,4,1,2,3548,17.7,3.59,3,7.91,3,2,43,No,0.0,2,6,No
+EMP1451,38,Female,Operations,Operations Analyst,3,2,14,8,7,2,7080,16.2,3.95,3,7.56,4,3,36,No,0.0,0,15,No
+EMP1452,33,Male,Sales,Sales Representative,1,4,3,2,1,0,2583,12.8,2.93,2,5.37,3,4,33,No,0.0,2,14,No
+EMP1453,33,Female,Operations,Supply Chain Lead,3,3,14,6,5,0,7009,17.5,3.85,3,5.18,2,2,45,Yes,18.7,3,17,No
+EMP1454,43,Female,Human Resources,HR Specialist,3,3,11,3,1,1,6993,12.3,3.43,3,5.55,1,3,35,No,0.0,3,13,No
+EMP1455,31,Female,Research & Development,Research Scientist,2,3,7,2,2,1,6335,16.6,3.45,3,5.61,2,2,37,Yes,17.3,4,15,No
+EMP1456,38,Male,Research & Development,Senior Researcher,4,5,19,13,10,3,8865,15.7,4.52,4,7.2,2,3,57,Yes,4.8,0,10,Yes
+EMP1457,27,Female,Research & Development,Laboratory Technician,1,4,3,2,1,1,2884,16.3,3.52,3,5.71,2,3,65,No,0.0,1,8,No
+EMP1458,36,Female,Sales,Sales Representative,1,3,3,1,1,0,3374,16.7,4.38,4,8.47,4,2,37,No,0.0,1,14,No
+EMP1459,45,Male,Human Resources,HR Manager,4,2,20,16,9,9,12105,18.8,4.78,4,7.64,4,2,110,Yes,8.5,6,3,No
+EMP1460,47,Male,Research & Development,Research Scientist,3,5,9,6,3,1,8105,16.4,2.75,2,3.55,1,2,57,Yes,37.8,2,4,No
+EMP1461,24,Female,Operations,Operations Coordinator,1,3,5,3,1,2,3293,15.7,4.16,4,6.91,3,3,45,No,0.0,1,3,No
+EMP1462,39,Male,Sales,Sales Executive,2,2,9,5,3,2,4490,12.2,2.81,2,5.99,2,2,31,Yes,32.6,4,10,No
+EMP1463,46,Male,Research & Development,Research Director,5,5,23,9,6,2,21837,17.8,4.49,4,6.43,3,2,53,Yes,22.7,1,4,Yes
+EMP1464,40,Male,Research & Development,Research Scientist,3,2,14,8,5,2,9629,18.4,3.92,3,6.95,2,3,38,No,0.0,0,1,No
+EMP1465,35,Male,Sales,Sales Executive,2,3,16,6,5,3,5629,14.4,3.01,2,6.03,2,3,35,No,0.0,3,3,No
+EMP1466,37,Male,Sales,Sales Executive,2,3,9,3,2,2,4747,15.8,3.67,3,7.33,3,3,51,Yes,16.2,5,23,No
+EMP1467,30,Female,Sales,Sales Representative,1,3,3,0,0,0,3086,16.8,4.04,4,6.32,3,3,76,Yes,20.6,0,10,No
+EMP1468,24,Male,Research & Development,Laboratory Technician,1,3,5,4,3,2,3541,16.5,4.59,4,9.9,4,2,49,No,0.0,1,17,No
+EMP1469,44,Female,Operations,Operations Analyst,3,2,14,3,2,1,7647,16.4,3.85,3,5.96,3,3,57,No,0.0,2,3,No
+EMP1470,43,Male,Research & Development,Laboratory Technician,2,3,17,9,7,2,6049,17.0,4.43,4,8.9,2,2,79,No,0.0,3,12,No
